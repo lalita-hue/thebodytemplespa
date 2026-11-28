@@ -138,3 +138,12 @@ Text-to-book number on that page: +1 959-400-9242.
   the client gets a coupon valid only that day for that product, bringing it to **$697**. Coupon code changes every week.
   Upgrade credit: they pay $697 but get the full **$961** as credit. If they upgrade within 30 days
   (wording to confirm: "after 30 days" vs "within 30 days"), the full $961 counts toward the higher tier.
+
+## 7-Day Reset Meal Map
+
+- 7-Day Feminine GLP-1 Meal Map (for the $37 7-Day Reset): `content/7-day-reset/meal-map.html` → re-render to
+  `content/7-day-reset/7-Day-Feminine-GLP-1-Meal-Map.pdf` (Playwright page.pdf, Letter, print backgrounds). Video script:
+  `content/7-day-reset/meal-map-video.md`. The rest of the Reset files (course upload, upgrade video, mockup) are on branch
+  `claude/serene-johnson-sanh0e`.
+- Week 1 "Nourish First" targets: protein **20–30 g per meal**, fiber **8–12 g per meal** (soluble fiber foods; added Nov 28, 2026),
+  water = half body weight in oz, breakfast within 1 hour of waking.
