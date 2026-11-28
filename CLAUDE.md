@@ -147,3 +147,6 @@ Text-to-book number on that page: +1 959-400-9242.
   `claude/serene-johnson-sanh0e`.
 - Week 1 "Nourish First" targets: protein **20–30 g per meal**, fiber **8–12 g per meal** (soluble fiber foods; added Nov 28, 2026),
   water = half body weight in oz, breakfast within 1 hour of waking.
+- Nov 28, 2026: every breakfast, lunch and dinner on the Meal Map was checked against those targets and portions added
+  (e.g. omelet + ¼ cup black beans, salmon/chicken salads + ½ avocado, quinoa bowl + 3 Tbsp hemp hearts, broccoli in the
+  turkey stir-fry, 1½ cups asparagus with the salmon). Snacks are extra and don't need to hit the targets.
