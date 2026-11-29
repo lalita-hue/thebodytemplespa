@@ -150,3 +150,8 @@ Text-to-book number on that page: +1 959-400-9242.
 - Nov 28, 2026: every breakfast, lunch and dinner on the Meal Map was checked against those targets and portions added
   (e.g. omelet + ¼ cup black beans, salmon/chicken salads + ½ avocado, quinoa bowl + 3 Tbsp hemp hearts, broccoli in the
   turkey stir-fry, 1½ cups asparagus with the salmon). Snacks are extra and don't need to hit the targets.
+
+## Webinars
+
+- Feminine Gut webinar countdown (display page): https://claude.ai/artifact/YGJRG4geJEhEEbQDNUoiNc. Change the date in
+  `WEBINAR_START` at the top of its script (Eastern time, -05:00). Webinars at 5:15 PM Eastern: Nov 22 and Nov 29, 2026.
