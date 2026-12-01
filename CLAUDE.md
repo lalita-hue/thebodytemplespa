@@ -155,3 +155,11 @@ Text-to-book number on that page: +1 959-400-9242.
 
 - Feminine Gut webinar countdown (display page): https://claude.ai/artifact/YGJRG4geJEhEEbQDNUoiNc. Change the date in
   `WEBINAR_START` at the top of its script (Eastern time, -05:00). Webinars at 5:15 PM Eastern: Nov 22 and Nov 29, 2026.
+
+## Lalita's weekly goals & program status (Dec 1, 2026)
+
+- Content goals: **1 YouTube video + 1 live every week** (not happening yet), plus carousels.
+- Programs are where YouTube/lives/purchases lead people next. Status: **7-Day Reset: finished**.
+  **The Hair Temple Blueprint (hair analysis): in progress.** Still to build in the Feminine Gut Academy:
+  **Detox Him** program and **Feminine Energy Masterclass**.
+- Dec 1, 2026: Lalita asked for help setting priorities and a weekly plan.
