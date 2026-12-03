@@ -163,3 +163,7 @@ Text-to-book number on that page: +1 959-400-9242.
   **The Hair Temple Blueprint (hair analysis): in progress.** Still to build in the Feminine Gut Academy:
   **Detox Him** program and **Feminine Energy Masterclass**.
 - Dec 1, 2026: Lalita asked for help setting priorities and a weekly plan.
+- Feedback form workflow (Dec 3, 2026): Lalita wants every feedback form submission to notify her by text + email with
+  the client's answers. Setup: trigger "Form Submitted" (filter: the feedback form), action "Internal Notification"
+  (Email) + "Internal Notification" (SMS) to Lalita, answers inserted as {{contact.<field>}} merge fields;
+  workflow setting "Allow re-entry" ON so repeat clients trigger it every time.
