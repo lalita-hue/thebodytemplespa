@@ -172,5 +172,8 @@ Text-to-book number on that page: +1 959-400-9242.
 
 - The spa door has a keypad code lock; clients sometimes can't open it even with the code.
 - Plan in progress: send clients their code the morning of their visit (assistant or GHL automation) with a short
-  how-to video, framed as a private, VIP-member entry. Open questions: lock brand/model, one shared code vs a unique
-  code per client, manual vs automated sending.
+  how-to video, framed as a private, VIP-member entry.
+- Decided: the lock supports a **unique one-time code per client**. The **assistant creates each code every morning and
+  texts it** to that day's clients (manual, not automated), so codes change every visit and nobody keeps one forever.
+- Why: sometimes nobody is at the front (Lalita may be in a session or on a live), and a locked door felt like friction.
+  Setting expectations ahead of time (booking confirmation + reminder) is meant to turn it into a private, premium welcome.
