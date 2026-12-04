@@ -167,3 +167,10 @@ Text-to-book number on that page: +1 959-400-9242.
   the client's answers. Setup: trigger "Form Submitted" (filter: the feedback form), action "Internal Notification"
   (Email) + "Internal Notification" (SMS) to Lalita, answers inserted as {{contact.<field>}} merge fields;
   workflow setting "Allow re-entry" ON so repeat clients trigger it every time.
+
+## Front door code lock: VIP entry idea (Dec 4, 2026)
+
+- The spa door has a keypad code lock; clients sometimes can't open it even with the code.
+- Plan in progress: send clients their code the morning of their visit (assistant or GHL automation) with a short
+  how-to video, framed as a private, VIP-member entry. Open questions: lock brand/model, one shared code vs a unique
+  code per client, manual vs automated sending.
