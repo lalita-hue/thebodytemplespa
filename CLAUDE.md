@@ -82,9 +82,9 @@ business facts in this file.
   Banner updated to a taller version (1800x850, saved as `content/feminine-gut/offer-banner-personal-progress.jpg`) and shown
   slightly wider than the offer text so it reads bigger.
   Offer layout (Dec 5, 2026), top to bottom: banner, 2 paragraphs, product name "The 7-Day Feminine GLP-1 & Nervous System
-  Hormonal Reset", "What's inside:" box (Meal Map; Pre-Meal 60-Second Nervous System Regulation Ritual; BONUS 14 days VIP),
-  $37, "Start your journey to:" with check marks (Lose Stubborn Hormonal Belly Fat, Get Metabolically Younger, Fix Skin &
-  Inflammation Problems, Boost Mood & Energy), then the $37 button.
+  Hormonal Reset", $37, "Start your journey to:" with check marks (Lose Stubborn Hormonal Belly Fat, Get Metabolically
+  Younger, Fix Skin & Inflammation Problems, Boost Mood & Energy), then the "What's inside:" box (Meal Map; Pre-Meal
+  60-Second Nervous System Regulation Ritual; BONUS 14 days VIP), then the $37 button.
 - Audio product name is now **"Pre-Meal 60-Second Nervous System Regulation Ritual"** (was "Pre-Meal 60-Second Vagal &
   Somatic Audio Rituals"). The banner image still says "Pre-Meal Audio Rituals".
 
