@@ -79,8 +79,9 @@ business facts in this file.
   Dec 5, 2026: `GHL-feminine-gut-audit.html` updated to the live version (real webhook + checkout URL, first/last name)
   and the offer image swapped for Lalita's "7-Day Feminine Gut Reset / Lalita's personal progress" banner (before/after,
   skin, metabolic age). Preview: https://claude.ai/artifact/K68MARebttS29CycNC1c2D
-  Offer also has a "Start your journey to:" box ABOVE the product name, price and 3 bullets (moved there Dec 5): Lose Stubborn Hormonal Belly Fat, Get Metabolically
-  Younger, Fix Skin & Inflammation Problems, Boost Mood & Energy (Dec 5, 2026).
+  Offer layout (Dec 5, 2026): a "What's inside:" box (Meal Map, Pre-Meal Audio Rituals, BONUS 14 days VIP) above the
+  product name and $37; under the price, "Start your journey to:" with check marks: Lose Stubborn Hormonal Belly Fat,
+  Get Metabolically Younger, Fix Skin & Inflammation Problems, Boost Mood & Energy.
 
 ## Automations
 
