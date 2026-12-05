@@ -76,6 +76,9 @@ business facts in this file.
   Look: night-bloom (deep indigo, violet, sunset orange) from Lalita's flower photo; dragonfly from the
   spa logo at the top. Lead form asks first name, email and phone (all required).
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
+  Dec 5, 2026: `GHL-feminine-gut-audit.html` updated to the live version (real webhook + checkout URL, first/last name)
+  and the offer image swapped for Lalita's "7-Day Feminine Gut Reset / Lalita's personal progress" banner (before/after,
+  skin, metabolic age). Preview: https://claude.ai/artifact/K68MARebttS29CycNC1c2D
 
 ## Automations
 
