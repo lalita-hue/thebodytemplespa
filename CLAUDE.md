@@ -150,6 +150,8 @@ Text-to-book number on that page: +1 959-400-9242.
   the client gets a coupon valid only that day for that product, bringing it to **$697**. Coupon code changes every week.
   Upgrade credit: they pay $697 but get the full **$961** as credit. If they upgrade within 30 days
   (wording to confirm: "after 30 days" vs "within 30 days"), the full $961 counts toward the higher tier.
+  GHL coupon setup (explained Dec 6, 2026): Payments > Coupons > create (fixed $264 off $961 = $697, limited to that product,
+  start/end date for the week, 1 use per customer), then turn on the coupon field in the funnel's order form element.
 
 ## 7-Day Reset Meal Map
 
