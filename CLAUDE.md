@@ -81,7 +81,7 @@ business facts in this file.
   skin, metabolic age). Preview: https://claude.ai/artifact/K68MARebttS29CycNC1c2D
   Banner updated to a taller version (1800x850, saved as `content/feminine-gut/offer-banner-personal-progress.jpg`) and shown
   slightly wider than the offer text so it reads bigger.
-  Offer layout (Dec 5, 2026), top to bottom: banner, 2 paragraphs, product name "The 7-Day Feminine GLP-1 & Nervous System
+  Offer layout (Dec 5, 2026), top to bottom: banner, 3 paragraphs (rewritten Dec 6: "Your body won't let go of belly fat..."), product name "The 7-Day Feminine GLP-1 & Nervous System
   Hormonal Reset", $37, "Start your journey to:" with check marks (Lose Stubborn Hormonal Belly Fat, Get Metabolically
   Younger, Fix Skin & Inflammation Problems, Boost Mood & Energy), then the "What's inside:" box (Meal Map; Pre-Meal
   60-Second Nervous System Regulation Ritual; BONUS 14 days VIP), then the $37 button.
