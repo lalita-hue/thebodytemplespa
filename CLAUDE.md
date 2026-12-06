@@ -166,7 +166,7 @@ Text-to-book number on that page: +1 959-400-9242.
 ## Webinars
 
 - Feminine Gut webinar countdown (display page): https://claude.ai/artifact/YGJRG4geJEhEEbQDNUoiNc. Change the date in
-  `WEBINAR_START` at the top of its script (Eastern time, -05:00). Webinars at 5:15 PM Eastern: Nov 22 and Nov 29, 2026.
+  `WEBINAR_START` at the top of its script (Eastern time, -05:00). Webinars at 5:15 PM Eastern: Nov 22, Nov 29 and Dec 6, 2026 (Sundays).
 
 ## Lalita's weekly goals & program status (Dec 1, 2026)
 
