@@ -131,6 +131,10 @@ Text-to-book number on that page: +1 959-400-9242.
   - Emailed these updates to Sebastián on 2026-11-24 (subject "Updates for the Payroll + Lead Tracker sheet").
   - Also mentioned earlier: missing visits / wrong amounts to fix; mark couples visits to cross-check with the partner.
 - Marty's pay was reviewed and is good to go (Nov 2026).
+- **Full payroll + Georgina bonus process (Spanish, Dec 9, 2026): `payroll/proceso-payroll.md`.** Google Sheet "Payroll"
+  id `15ueU6Vd5ef6S9x3NW6awN-dRo3dxZ9kmnZIb-vzHe1w`. 2-week cycles; Georgina's bonus is monthly (tab "Georgina Bonus").
+  Current staff: Julia Miller, Adam Kozachyn, Ann Loyer, Lalita Sundari (owner), Mabry Cooper, Malynda Barakadyn,
+  Marty Bertoni, Georgina Mc Bain (programmer, 0%).
 
 ## Services menu (Services & Gift Guide)
 
