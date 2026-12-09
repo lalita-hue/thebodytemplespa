@@ -149,6 +149,14 @@ Text-to-book number on that page: +1 959-400-9242.
   Booked? | Service Booked (actually holds the client's name) | $ Value | If Not Booked — Why? | Amount Collected.
   Dropdown source list in column X; other tabs: Yearly Dashboard, Dropdown Lists, Category Report, Category by Source,
   Package Payments. File has macros (VBA).
+- Dec 9, 2026 update (new file "The_Body_Temple_Spa_Lead_Booking_Tracker_2026_Payroll.xlsm", sent to Lalita; not stored in
+  the repo because it holds client data): added payroll columns M–V to every month (Client Name | Booked By |
+  Appointment Date | Therapist | Service Done | Service Cost (paid) | Add-on | Add-on $ | Tip | Payroll Notes), a Staff tab
+  (name + commission %), a Payslip tab (pick therapist + cycle dates → summary, detailed breakdown, all-therapists table)
+  and a hidden "Payroll Data" tab. Decisions: appointment date separate from lead date; EVERY visit gets logged in the
+  tracker; add-ons on the same row; payslip calculates commission = % × (service + add-on), tips 100% to the therapist.
+  Commission %: Adam 33, Ann 60, Julia 33, Lalita 50, Mabry 33, Malynda 33, Marty 35.
+  Usage instructions / prompt: `payroll/lead-tracker-prompt.md`.
 
 ## Services menu (Services & Gift Guide)
 
