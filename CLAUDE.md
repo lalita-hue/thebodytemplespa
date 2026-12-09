@@ -135,6 +135,10 @@ Text-to-book number on that page: +1 959-400-9242.
   id `15ueU6Vd5ef6S9x3NW6awN-dRo3dxZ9kmnZIb-vzHe1w`. 2-week cycles; Georgina's bonus is monthly (tab "Georgina Bonus").
   Current staff: Julia Miller, Adam Kozachyn, Ann Loyer, Lalita Sundari (owner), Mabry Cooper, Malynda Barakadyn,
   Marty Bertoni, Georgina Mc Bain (programmer, 0%).
+- Files (Dec 9, 2026): Payroll sheet tabs go up to "Cycle NOV 22 - DEC 5 2026"; "Georgina Bonus Nov 2026" already exists
+  (79 visits + 30 add-ons → Tier 1 $42.50 / Tier 2 $82.00 / Tier 3 $121.50). Newest lead tracker in Drive:
+  `The_Body_Temple_Spa_Lead_Booking_Tracker_2026_Reconciled_Final.xlsm` (id 15CmB6674HVDsWayI6RBHP43DaU5JuUga, Excel with
+  macros, last edited by hello@ on Dec 9). The "Payroll + Lead Tracker" updates were emailed to Sebastián on Nov 24.
 
 ## Services menu (Services & Gift Guide)
 
