@@ -139,6 +139,16 @@ Text-to-book number on that page: +1 959-400-9242.
   (79 visits + 30 add-ons → Tier 1 $42.50 / Tier 2 $82.00 / Tier 3 $121.50). Newest lead tracker in Drive:
   `The_Body_Temple_Spa_Lead_Booking_Tracker_2026_Reconciled_Final.xlsm` (id 15CmB6674HVDsWayI6RBHP43DaU5JuUga, Excel with
   macros, last edited by hello@ on Dec 9). The "Payroll + Lead Tracker" updates were emailed to Sebastián on Nov 24.
+- Lead tracker goal (Lalita, Dec 9, 2026): ONE workbook for two jobs so nothing is tracked twice:
+  (1) daily leads (calls, messages, inquiries): source, service asked for, category, responded/booked, value → conversions
+  and marketing spend; (2) payroll: each appointment done that day by a specific therapist, plus tips and add-ons. Payroll
+  runs every 2 weeks, so it needs a Payslip window: pick a therapist (and cycle) and see all their tracked appointments
+  with tips and add-ons, plus a summary.
+- Tracker structure: monthly tabs (January–December); daily summary rows 4–34, MONTH TOTAL row 36, entry rows from row 40,
+  columns A–L: Date | Client Type | Source | Service Interested In | Category | Responded? | Conversation Started? |
+  Booked? | Service Booked (actually holds the client's name) | $ Value | If Not Booked — Why? | Amount Collected.
+  Dropdown source list in column X; other tabs: Yearly Dashboard, Dropdown Lists, Category Report, Category by Source,
+  Package Payments. File has macros (VBA).
 
 ## Services menu (Services & Gift Guide)
 
