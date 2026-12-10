@@ -175,6 +175,15 @@ Text-to-book number on that page: +1 959-400-9242.
   services were done, with commission on services + add-ons and tips 100% to the therapist. Done: date validation on
   A40 down to the entry area (and O) in every month; new file sent. Also found a broken formula in the Drive copy
   (December R40/R41, a dragged cell), fixed in the new file. No new data had been entered since the previous version.
+- Dec 10, 2026 (later): Lalita asked to delete columns I (Service Booked) and J ($ Value) and put Client Name right after
+  Client Type, **only on the December tab** (other months unchanged). Done; December is now A–T (see
+  `payroll/lead-tracker-prompt.md`). Before deleting, December data was moved: names typed in Client Type → Client Name;
+  therapist (and "/tip 25") from I → Therapist/Tip; $ Value → Service Cost ("145 - 10% off+ 130.5" → 130.5, original in
+  Payroll Notes); "Tip 24"/"20 tip" from the Why? column → Tip; "Georgina" in Amount Collected → Booked By. December Revenue
+  now = Service Cost + Add-on $. Reports (Category Report, Category by Source, Yearly Dashboard, Payslip) repointed.
+  Mabry still appears as therapist on Dec 8 (Sharon Troisi, Korean Lash Lift $125) but isn't on the Staff list.
+  Row 40 had a test entry from Lalita (Adam / Head & Face Massage / Foot Scrub, no date), kept.
+  Scripts (scratchpad, not repo): tbuild/build.py then tbuild/post_dec.py.
 
 ## Services menu (Services & Gift Guide)
 

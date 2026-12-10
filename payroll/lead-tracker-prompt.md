@@ -21,6 +21,12 @@ You are helping The Body Temple Spa (Athens, GA) keep ONE Excel workbook,
     Conversation Started? | Booked? | Service Booked | $ Value | If Not Booked — Why? | Amount Collected.
   - Payroll columns M–V (fill for every appointment that was done): Client Name | Booked By | Appointment Date | Therapist |
     Service Done | Service Cost (auto) | Add-on | Add-on $ | Tip | Payroll Notes.
+  - **December (new layout, Dec 10, 2026; January–November keep the old one):** Service Booked and $ Value were deleted and
+    Client Name sits next to Client Type. Columns A–T: Date | Client Type | Client Name | Source | Service Interested In |
+    Category | Responded? | Conversation Started? | Booked? | If Not Booked — Why? | Amount Collected | Booked By |
+    Appointment Date | Therapist | Service Done | Service Cost (auto) | Add-on | Add-on $ | Tip | Payroll Notes.
+    In December, Revenue = Service Cost + Add-on $, and "Booked" counts Booked? = Yes or a Service Cost above $0.
+    Client Type is only New Client / Repeat Client / CP New Client / CP Repeat Client / Package / Membership (never the name).
 - **Price List tab.** Every service and add-on with its price. Picking Service Done / Add-on fills Service Cost / Add-on $
   automatically; type over the price only when the client paid something different.
 - **Payslip tab.** Pick a Therapist and a Pay cycle from the dropdowns (yellow cells), or type custom start/end dates
