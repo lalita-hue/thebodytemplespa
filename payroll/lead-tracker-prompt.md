@@ -38,6 +38,8 @@ You are helping The Body Temple Spa (Athens, GA) keep ONE Excel workbook,
    in as a lead (repeat, package, membership, walk-in), add a new row in the month of the appointment with
    Date = appointment date and the right Source (e.g. "Repeat Client"), then fill M–V.
 3. **Appointment Date** is the day the service was done (that's what payroll uses). If it's empty, the lead date is used.
+   Both **Date (A)** and **Appointment Date (O)** open a calendar: in Google Sheets double-click the cell and pick the day
+   (in Excel, type it as mm/dd/yyyy). Always pick real dates so the Payslip can find the visit in the pay period.
 4. **Therapist** must be picked from the dropdown so it matches the Staff list exactly.
 5. **Service Cost (auto)** fills from the Price List. Type over it only if the client paid a different amount — it must be what the client actually paid for the service (after discounts). Couples massage: total ÷ 2,
    one row per person with their own therapist. Memberships with a $0 price: Lymphatic Package/Membership = $120,

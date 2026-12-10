@@ -170,6 +170,11 @@ Text-to-book number on that page: +1 959-400-9242.
   Live tracker in Drive: "The_Body_Temple_Spa_Lead_Booking_Tracker_2026_Payroll.xlsm", id `1GPVQU_EMAXIkGQ9QFG0jUt47rGHFMUMD`
   (capital I in "AXIk"). Claude can read/download it but can't edit it in place: it's an .xlsm (Sheets connector only edits
   native Google Sheets; Drive connector only changes files it created). To let Claude edit directly: File → Save as Google Sheets.
+- Dec 10, 2026: Lalita sent the link to the same .xlsm (opened in Sheets, not converted), so still not editable by Claude.
+  Asked for the **Date column (A) of every month to be a calendar picker** so the Payslip pay period shows exactly which
+  services were done, with commission on services + add-ons and tips 100% to the therapist. Done: date validation on
+  A40 down to the entry area (and O) in every month; new file sent. Also found a broken formula in the Drive copy
+  (December R40/R41, a dragged cell), fixed in the new file. No new data had been entered since the previous version.
 
 ## Services menu (Services & Gift Guide)
 
