@@ -185,6 +185,8 @@ Text-to-book number on that page: +1 959-400-9242.
   Row 40 had a test entry from Lalita (Adam / Head & Face Massage / Foot Scrub, no date), kept.
   Then Lalita also had the **Booked By column deleted** in December (its data too; "we don't really need it").
   December is now A–S. Payslip's Booked By shows blank for December.
+  Mabry added back to the Staff/therapist list at 33% ("she's still working with us"). Therapist list is now
+  Adam, Ann, Elvira, Lalita, Mabry, Malynda, Marty.
   Scripts (scratchpad, not repo): tbuild/build.py then tbuild/post_dec.py.
 
 ## Services menu (Services & Gift Guide)
