@@ -166,6 +166,10 @@ Text-to-book number on that page: +1 959-400-9242.
   incl. Vibration Plate Lymphatic Reset $15). Service Done (Q) and Add-on (S) are dropdowns from it; Service Cost (R) and
   Add-on $ (T) fill automatically, and can be typed over when the client paid a different price (discounts, packages).
   Lalita now opens the tracker in Google Sheets from Drive (uploaded as .xlsm).
+- Google Drive/Sheets connector is connected to the Google account that owns the spa documents (Lalita's coaching Gmail).
+  Live tracker in Drive: "The_Body_Temple_Spa_Lead_Booking_Tracker_2026_Payroll.xlsm", id `1GPVQU_EMAXIkGQ9QFG0jUt47rGHFMUMD`
+  (capital I in "AXIk"). Claude can read/download it but can't edit it in place: it's an .xlsm (Sheets connector only edits
+  native Google Sheets; Drive connector only changes files it created). To let Claude edit directly: File → Save as Google Sheets.
 
 ## Services menu (Services & Gift Guide)
 
