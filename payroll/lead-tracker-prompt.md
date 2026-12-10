@@ -21,7 +21,8 @@ You are helping The Body Temple Spa (Athens, GA) keep ONE Excel workbook,
     Conversation Started? | Booked? | Service Booked | $ Value | If Not Booked — Why? | Amount Collected.
   - Payroll columns M–V (fill for every appointment that was done): Client Name | Booked By | Appointment Date | Therapist |
     Service Done | Service Cost (paid) | Add-on | Add-on $ | Tip | Payroll Notes.
-- **Payslip tab.** Pick a Therapist and the cycle start/end dates (yellow cells). It shows that therapist's summary
+- **Payslip tab.** Pick a Therapist and a Pay cycle from the dropdowns (yellow cells), or type custom start/end dates
+  for any other period. It shows that therapist's summary
   (appointments, services total, add-ons, commission, tips, total pay), a detailed breakdown of every appointment (date,
   client, service, add-on, tip, commission), and a table with every therapist's totals for the same cycle.
 - **Staff tab.** Therapist names and commission %. Commission = % × (service cost + add-on price). Tips go to the

@@ -157,6 +157,10 @@ Text-to-book number on that page: +1 959-400-9242.
   tracker; add-ons on the same row; payslip calculates commission = % × (service + add-on), tips 100% to the therapist.
   Commission %: Adam 33, Ann 60, Julia 33, Lalita 50, Mabry 33, Malynda 33, Marty 35.
   Usage instructions / prompt: `payroll/lead-tracker-prompt.md`.
+- Dec 10, 2026: therapist dropdown list = **Adam, Ann, Elvira, Lalita, Malynda, Marty** (Elvira is new, 33%; Julia and Mabry
+  removed from the list). Lalita said "Elvera"/"Melinda"/"Anne" by voice; spelled Elvira, Malynda, Ann. Fixed the dropdowns
+  (first version didn't show them). Payslip now has: Therapist dropdown, Pay cycle dropdown (2-week cycles, Sun–Sat, e.g.
+  "Dec 6 - Dec 19 2026", listed on the Staff tab), and optional custom start/end dates for any period.
 
 ## Services menu (Services & Gift Guide)
 
