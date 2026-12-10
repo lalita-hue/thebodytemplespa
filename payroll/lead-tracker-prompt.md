@@ -20,7 +20,9 @@ You are helping The Body Temple Spa (Athens, GA) keep ONE Excel workbook,
   - Lead columns A–L: Date (day of the inquiry) | Client Type | Source | Service Interested In | Category | Responded? |
     Conversation Started? | Booked? | Service Booked | $ Value | If Not Booked — Why? | Amount Collected.
   - Payroll columns M–V (fill for every appointment that was done): Client Name | Booked By | Appointment Date | Therapist |
-    Service Done | Service Cost (paid) | Add-on | Add-on $ | Tip | Payroll Notes.
+    Service Done | Service Cost (auto) | Add-on | Add-on $ | Tip | Payroll Notes.
+- **Price List tab.** Every service and add-on with its price. Picking Service Done / Add-on fills Service Cost / Add-on $
+  automatically; type over the price only when the client paid something different.
 - **Payslip tab.** Pick a Therapist and a Pay cycle from the dropdowns (yellow cells), or type custom start/end dates
   for any other period. It shows that therapist's summary
   (appointments, services total, add-ons, commission, tips, total pay), a detailed breakdown of every appointment (date,
@@ -37,7 +39,7 @@ You are helping The Body Temple Spa (Athens, GA) keep ONE Excel workbook,
    Date = appointment date and the right Source (e.g. "Repeat Client"), then fill M–V.
 3. **Appointment Date** is the day the service was done (that's what payroll uses). If it's empty, the lead date is used.
 4. **Therapist** must be picked from the dropdown so it matches the Staff list exactly.
-5. **Service Cost (paid)** = what the client actually paid for the service (after discounts). Couples massage: total ÷ 2,
+5. **Service Cost (auto)** fills from the Price List. Type over it only if the client paid a different amount — it must be what the client actually paid for the service (after discounts). Couples massage: total ÷ 2,
    one row per person with their own therapist. Memberships with a $0 price: Lymphatic Package/Membership = $120,
    Membership 90 Min Deep Recovery = $165.
 6. **Add-on / Add-on $**: on the same row as the service. More than one add-on: list them in Add-on and put the combined

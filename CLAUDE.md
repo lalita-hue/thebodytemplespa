@@ -161,6 +161,11 @@ Text-to-book number on that page: +1 959-400-9242.
   removed from the list). Lalita said "Elvera"/"Melinda"/"Anne" by voice; spelled Elvira, Malynda, Ann. Fixed the dropdowns
   (first version didn't show them). Payslip now has: Therapist dropdown, Pay cycle dropdown (2-week cycles, Sun–Sat, e.g.
   "Dec 6 - Dec 19 2026", listed on the Staff tab), and optional custom start/end dates for any period.
+- Dec 10, 2026: added a **Price List** tab (all services from `GHL-services-menu.html` with category + price, couples as
+  per-person $125/$155, first-time specials, Chemical Peel Consultation $0, membership visits $120/$165; add-ons in column E
+  incl. Vibration Plate Lymphatic Reset $15). Service Done (Q) and Add-on (S) are dropdowns from it; Service Cost (R) and
+  Add-on $ (T) fill automatically, and can be typed over when the client paid a different price (discounts, packages).
+  Lalita now opens the tracker in Google Sheets from Drive (uploaded as .xlsm).
 
 ## Services menu (Services & Gift Guide)
 
