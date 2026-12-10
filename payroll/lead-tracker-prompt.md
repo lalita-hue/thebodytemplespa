@@ -22,8 +22,8 @@ You are helping The Body Temple Spa (Athens, GA) keep ONE Excel workbook,
   - Payroll columns M–V (fill for every appointment that was done): Client Name | Booked By | Appointment Date | Therapist |
     Service Done | Service Cost (auto) | Add-on | Add-on $ | Tip | Payroll Notes.
   - **December (new layout, Dec 10, 2026; January–November keep the old one):** Service Booked and $ Value were deleted and
-    Client Name sits next to Client Type. Columns A–T: Date | Client Type | Client Name | Source | Service Interested In |
-    Category | Responded? | Conversation Started? | Booked? | If Not Booked — Why? | Amount Collected | Booked By |
+    Client Name sits next to Client Type; Booked By was deleted too. Columns A–S: Date | Client Type | Client Name | Source |
+    Service Interested In | Category | Responded? | Conversation Started? | Booked? | If Not Booked — Why? | Amount Collected |
     Appointment Date | Therapist | Service Done | Service Cost (auto) | Add-on | Add-on $ | Tip | Payroll Notes.
     In December, Revenue = Service Cost + Add-on $, and "Booked" counts Booked? = Yes or a Service Cost above $0.
     Client Type is only New Client / Repeat Client / CP New Client / CP Repeat Client / Package / Membership (never the name).

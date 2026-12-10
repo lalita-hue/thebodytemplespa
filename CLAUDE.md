@@ -183,6 +183,8 @@ Text-to-book number on that page: +1 959-400-9242.
   now = Service Cost + Add-on $. Reports (Category Report, Category by Source, Yearly Dashboard, Payslip) repointed.
   Mabry still appears as therapist on Dec 8 (Sharon Troisi, Korean Lash Lift $125) but isn't on the Staff list.
   Row 40 had a test entry from Lalita (Adam / Head & Face Massage / Foot Scrub, no date), kept.
+  Then Lalita also had the **Booked By column deleted** in December (its data too; "we don't really need it").
+  December is now A–S. Payslip's Booked By shows blank for December.
   Scripts (scratchpad, not repo): tbuild/build.py then tbuild/post_dec.py.
 
 ## Services menu (Services & Gift Guide)
