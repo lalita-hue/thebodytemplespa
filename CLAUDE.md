@@ -106,4 +106,4 @@ business facts in this file.
 - Focus now: **offer, content and sales**: finish developing the programs, make content (carousels), and marketing.
 - The hire Lalita wanted is done. The Christmas tree is up at the spa.
 - Christmas content: post around Christmas, including a **gift-ideas carousel**.
-- Two items from the earlier plan are already done and are not to be added back to the plan (confirm which two).
+- Done, don't add back to the plan: **training with Alex** (the role-play sessions) and the **Sunday 5 p.m. webinar setup**.
