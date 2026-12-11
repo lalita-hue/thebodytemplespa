@@ -107,3 +107,9 @@ business facts in this file.
 - The hire Lalita wanted is done. The Christmas tree is up at the spa.
 - Christmas content: post around Christmas, including a **gift-ideas carousel**.
 - Done, don't add back to the plan: **training with Alex** (the role-play sessions) and the **Sunday 5 p.m. webinar setup**.
+- Programs: **Feminine Resurrection** (done), **7-Day GLP-1 Reset** (done, hosted on Kollab), **Hair Temple Blueprint**
+  (hair test, almost done), **Detox Him** and **Feminine Energy Masterclass** (still to build).
+- Content she wants: long-form YouTube videos and lives, reels, and carousels.
+- Two brands: **The Body Temple Spa** and **Lalita's personal brand**; content is sometimes interchangeable.
+  Lalita-brand content points to the **Gut Audit**, which ends with the 7-day reset offer.
+- Current plan: `content/planning/plan-dec-2026.md`.
