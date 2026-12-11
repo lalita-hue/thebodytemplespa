@@ -13,8 +13,9 @@ Focus: **offer, content, sales.** Already done (not on this plan): Alex training
 | Feminine Resurrection | Done | Sell it |
 | 7-Day GLP-1 Reset | Done, on Kollab | Sell it (Gut Audit tripwire) |
 | Hair Temple Blueprint (hair test) | Almost done | **Finish first, by Dec 19** |
-| Detox Him | To build | Next, January (YouTube outline "Detox Him First" already exists) |
-| Feminine Energy Masterclass | To build | After Detox Him |
+| Membership trifold (spa) | Needs more work | Fix it, by Dec 24 |
+| Feminine Energy Masterclass | To build | **Next, January** |
+| Detox Him | To build | After the Masterclass (YouTube outline "Detox Him First" already exists) |
 
 ## 2. Content
 Weekly rhythm:
@@ -37,9 +38,11 @@ Christmas:
 - [ ] Lalita-brand "gift to yourself" carousel
 - [ ] Film 1 long-form video or live; cut 3 reels from it
 - [ ] Hair Temple Blueprint: list what's left and work on it
+- [ ] Membership trifold: list what needs fixing
 
 ## Next week (Dec 18–24)
 - [ ] Hair Temple Blueprint finished by Dec 19
+- [ ] Membership trifold fixed
 - [ ] Last-minute gift card carousel/reel, Dec 20–22
 - [ ] 1 long-form video or live + 3 reels + 2 carousels
 - [ ] Look at the week's numbers (audit takers, resets sold)
