@@ -92,7 +92,8 @@ business facts in this file.
   Segment 1 Roots (~5 min, opens with "describe your journey with one song") → Segment 2 The Work + The Topic (~25 min) →
   Segment 3 The Counterpoint (~8 min: steelman critics, a cross-episode link, the objections people really have) →
   Segment 4 Practical Applications (~12–15 min: honest framing, who it's for/not, "what do they do tomorrow morning", where to find the guest) →
-  Closing: The Ascension Question, closing song, "the one truth". Then a ~60-second host opening, a ~20-second short version, and a "Still needed" list.
+  Closing: The Ascension Question, closing song, "the one truth", then the final closing question (asked LAST in EVERY interview, word for word):
+  "Imagine it's 20 years from now and we got it right — technology and human wellness truly working together. What does that world look like, and what part did your work play in building it?" Then a ~60-second host opening, a ~20-second short version, and a "Still needed" list.
 - Guest questionnaire Lalita sends: 1) what you do, 2) your story, 3) your turning point, 4) who you serve,
   5) what you hope people disagree with, 6) the biggest misconception about your work, 7) where to find you,
   8) your message to someone not sure they're ready to invest.

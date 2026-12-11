@@ -143,6 +143,9 @@
 
 *(Her own answer, for reference: suffering is not normal. Kitty issues, PMOS, perimenopause, none of it is something you just have to live with. There is help.)*
 
+**The closing question:**
+- Imagine it's 20 years from now and we got it right — technology and human wellness truly working together. What does that world look like, and what part did your work play in building it?
+
 🎙️ *End of The Ascension Room: [Guest name], the Juicy Kitty Kare Queen*
 
 ---
