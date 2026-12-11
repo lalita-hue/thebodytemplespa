@@ -100,3 +100,10 @@ business facts in this file.
 - Episodes so far: Rodrigo Serrudo (Virtus Artifex, strength coach; outline on branch `claude/membership-landing-page-zzgwcu`),
   Chris Verdi (Muscle Activation Techniques), Juicy Kitty Kare Queen (vaginal/"kitty" health, Skool community;
   `podcast/ascension-room-juicy-kitty-kare-queen.md`).
+
+## Priorities (updated Dec 11, 2026)
+
+- Focus now: **offer, content and sales**: finish developing the programs, make content (carousels), and marketing.
+- The hire Lalita wanted is done. The Christmas tree is up at the spa.
+- Christmas content: post around Christmas, including a **gift-ideas carousel**.
+- Two items from the earlier plan are already done and are not to be added back to the plan (confirm which two).
