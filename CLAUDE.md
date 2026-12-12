@@ -84,3 +84,11 @@ business facts in this file.
 - GHL calendars: Body Sculpting services, Personalized Acne Consultation, Mabry's Personal Calendar,
   Lalita Sundari's Personal Calendar, Malynda's Practicioner Calendar, Virtual Assistant's Personal Calendar.
 - GHL workflows can't be created via API; they're built in the dashboard.
+
+## Client follow-up texts
+
+- Tone for lead/client follow-ups (SMS from GHL): **luxury concierge**. Warm and attentive, "we take care
+  of the details for you", never pushy or salesy. End with a gentle choice that leads to a decision
+  (a day and time, or "not right now, check back later").
+- Dec 2026: drafted a follow-up for Brittany Carroll (lead from Google Ads, body contouring). She said she'd
+  book after Thanksgiving and hadn't yet.
