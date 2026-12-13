@@ -85,6 +85,7 @@ business facts in this file.
   Counts down to the weekly webinar, every Sunday 5:00 p.m. Eastern (spa time zone America/New_York, Athens GA),
   shows "We're live now" for 90 minutes, then rolls to the next Sunday. Settings at the top of the script:
   WEEKLY_DAY/HOUR/MINUTE, FIXED_DATE (one-time date), LIVE_MINUTES, JOIN_URL (button hidden while empty).
+  Live page (artifact, private to Lalita until she shares it): https://claude.ai/artifact/DidAW2LLy5ibRC8GQUvfSS
 
 ## Automations
 
