@@ -82,7 +82,7 @@ business facts in this file.
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
 
 - **Feminine Gut Webinar countdown**: `GHL-feminine-gut-webinar-countdown.html` (made Dec 13, 2026), peach glow look.
-  Counts down to the weekly webinar, every Sunday 5:00 p.m. Eastern (spa time zone America/New_York, Athens GA),
+  Counts down to the weekly webinar, every Sunday 5:15 p.m. Eastern (spa time zone America/New_York, Athens GA),
   shows "We're live now" for 90 minutes, then rolls to the next Sunday. Settings at the top of the script:
   WEEKLY_DAY/HOUR/MINUTE, FIXED_DATE (one-time date), LIVE_MINUTES, JOIN_URL (button hidden while empty).
   Live page (artifact, private to Lalita until she shares it): https://claude.ai/artifact/DidAW2LLy5ibRC8GQUvfSS
@@ -116,7 +116,7 @@ business facts in this file.
 - Focus now: **offer, content and sales**: finish developing the programs, make content (carousels), and marketing.
 - The hire Lalita wanted is done. The Christmas tree is up at the spa.
 - Christmas content: post around Christmas, including a **gift-ideas carousel**.
-- Done, don't add back to the plan: **training with Alex** (the role-play sessions) and the **Sunday 5 p.m. webinar setup**.
+- Done, don't add back to the plan: **training with Alex** (the role-play sessions) and the **Sunday 5:15 p.m. webinar setup**.
 - Programs: **Feminine Resurrection** (done), **7-Day GLP-1 Reset** (done, hosted on Kollab), **Hair Temple Blueprint**
   (hair test, almost done), **Feminine Energy Masterclass** (build next) then **Detox Him** (Lalita chose this order on Dec 11).
 - **Membership trifold** (spa) needs more work; it's on the plan.
