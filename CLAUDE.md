@@ -81,6 +81,11 @@ business facts in this file.
   skin, metabolic age), no price in the picture; the price shows only in the page text ($27, normally $69).
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
 
+- **Feminine Gut Webinar countdown**: `GHL-feminine-gut-webinar-countdown.html` (made Dec 13, 2026), peach glow look.
+  Counts down to the weekly webinar, every Sunday 5:00 p.m. Eastern (spa time zone America/New_York, Athens GA),
+  shows "We're live now" for 90 minutes, then rolls to the next Sunday. Settings at the top of the script:
+  WEEKLY_DAY/HOUR/MINUTE, FIXED_DATE (one-time date), LIVE_MINUTES, JOIN_URL (button hidden while empty).
+
 ## Automations
 
 - Esthetics pre-care automations (facials, waxing, lash & brow, chemical peels): `automations/esthetics.md`.
