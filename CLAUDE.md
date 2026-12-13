@@ -70,11 +70,14 @@ business facts in this file.
 
 - **The Feminine Gut** (by The Body Temple Spa) quiz funnel: `GHL-feminine-gut-audit.html`.
   "Feminine GLP-1 & Hormone Gut Audit", 12 questions in 3 pillars, lead gate posting to a GHL inbound
-  webhook, results + $37 tripwire ("7-Day Feminine GLP-1 & Nervous System Reset"; bonus 14 days VIP in
+  webhook, results + $27 tripwire, shown as a "Unique offer, normally $69" (was $37 until Dec 13, 2026) ("7-Day Feminine GLP-1 & Nervous System Reset"; bonus 14 days VIP in
   The Feminine Gut, Radiant Self Premium $79/mo, on Kollab). Upsell: Sovereign Self 1-on-1 VIP Coaching.
   Settings at top of the script: GHL_WEBHOOK_URL, CHECKOUT_URL, COACHING_URL.
-  Look: night-bloom (deep indigo, violet, sunset orange) from Lalita's flower photo; dragonfly from the
-  spa logo at the top. Lead form asks first name, email and phone (all required).
+  Look (since Dec 13, 2026): "peach glow", a light cream, peach and sunset-orange gradient with fine grain, from
+  Lalita's color photo (replaced the earlier dark night-bloom look). The offer box on the results page has a clear,
+  light background. Dragonfly from the spa logo at the top. Lead form asks first name, last name, email and phone
+  (all required). Webhook and checkout URLs are set; coaching link is hidden (empty).
+  The offer image still says "$37 one-time payment" inside the picture; it needs a new image with $27.
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
 
 ## Automations
