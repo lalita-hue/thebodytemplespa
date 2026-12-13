@@ -77,7 +77,8 @@ business facts in this file.
   Lalita's color photo (replaced the earlier dark night-bloom look). The offer box on the results page has a clear,
   light background. Dragonfly from the spa logo at the top. Lead form asks first name, last name, email and phone
   (all required). Webhook and checkout URLs are set; coaching link is hidden (empty).
-  The offer image still says "$37 one-time payment" inside the picture; it needs a new image with $27.
+  Offer banner (Dec 13, 2026): Lalita's peach banner (reset mockup + "Lalita's personal progress": before/after,
+  skin, metabolic age), no price in the picture; the price shows only in the page text ($27, normally $69).
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
 
 ## Automations
