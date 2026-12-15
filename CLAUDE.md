@@ -91,6 +91,12 @@ business facts in this file.
   Look: night-bloom (deep indigo, violet, sunset orange) from Lalita's flower photo; dragonfly from the
   spa logo at the top. Lead form asks first name, email and phone (all required).
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
+- **Reset purchase thank-you page** (after the $37 7-Day Feminine GLP-1 & Hormone Reset checkout):
+  `GHL-reset-thankyou.html`. In the spa's brand colors (BRAND-COLORS.md: porcelain/blush ground, apricot
+  glow, terracotta buttons, ink text); the white dragonfly logo sits on an apricot badge.
+  Support contact on it: phone (959) 400-9242, email hello@thebodytemplespas.com.
+- **Brand colors = the spa logo palette in `BRAND-COLORS.md` / `brand-tokens.css`.** When Lalita says
+  "my brand colors", use these (not the night-bloom funnel palette).
 
 ## Automations
 
