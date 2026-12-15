@@ -65,6 +65,9 @@ business facts in this file.
   (Nov 2026). Earlier outline: "Detox Him First".
 - **The Hair Temple Blueprint** (community course; formerly "Insight Program"): hair test (HTMA) +
   supplements + teaching members to read their results. Outline: `content/hair-temple-blueprint.md`.
+- **John — Monetizing Magic** (monetizingmagic.com): helps "lightleaders" (healers, spiritual coaches)
+  monetize their magic. Former meditation teacher and Buddhist monk. His interview answers and his dad's
+  "King Goodheart Song" chorus: `content/monetizing-magic-john-interview.md`.
 
 ## Funnels / widgets
 
