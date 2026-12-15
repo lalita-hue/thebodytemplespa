@@ -65,9 +65,16 @@ business facts in this file.
   (Nov 2026). Earlier outline: "Detox Him First".
 - **The Hair Temple Blueprint** (community course; formerly "Insight Program"): hair test (HTMA) +
   supplements + teaching members to read their results. Outline: `content/hair-temple-blueprint.md`.
+- **The Ascension Room**: Lalita's podcast ("Let's ascend."). Episode structure: Pre-interview host notes
+  (theme, framing question, philosophy, sensitive ground, Hybrid Cinematic cues) → Cinematic cold open →
+  Segment 1 Roots (~5 min, opens with the song question) → Segment 2 The Work + The Subject (~25 min) →
+  Segment 3 The Bigger Picture (~10 min) → Segment 4 Practical Applications (8–12 min) → Closing /
+  Ascension Question (20-years-from-now question). Source docs in Google Drive ("TAR - Brand Structure",
+  "The Ascension Room — Ann Loyer"). Episode outlines go in `content/ascension-room-<guest>.md`.
 - **John — Monetizing Magic** (monetizingmagic.com): helps "lightleaders" (healers, spiritual coaches)
   monetize their magic. Former meditation teacher and Buddhist monk. His interview answers and his dad's
-  "King Goodheart Song" chorus: `content/monetizing-magic-john-interview.md`.
+  "King Goodheart Song" chorus: `content/monetizing-magic-john-interview.md`. His Ascension Room
+  episode: `content/ascension-room-john-monetizing-magic.md`.
 
 ## Funnels / widgets
 
