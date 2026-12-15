@@ -75,6 +75,11 @@ business facts in this file.
   monetize their magic. Former meditation teacher and Buddhist monk. His interview answers and his dad's
   "King Goodheart Song" chorus: `content/monetizing-magic-john-interview.md`. His Ascension Room
   episode: `content/ascension-room-john-monetizing-magic.md`.
+- **Ann Loyer** (team; Health Habitat Coach & LMT, works through The Body Temple Spa in Athens, Georgia).
+  Philosophy: "The Art of Healthy Living" (not just building a healthier home, but inhabiting it
+  healthily). Sign-off: "Share and multiply." Song: "What a Wonderful World" (Dec 2026 answers; her Oct
+  answers said "Here Comes the Sun"). Keep family, clients and prior occupants of renovated homes private.
+  Interview: `content/ann-loyer-interview.md`. Episode: `content/ascension-room-ann-loyer.md`.
 
 ## Funnels / widgets
 
