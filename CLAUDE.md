@@ -91,7 +91,14 @@ business facts in this file.
   therapist on "Staff" (Adam 33%, Ann 60%, Elvira 33%, Lalita 50%, Mabry 33%, Malynda 33%, Marty 35%, Kira 40% (added Dec 2026));
   commission = % × (services + add-ons), plus tips.
 - December 2026 tab uses a different column layout from Jan–Nov (Therapist L, Service Done M, Service Cost N,
-  Add-on O, Add-on $ P, Tip Q; no Appointment Date / Booked By columns). Payroll Data's December block must point there.
+  Add-on O, Add-on $ P, Tip Q, **Appointment Date T, Status U**; no Booked By). Payroll Data's December block points there.
+  Jan–Nov 2026: Appointment Date is column O, Status is column W.
+- **Pay follows the Appointment Date, lead cost follows the lead Date (col A)** (Lalita, Dec 2026). A lead logged in
+  December for a January appointment is paid in the January cycle. Blank appointment date = not paid; the payslip
+  shows "Missing appt date (not paid)". Status is filled only when the visit didn't happen (No-show / Cancelled /
+  Rescheduled); those rows drop out of payroll. Blank Status = done, so the payslip stays automatic.
+- 2027 tabs ("January 2027" … "December 2027") were added with the December layout; they feed Payroll Data and a
+  2027 table on the Yearly Dashboard (rows 19-33). Category Report / Category by Source still cover 2026 only.
 - "Price List" col D = **CP Price (ClassPass)**. Used automatically when Client Type starts with "CP",
   Source = ClassPass, or the client name has "(CP)".
 - ClassPass (CP) prices from GHL, Dec 2026: Facials: Ultra Sonic Skin Scrubber $72, Luminous Facial Lift $87,
