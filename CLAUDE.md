@@ -88,7 +88,7 @@ business facts in this file.
 ## Payroll tracker (Lead Booking Tracker 2026 Payroll .xlsm)
 
 - Sheets: monthly tabs → hidden "Payroll Data" → "Payslip" (pick therapist + 2-week cycle). Commission % per
-  therapist on "Staff" (Adam 33%, Ann 60%, Elvira 33%, Lalita 50%, Mabry 33%, Malynda 33%, Marty 35%);
+  therapist on "Staff" (Adam 33%, Ann 60%, Elvira 33%, Lalita 50%, Mabry 33%, Malynda 33%, Marty 35%, Kira 40% (added Dec 2026));
   commission = % × (services + add-ons), plus tips.
 - December 2026 tab uses a different column layout from Jan–Nov (Therapist L, Service Done M, Service Cost N,
   Add-on O, Add-on $ P, Tip Q; no Appointment Date / Booked By columns). Payroll Data's December block must point there.
