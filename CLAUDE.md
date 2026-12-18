@@ -95,7 +95,7 @@ business facts in this file.
   Service Interested G, Category H, Responded I, Conversation J, Booked? K, If Not Booked L, Amount Collected M,
   Therapist N, Service Done O, Service Cost P, Add-on Q, Add-on $ R, Tip S, Payroll Notes T; no Booked By.
   The daily summary at the top (rows 3-36, cols A-H) did not move. Payroll Data points at these columns.
-  Jan–Nov 2026: Appointment Date is column O, Status is column W.
+  Jan–Nov 2026 keep their old layout on purpose (Lalita, Dec 2026): Appointment Date is column O, Status is column W.
 - **Pay follows the Appointment Date, lead cost follows the lead Date (col A)** (Lalita, Dec 2026). A lead logged in
   December for a January appointment is paid in the January cycle. Blank appointment date = not paid; the payslip
   shows "Missing appt date (not paid)". Status is filled only when the visit didn't happen (No-show / Cancelled /
