@@ -90,8 +90,11 @@ business facts in this file.
 - Sheets: monthly tabs → hidden "Payroll Data" → "Payslip" (pick therapist + 2-week cycle). Commission % per
   therapist on "Staff" (Adam 33%, Ann 60%, Elvira 33%, Lalita 50%, Mabry 33%, Malynda 33%, Marty 35%, Kira 40% (added Dec 2026));
   commission = % × (services + add-ons), plus tips.
-- December 2026 tab uses a different column layout from Jan–Nov (Therapist L, Service Done M, Service Cost N,
-  Add-on O, Add-on $ P, Tip Q, **Appointment Date T, Status U**; no Booked By). Payroll Data's December block points there.
+- December 2026 + all 2027 tabs: lead tracker columns (row 39 header, data from row 40) are Date A, Client Type B,
+  Client Name C, **Appointment Date D, Status E** (Lalita wants these right after Client Name), Source F,
+  Service Interested G, Category H, Responded I, Conversation J, Booked? K, If Not Booked L, Amount Collected M,
+  Therapist N, Service Done O, Service Cost P, Add-on Q, Add-on $ R, Tip S, Payroll Notes T; no Booked By.
+  The daily summary at the top (rows 3-36, cols A-H) did not move. Payroll Data points at these columns.
   Jan–Nov 2026: Appointment Date is column O, Status is column W.
 - **Pay follows the Appointment Date, lead cost follows the lead Date (col A)** (Lalita, Dec 2026). A lead logged in
   December for a January appointment is paid in the January cycle. Blank appointment date = not paid; the payslip
