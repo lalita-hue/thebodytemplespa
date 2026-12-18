@@ -84,3 +84,30 @@ business facts in this file.
 - GHL calendars: Body Sculpting services, Personalized Acne Consultation, Mabry's Personal Calendar,
   Lalita Sundari's Personal Calendar, Malynda's Practicioner Calendar, Virtual Assistant's Personal Calendar.
 - GHL workflows can't be created via API; they're built in the dashboard.
+
+## Payroll tracker (Lead Booking Tracker 2026 Payroll .xlsm)
+
+- Sheets: monthly tabs → hidden "Payroll Data" → "Payslip" (pick therapist + 2-week cycle). Commission % per
+  therapist on "Staff" (Adam 33%, Ann 60%, Elvira 33%, Lalita 50%, Mabry 33%, Malynda 33%, Marty 35%);
+  commission = % × (services + add-ons), plus tips.
+- December 2026 tab uses a different column layout from Jan–Nov (Therapist L, Service Done M, Service Cost N,
+  Add-on O, Add-on $ P, Tip Q; no Appointment Date / Booked By columns). Payroll Data's December block must point there.
+- "Price List" col D = **CP Price (ClassPass)**. Used automatically when Client Type starts with "CP",
+  Source = ClassPass, or the client name has "(CP)".
+- ClassPass (CP) prices from GHL, Dec 2026: Facials: Ultra Sonic Skin Scrubber $72, Luminous Facial Lift $87,
+  Royalty Dermaplaning 60 min $99. Lymphatic: 100 min Drainage Sculpting $177, 60 min Drainage Sculpting $78,
+  30 min Drainage Sculpting $42, 30 min Lymphatic Sculpting Facial $33, 60 min Lymphatic Complete Detox $84.
+  Massages: 60/90 min Deep Recovery First-Time $75/$99, 30 min Swedish $18, 60/90 min Swedish $72/$90,
+  60/90 min Couples $150/$186 (for the pair; $75/$93 per person), 90/120 min Hot Oil Body Scrub $129/$165,
+  45/75 min Sciatica $75/$93, 60/90 min Deep Recovery Anti-inflammatory $102/$117, 30 min Scalp $39,
+  30 min Neck $42, 60/90 min Prenatal $75/$93, 30/60 min Myofascial $45/$78,
+  30/45/60/90 min Sport Therapeutic $45/$63/$78/$102. Body Sculpting: HourGlass Non Invasive Lipo $189,
+  Bridal Package $900. (CP Womens Health and CP Waxing have 1 service each, prices not yet recorded.)
+- GHL add-ons (31): 15 Min Extra Time $45, 24K Eye Bags Mask $10, 30 Min Extra Upgrade $65,
+  Anti-inflammatory Muscle Cream $15, Aromatherapy $10, Brazilian Ombre Brows PMU $555, Deep Pore Extractions $15,
+  Dermaplaning $45, Foot Hydration $15, Foot Scrub $25, Full Lip Color PMU $555, Hand Hydration $15,
+  Heated Bamboo Stick $15, Hot Stones $15, Infrared Sauna Blanket 30 min $65, Korean Lash Lift $85, LED Mask $35,
+  Lip Blush $555, Lymphatic Facial $65, Massage Gun $10, Nipples wax $16, Oil Scalp Massage $45,
+  Post-Op Anti-inflammatory Oil $15, Professional Eyebrow Design $45, Reflexology 30 min $55,
+  Scalp Massage Upgrade 15 min $45, Sound Healing $65, Stomach Strip $19, Vacuum Sculpt Pro $65, Vajacial $65,
+  Vibration Plate Lymphatic Reset $15.
