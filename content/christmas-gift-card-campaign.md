@@ -1,0 +1,101 @@
+# Christmas 2026 Gift Card Campaign (DRAFT, not sent)
+
+**Angle (Lalita, Dec 19 2026):** for people who still haven't bought a Christmas gift. A gift card is the
+super easy answer, and it's a better gift: an experience instead of another object.
+No discount. Fill in `[GIFT CARD LINK]` and `[SPA PHONE]` before sending.
+
+Plan: 3 emails + 2 texts between Dec 20 and Dec 24.
+
+---
+
+## Email 1: send Sat Dec 20
+
+**Subject:** Still need a gift? This one's easy.
+**Preview text:** Skip the store. Give them a day that's all theirs.
+
+Hi {first_name},
+
+Christmas is almost here. If there's still someone on your list, we have the easiest answer.
+
+**Give an experience, not another thing.**
+
+Most of what we unwrap ends up in a drawer. But a massage, a facial or a lymphatic session? That's
+something they'll actually feel, and remember. An hour where nobody needs anything from them.
+
+A Body Temple Spa gift card lets them choose what their body needs most:
+
+- A deep recovery massage to melt the stress of the year
+- A glowing facial before New Year's
+- Lymphatic drainage to feel light and reset after the holidays
+
+No wrapping, no shipping, no guessing their size.
+
+**[Get a Gift Card →]([GIFT CARD LINK])**
+
+Prefer to talk to us? Call [SPA PHONE] and we'll take care of it.
+
+With love,
+Lalita & The Body Temple Spa team
+
+*The Future Is Yours.*
+© 2026 The Body Temple Spa. All rights reserved.
+
+---
+
+## Email 2: send Tue Dec 23
+
+**Subject:** The gift you can still give tonight
+**Preview text:** No shipping. No lines. Just a day of self care.
+
+Hi {first_name},
+
+Shipping deadlines have passed and the stores are packed. Here's the good news: there's still a gift
+you can give without leaving the house.
+
+A Body Temple Spa gift card is a gift of time, rest and feeling good in their body. Mom, your partner,
+your best friend, the one who takes care of everyone else: this is how you take care of them.
+
+**[Give the Gift of Self Care →]([GIFT CARD LINK])**
+
+Self care is self love. Give some this Christmas.
+
+Lalita & The Body Temple Spa team
+
+*The Future Is Yours.*
+© 2026 The Body Temple Spa. All rights reserved.
+
+---
+
+## Email 3: send Wed Dec 24 (morning)
+
+**Subject:** It's not too late 🎄
+**Preview text:** A last-minute gift that doesn't look last-minute.
+
+Hi {first_name},
+
+It's Christmas Eve. If you're still empty-handed, don't panic.
+
+A spa gift card doesn't look last-minute. It looks thoughtful. It says: *you deserve a break, and I
+noticed.*
+
+**[Get a Gift Card Now →]([GIFT CARD LINK])**
+
+Merry Christmas from all of us,
+Lalita & The Body Temple Spa team
+
+*The Future Is Yours.*
+© 2026 The Body Temple Spa. All rights reserved.
+
+---
+
+## Text 1: send Sun Dec 21
+
+> The Body Temple Spa: Still need a Christmas gift? Give an experience, not another thing 🎁
+> Spa gift cards, no wrapping needed: [GIFT CARD LINK]
+> Reply STOP to opt out
+
+## Text 2: send Wed Dec 24
+
+> The Body Temple Spa: Last-minute gift? A spa day beats another sweater 🎄
+> Get a gift card today: [GIFT CARD LINK]
+> Reply STOP to opt out

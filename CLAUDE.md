@@ -63,6 +63,8 @@ business facts in this file.
 - Topics so far: "Is It My Hormones or My Gut?", "Is This Really a Toxic Relationship?",
   "Why Successful Women Attract Relationships That Drain Their Bodies"
   (Nov 2026). Earlier outline: "Detox Him First".
+- Email/SMS campaigns live in `content/`. Christmas 2026 gift card campaign: `content/christmas-gift-card-campaign.md`
+  (angle: still need a gift? gift cards are the easy answer; give experiences, not objects; no discount).
 - **The Hair Temple Blueprint** (community course; formerly "Insight Program"): hair test (HTMA) +
   supplements + teaching members to read their results. Outline: `content/hair-temple-blueprint.md`.
 
