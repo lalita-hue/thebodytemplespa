@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Feminine Gut · Live Countdown</title>
+<style>
+  :root{--night:#14123A;--plum:#2A1E63;--violet:#B9A2F5;--sunset:#FF8A3D;--rose:#F2557A;--text:#F6F0FA;--muted:#C2B9DC;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    color:var(--text);font-family:"Helvetica Neue",Arial,sans-serif;overflow:hidden;padding:4vh 4vw;
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 108%,rgba(255,138,61,.55) 0%,rgba(242,85,122,.28) 38%,transparent 70%),
+      radial-gradient(ellipse 60% 50% at 15% 0%,rgba(185,162,245,.22) 0%,transparent 70%),
+      linear-gradient(180deg,#1C1A50 0%,#120F31 100%);
+  }
+  .fly{width:clamp(56px,7vw,96px);height:auto;margin-bottom:2vh;opacity:.95;animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .eyebrow{font-size:clamp(12px,1.4vw,18px);letter-spacing:.3em;text-transform:uppercase;color:#FFA86B;font-weight:600;margin-bottom:1.5vh}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(36px,6.5vw,96px);line-height:1.05;margin-bottom:1vh}
+  h1 em{font-style:italic;background:linear-gradient(100deg,#C9B4FF,#FF9A5C);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:clamp(16px,2vw,26px);color:var(--muted);margin-bottom:5vh}
+  .clock{display:flex;gap:clamp(12px,2.5vw,40px);align-items:flex-start;justify-content:center}
+  .unit{min-width:clamp(110px,15vw,230px);padding:clamp(14px,2.2vw,30px) clamp(10px,1.5vw,24px);border-radius:24px;
+    background:rgba(255,255,255,.06);border:1px solid rgba(185,162,245,.35);backdrop-filter:blur(6px)}
+  .num{font-family:Georgia,serif;font-variant-numeric:tabular-nums;font-size:clamp(64px,10vw,170px);line-height:1;color:#fff}
+  .lbl{margin-top:1vh;font-size:clamp(11px,1.2vw,16px);letter-spacing:.25em;text-transform:uppercase;color:var(--violet)}
+  .sep{font-family:Georgia,serif;font-size:clamp(56px,8vw,140px);line-height:1.1;color:rgba(255,168,107,.8)}
+  .live{display:none;font-family:Georgia,serif;font-size:clamp(56px,10vw,160px);font-weight:600;
+    background:linear-gradient(120deg,#FF8A3D,#F2557A);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .dot{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:#F2557A;margin-right:.25em;vertical-align:middle;animation:pulse 1.2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .done .clock{display:none}.done .live{display:block}
+  footer{position:fixed;bottom:2.5vh;left:0;right:0;font-size:clamp(11px,1vw,14px);color:var(--muted);letter-spacing:.05em}
+  footer b{color:#FFA86B;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+</style>
+</head>
+<body>
+  <svg class="fly" viewBox="0 0 120 120" aria-hidden="true">
+    <defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#C9B4FF"/><stop offset="1" stop-color="#FF9A5C"/></linearGradient></defs>
+    <g fill="url(#w)" opacity=".85">
+      <ellipse cx="34" cy="42" rx="28" ry="10" transform="rotate(-18 34 42)"/>
+      <ellipse cx="86" cy="42" rx="28" ry="10" transform="rotate(18 86 42)"/>
+      <ellipse cx="38" cy="60" rx="22" ry="8" transform="rotate(14 38 60)"/>
+      <ellipse cx="82" cy="60" rx="22" ry="8" transform="rotate(-14 82 60)"/>
+    </g>
+    <rect x="57" y="32" width="6" height="74" rx="3" fill="#FFE2C8"/>
+    <circle cx="60" cy="28" r="6" fill="#FFE2C8"/>
+  </svg>
+  <p class="eyebrow">by The Body Temple Spa</p>
+  <h1>The <em>Feminine Gut</em> · Live</h1>
+  <p class="sub">Today at 5:15 PM ET</p>
+
+  <div class="clock" role="timer" aria-live="off">
+    <div class="unit"><div class="num" id="m">00</div><div class="lbl">Minutes</div></div>
+    <div class="sep">:</div>
+    <div class="unit"><div class="num" id="s">00</div><div class="lbl">Seconds</div></div>
+  </div>
+  <div class="live"><span class="dot"></span>We're Live</div>
+
+  <footer><b>The Future Is Yours</b> &nbsp;·&nbsp; © 2026 The Body Temple Spa. All rights reserved.</footer>
+
+<script>
+  // Live start: Dec 20, 2026, 5:15 PM Eastern
+  const TARGET = new Date('2026-12-20T17:15:00-05:00').getTime();
+  const m = document.getElementById('m'), s = document.getElementById('s');
+  function tick(){
+    const left = Math.max(0, Math.round((TARGET - Date.now())/1000));
+    const mins = Math.floor(left/60), secs = left%60;
+    m.textContent = String(mins).padStart(2,'0');
+    s.textContent = String(secs).padStart(2,'0');
+    if(left===0){ document.body.classList.add('done'); clearInterval(t); }
+  }
+  const t = setInterval(tick, 250); tick();
+</script>
+</body>
+</html>
