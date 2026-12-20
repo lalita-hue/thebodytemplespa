@@ -109,8 +109,9 @@ Lalita & The Body Temple Spa team
 
 ## Email 4: send Thu Dec 24 (morning)
 
-**Subject:** It's not too late 🎄
-**Preview text:** A last-minute gift that doesn't look last-minute.
+**Subject:** Last-minute gift, done in minutes 🎄
+**Preview text:** Buy it online in minutes. No wrapping, no lines.
+*(Other subject options: "The fastest gift you'll buy today 🎄" · "Forgot a gift? Fixed in minutes" · "Super easy. Super fast. 🎁")*
 
 Hi {first_name},
 
