@@ -102,6 +102,8 @@ business facts in this file.
   **Deleting or inserting rows on a month tab breaks Payroll Data** (it points at fixed rows): deleted rows give
   #REF! on the Payslip, inserted rows are silently skipped. Fix = rebuild that month's Payroll Data block
   (December block = Payroll Data rows 6375-6947 → December rows 40-612). Tell the team to clear rows, not delete/insert.
+  December appointment dates were first copied from the lead date (marked yellow); they were checked against GHL
+  appointments (`GET /contacts/<id>/appointments`) in Dec 2026 and fixed. Yellow left = not found in GHL, team to confirm.
   Jan–Nov 2026 keep their old layout on purpose (Lalita, Dec 2026): Appointment Date is column O, Status is column W.
 - **Pay follows the Appointment Date, lead cost follows the lead Date (col A)** (Lalita, Dec 2026). A lead logged in
   December for a January appointment is paid in the January cycle. Blank appointment date = not paid; the payslip
