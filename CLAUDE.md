@@ -82,8 +82,10 @@ business facts in this file.
 - **Payroll tracker** = "The Body Temple Spa Lead Booking Tracker 2026 Payroll"
   (ID `1zqFbJeM5V5r3h8FG7YJ5sMYg2ULZF6qeoc06Q0IK_ic`), owned by thewomenstemplecoaching@gmail.com.
   Older payroll sheets in Drive ("Payroll", "Payroll System - ...") aren't this one.
-- The Google Sheets connector must be connected to thewomenstemplecoaching@gmail.com (same account as
-  Drive), or it can't open these files ("Spreadsheet not found").
+  Tabs: Yearly Dashboard, Payslip, January–December (2026), January–December 2027, Dropdown Lists,
+  Category Report, Category by Source, Package Payments, Price List, Staff, Payroll Data, plus an empty Sheet1.
+- The Google Sheets connector is connected to thewomenstemplecoaching@gmail.com (same account as
+  Drive), reconnected Dec 20, 2026. If it ever says "Spreadsheet not found", it's on the wrong account.
 
 ## Automations
 
