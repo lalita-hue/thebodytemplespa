@@ -47,6 +47,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 
 ## Brand
 
+- **Gift card page:** https://thebodytemplespas.com/giftcards (use in all gift card promos).
+
 - **Slogan: "The Future Is Yours."** Use it in footers and brand copy (exactly these words, nothing added).
 - The logo's small tagline reads "Self care is self love". It is not the slogan.
 - Logo: a dragonfly over "THE BODY TEMPLE SPA" on a peach/orange glow.

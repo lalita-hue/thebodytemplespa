@@ -2,7 +2,7 @@
 
 **Angle (Lalita, Dec 19 2026):** for people who still haven't bought a Christmas gift. A gift card is the
 super easy answer, and it's a better gift: an experience instead of another object.
-No discount. Fill in `[GIFT CARD LINK]` and `[SPA PHONE]` before sending.
+No discount. Fill in `https://thebodytemplespas.com/giftcards` and `[SPA PHONE]` before sending.
 
 **Schedule: Mon Dec 21 – Fri Dec 25** (Lalita starts Monday)
 
@@ -38,9 +38,9 @@ A Body Temple Spa gift card lets them choose what their body needs most:
 
 No wrapping, no shipping, no guessing their size.
 
-**[Get a Gift Card →]([GIFT CARD LINK])**
+**[Get a Gift Card →](https://thebodytemplespas.com/giftcards)**
 
-Prefer to talk to us? Call [SPA PHONE] and we'll take care of it.
+Prefer to talk to us? Just reply to this email and we'll take care of it.
 
 With love,
 Lalita & The Body Temple Spa team
@@ -63,7 +63,7 @@ you can give without leaving the house.
 A Body Temple Spa gift card is a gift of time, rest and feeling good in their body. Mom, your partner,
 your best friend, the one who takes care of everyone else: this is how you take care of them.
 
-**[Give the Gift of Self Care →]([GIFT CARD LINK])**
+**[Give the Gift of Self Care →](https://thebodytemplespas.com/giftcards)**
 
 Self care is self love. Give some this Christmas.
 
@@ -86,7 +86,7 @@ It's Christmas Eve. If you're still empty-handed, don't panic.
 A spa gift card doesn't look last-minute. It looks thoughtful. It says: *you deserve a break, and I
 noticed.*
 
-**[Get a Gift Card Now →]([GIFT CARD LINK])**
+**[Get a Gift Card Now →](https://thebodytemplespas.com/giftcards)**
 
 Merry Christmas from all of us,
 Lalita & The Body Temple Spa team
@@ -109,7 +109,7 @@ And if you realized this morning that someone slipped through the cracks, it's o
 give them something beautiful today: a spa gift card. It's not a thing that sits in a drawer. It's
 an experience they'll look forward to in the new year.
 
-**[Give a Gift Card Today →]([GIFT CARD LINK])**
+**[Give a Gift Card Today →](https://thebodytemplespas.com/giftcards)**
 
 Thank you for being part of our community this year. We can't wait to take care of you in 2027.
 
@@ -124,11 +124,11 @@ Lalita & The Body Temple Spa team
 ## Text 1: send Tue Dec 22
 
 > The Body Temple Spa: Still need a Christmas gift? Give an experience, not another thing 🎁
-> Spa gift cards, no wrapping needed: [GIFT CARD LINK]
+> Spa gift cards, no wrapping needed: https://thebodytemplespas.com/giftcards
 > Reply STOP to opt out
 
 ## Text 2: send Thu Dec 24 (afternoon)
 
 > The Body Temple Spa: Last-minute gift? A spa day beats another sweater 🎄
-> Get a gift card today: [GIFT CARD LINK]
+> Get a gift card today: https://thebodytemplespas.com/giftcards
 > Reply STOP to opt out
