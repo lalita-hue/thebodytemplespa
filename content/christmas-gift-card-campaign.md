@@ -12,7 +12,7 @@ No discount. Gift card page: https://thebodytemplespas.com/giftcards
 | Tue Dec 22 | Email 2 + Text 1 |
 | Wed Dec 23 | Email 3 + Text 2 |
 | Thu Dec 24 (Christmas Eve) | Email 4 (morning) + Text 3 (afternoon) |
-| Fri Dec 25 (Christmas Day) | Email 5 |
+| Fri Dec 25 (Christmas Day) | Email 5 + Text 4 |
 
 One email every day (Lalita, Dec 20 2026).
 
@@ -168,6 +168,12 @@ Direction (Lalita): stores are packed; save time and money; keep it simple (use 
 ## Text 3: send Thu Dec 24 (afternoon)
 
 > The Body Temple Spa: No pressure, just a little idea ✨ We know how busy Christmas can be, and we want to make this easy for you. The best gifts can't be wrapped: an hour of rest, healing and self care. https://thebodytemplespas.com/giftcards Reply STOP to opt out
+
+## Text 4: send Fri Dec 25 (Christmas Day)
+
+Pure Merry Christmas, no sales, no link (Lalita).
+
+> The Body Temple Spa: Merry Christmas from all of us 🤍 Thank you for letting us care for you this year. We hope today is full of love, rest and joy. - Lalita & the team. Reply STOP to opt out
 
 Text direction (Lalita, Dec 20 2026): warmer; Christmas isn't about more stuff; an experience of relaxation,
 healing and self care beats any other gift. Tone: a gentle reminder / just an option, never pushy or annoying. Lalita's line: "We know how busy Christmas can be. We want to make this easy for you."
