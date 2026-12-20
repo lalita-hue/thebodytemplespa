@@ -181,6 +181,7 @@ healing and self care beats any other gift. Tone: a gentle reminder / just an op
 ## Who gets what (Lalita, Dec 20 2026)
 
 - **Emails:** Lalita's whole email list.
-- **Texts:** "her people": Athens-area clients who paid in the last 3 months (Athens address in GHL, or no
-  address + 706/762 phone) = 103, minus anyone who already bought a gift card (especially in December) = 100.
-  Clients who only used a gift card stay on the list. The list itself is kept outside the repo.
+- **Texts:** clients who came in at least 2 times since May 1 2026 (any location; a deposit + balance within
+  3 weeks = one visit), minus anyone who bought a gift card since Sep 20, with a phone = 163 people.
+  Tagged `christmast 2026` in GHL on Dec 20 (Lalita's spelling); that tag triggers her GHL workflow
+  "Christmas Gift Cards 2026" (Wait → SMS → Wait …). The list itself is kept outside the repo.
