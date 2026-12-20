@@ -103,6 +103,10 @@ business facts in this file.
   not just booked appointments. Sources to check in GHL: new contacts, opportunities created (Facebook lead form,
   service_booking, Webinar Form), inbound calls/texts/Facebook messages, website intake forms.
   Fill I/J/K from the conversation; leave L ("why not booked") for the team. Show Lalita the plan before writing.
+- Lead source & service (Lalita, Dec 20, 2026): work out where each lead came from and what service they want from
+  (1) the contact's service tags, (2) the lead form name, (3) the pipeline/stage the opportunity was added to.
+  If none of those say, use the channel as the source (e.g. "Call", "Chat Widget") and read the conversation
+  to find the service they wanted.
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
