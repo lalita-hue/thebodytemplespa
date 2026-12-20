@@ -4,11 +4,19 @@
 super easy answer, and it's a better gift: an experience instead of another object.
 No discount. Fill in `[GIFT CARD LINK]` and `[SPA PHONE]` before sending.
 
-Plan: 3 emails + 2 texts between Dec 20 and Dec 24.
+**Schedule: Mon Dec 21 – Fri Dec 25** (Lalita starts Monday)
+
+| Day | Send |
+|---|---|
+| Mon Dec 21 | Email 1 |
+| Tue Dec 22 | Text 1 |
+| Wed Dec 23 | Email 2 |
+| Thu Dec 24 (Christmas Eve) | Email 3 (morning) + Text 2 (afternoon) |
+| Fri Dec 25 (Christmas Day) | Email 4 |
 
 ---
 
-## Email 1: send Sat Dec 20
+## Email 1: send Mon Dec 21
 
 **Subject:** Still need a gift? This one's easy.
 **Preview text:** Skip the store. Give them a day that's all theirs.
@@ -42,7 +50,7 @@ Lalita & The Body Temple Spa team
 
 ---
 
-## Email 2: send Tue Dec 23
+## Email 2: send Wed Dec 23
 
 **Subject:** The gift you can still give tonight
 **Preview text:** No shipping. No lines. Just a day of self care.
@@ -66,7 +74,7 @@ Lalita & The Body Temple Spa team
 
 ---
 
-## Email 3: send Wed Dec 24 (morning)
+## Email 3: send Thu Dec 24 (morning)
 
 **Subject:** It's not too late 🎄
 **Preview text:** A last-minute gift that doesn't look last-minute.
@@ -88,13 +96,38 @@ Lalita & The Body Temple Spa team
 
 ---
 
-## Text 1: send Sun Dec 21
+## Email 4: send Fri Dec 25 (Christmas Day, morning)
+
+**Subject:** Merry Christmas from The Body Temple Spa ✨
+**Preview text:** Forgot someone? You can still give them something beautiful today.
+
+Hi {first_name},
+
+Merry Christmas! We hope today is full of love, good food and rest.
+
+And if you realized this morning that someone slipped through the cracks, it's okay. You can still
+give them something beautiful today: a spa gift card. It's not a thing that sits in a drawer. It's
+an experience they'll look forward to in the new year.
+
+**[Give a Gift Card Today →]([GIFT CARD LINK])**
+
+Thank you for being part of our community this year. We can't wait to take care of you in 2027.
+
+With love,
+Lalita & The Body Temple Spa team
+
+*The Future Is Yours.*
+© 2026 The Body Temple Spa. All rights reserved.
+
+---
+
+## Text 1: send Tue Dec 22
 
 > The Body Temple Spa: Still need a Christmas gift? Give an experience, not another thing 🎁
 > Spa gift cards, no wrapping needed: [GIFT CARD LINK]
 > Reply STOP to opt out
 
-## Text 2: send Wed Dec 24
+## Text 2: send Thu Dec 24 (afternoon)
 
 > The Body Temple Spa: Last-minute gift? A spa day beats another sweater 🎄
 > Get a gift card today: [GIFT CARD LINK]
