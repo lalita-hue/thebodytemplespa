@@ -91,6 +91,11 @@ business facts in this file.
 
 ## Payroll tracker (Lead Booking Tracker 2026 Payroll .xlsm)
 
+- **Live copy is a Google Sheet** (Dec 20 2026): "The Body Temple Spa Lead Booking Tracker 2026 Payroll",
+  https://docs.google.com/spreadsheets/d/1zqFbJeM5V5r3h8FG7YJ5sMYg2ULZF6qeoc06Q0IK_ic/edit , in the Drive of
+  thewomenstemplecoaching@gmail.com. Edit it directly (Google Sheets connector must be on that same account).
+  The old .xlsm in Drive (id 1cqYjzw0MuFeitY3kfFPYq3aeZSmdnk0P) is retired. The workbook has no macros.
+
 - Sheets: monthly tabs → hidden "Payroll Data" → "Payslip" (pick therapist + 2-week cycle). Commission % per
   therapist on "Staff" (Adam 33%, Ann 60%, Elvira 33%, Lalita 50%, Mabry 33%, Malynda 33%, Marty 35%, Kira 40% (added Dec 2026));
   commission = % × (services + add-ons), plus tips.
