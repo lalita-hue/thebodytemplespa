@@ -157,11 +157,11 @@ Lalita & The Body Temple Spa team
 
 ## Text 1: send Tue Dec 22
 
-> The Body Temple Spa: Christmas is almost here, so just a gentle reminder 🎄 It doesn't have to be about more stuff. A moment of relaxation, healing and self care is a gift they'll truly feel: https://thebodytemplespas.com/giftcards Reply STOP to opt out
+> The Body Temple Spa: Christmas is almost here, and we know how busy it can be, so just a gentle reminder 🎄 It doesn't have to be about more stuff. A moment of relaxation, healing and self care is a gift they'll truly feel: https://thebodytemplespas.com/giftcards Reply STOP to opt out
 
 ## Text 2: send Thu Dec 24 (afternoon)
 
-> The Body Temple Spa: No pressure, just a little idea for Christmas ✨ The best gifts can't be wrapped. An hour of rest, healing and self care is still an option today: https://thebodytemplespas.com/giftcards Reply STOP to opt out
+> The Body Temple Spa: No pressure, just a little idea ✨ We know how busy Christmas can be, and we want to make this easy for you. The best gifts can't be wrapped: an hour of rest, healing and self care. https://thebodytemplespas.com/giftcards Reply STOP to opt out
 
 Text direction (Lalita, Dec 20 2026): warmer; Christmas isn't about more stuff; an experience of relaxation,
-healing and self care beats any other gift. Tone: a gentle reminder / just an option, never pushy or annoying.
+healing and self care beats any other gift. Tone: a gentle reminder / just an option, never pushy or annoying. Lalita's line: "We know how busy Christmas can be. We want to make this easy for you."
