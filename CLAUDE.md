@@ -103,6 +103,9 @@ business facts in this file.
   not just booked appointments. Sources to check in GHL: new contacts, opportunities created (Facebook lead form,
   service_booking, Webinar Form), inbound calls/texts/Facebook messages, website intake forms.
   Fill I/J/K from the conversation; leave L ("why not booked") for the team. Show Lalita the plan before writing.
+- Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
+  new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
+  That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
 - The Google Sheets connector is connected to thewomenstemplecoaching@gmail.com (same account as
   Drive), reconnected Dec 20, 2026. If it ever says "Spreadsheet not found", it's on the wrong account.
 
