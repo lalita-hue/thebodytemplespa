@@ -99,6 +99,10 @@ business facts in this file.
 - Pay cycles are 2 weeks, Sun–Sat (e.g. Dec 6–19, 2026). Cycle list lives on the Staff tab.
 - Couples bookings in GHL sit under one contact, so the second guest's name differs from the sheet.
 - Mabry's lash/esthetics appointments aren't in GHL (her calendar is inactive); keep them on the sheet as is.
+- Daily lead tracker update (Dec 20, 2026): log EVERY lead that came in that day, booked or not, with its source,
+  not just booked appointments. Sources to check in GHL: new contacts, opportunities created (Facebook lead form,
+  service_booking, Webinar Form), inbound calls/texts/Facebook messages, website intake forms.
+  Fill I/J/K from the conversation; leave L ("why not booked") for the team. Show Lalita the plan before writing.
 - The Google Sheets connector is connected to thewomenstemplecoaching@gmail.com (same account as
   Drive), reconnected Dec 20, 2026. If it ever says "Spreadsheet not found", it's on the wrong account.
 
