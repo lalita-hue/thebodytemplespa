@@ -157,12 +157,11 @@ Lalita & The Body Temple Spa team
 
 ## Text 1: send Tue Dec 22
 
-> The Body Temple Spa: Still need a Christmas gift? Give an experience, not another thing 🎁
-> Spa gift cards, no wrapping needed: https://thebodytemplespas.com/giftcards
-> Reply STOP to opt out
+> The Body Temple Spa: Christmas doesn't have to be about more stuff 🎄 A moment of relaxation, healing and self care is a gift they'll truly feel. Gift cards: https://thebodytemplespas.com/giftcards Reply STOP to opt out
 
 ## Text 2: send Thu Dec 24 (afternoon)
 
-> The Body Temple Spa: Last-minute gift? A spa day beats another sweater 🎄
-> Get a gift card today: https://thebodytemplespas.com/giftcards
-> Reply STOP to opt out
+> The Body Temple Spa: The best gifts can't be wrapped ✨ Give someone you love an hour of rest, healing and self care. There's still time today: https://thebodytemplespas.com/giftcards Reply STOP to opt out
+
+Text direction (Lalita, Dec 20 2026): warmer; Christmas isn't about more stuff; an experience of relaxation,
+healing and self care beats any other gift.
