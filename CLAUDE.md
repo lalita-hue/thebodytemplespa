@@ -77,6 +77,14 @@ business facts in this file.
   spa logo at the top. Lead form asks first name, email and phone (all required).
   Footer: slogan "The Future Is Yours" + "© <year> The Body Temple Spa. All rights reserved."
 
+## Google Sheets
+
+- **Payroll tracker** = "The Body Temple Spa Lead Booking Tracker 2026 Payroll"
+  (ID `1zqFbJeM5V5r3h8FG7YJ5sMYg2ULZF6qeoc06Q0IK_ic`), owned by thewomenstemplecoaching@gmail.com.
+  Older payroll sheets in Drive ("Payroll", "Payroll System - ...") aren't this one.
+- The Google Sheets connector must be connected to thewomenstemplecoaching@gmail.com (same account as
+  Drive), or it can't open these files ("Spreadsheet not found").
+
 ## Automations
 
 - Esthetics pre-care automations (facials, waxing, lash & brow, chemical peels): `automations/esthetics.md`.
