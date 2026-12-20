@@ -177,3 +177,10 @@ Pure Merry Christmas, no sales, no link (Lalita).
 
 Text direction (Lalita, Dec 20 2026): warmer; Christmas isn't about more stuff; an experience of relaxation,
 healing and self care beats any other gift. Tone: a gentle reminder / just an option, never pushy or annoying. Lalita's line: "We know how busy Christmas can be. We want to make this easy for you."
+
+## Who gets what (Lalita, Dec 20 2026)
+
+- **Emails:** Lalita's whole email list.
+- **Texts:** "her people": Athens-area clients who paid in the last 3 months (Athens address in GHL, or no
+  address + 706/762 phone) = 103, minus anyone who already bought a gift card (especially in December) = 100.
+  Clients who only used a gift card stay on the list. The list itself is kept outside the repo.
