@@ -9,10 +9,12 @@ No discount. Gift card page: https://thebodytemplespas.com/giftcards
 | Day | Send |
 |---|---|
 | Mon Dec 21 | Email 1 |
-| Tue Dec 22 | Text 1 |
-| Wed Dec 23 | Email 2 |
-| Thu Dec 24 (Christmas Eve) | Email 3 (morning) + Text 2 (afternoon) |
-| Fri Dec 25 (Christmas Day) | Email 4 |
+| Tue Dec 22 | Email 2 + Text 1 |
+| Wed Dec 23 | Email 3 |
+| Thu Dec 24 (Christmas Eve) | Email 4 (morning) + Text 2 (afternoon) |
+| Fri Dec 25 (Christmas Day) | Email 5 |
+
+One email every day (Lalita, Dec 20 2026).
 
 ---
 
@@ -50,7 +52,38 @@ Lalita & The Body Temple Spa team
 
 ---
 
-## Email 2: send Wed Dec 23
+## Email 2: send Tue Dec 22
+
+**Subject:** The 2-minute gift guide 🎁
+**Preview text:** The perfect spa gift for everyone still on your list.
+
+Hi {first_name},
+
+Still stuck on what to get? Here's our quick guide to the people on your list:
+
+**For the mom who does everything:** a deep recovery massage, so she can finally be the one taken care of.
+
+**For your best friend who's always on the go:** lymphatic drainage to help her feel light, calm and reset.
+
+**For the one who loves to glow:** a custom facial before New Year's.
+
+**For your partner:** a couples massage you can enjoy together.
+
+**Not sure what they'd love?** A gift card lets them choose.
+
+Every one of these is a memory, not another thing to find room for.
+
+**[Shop Gift Cards →](https://thebodytemplespas.com/giftcards)**
+
+With love,
+Lalita & The Body Temple Spa team
+
+*The Future Is Yours.*
+© 2026 The Body Temple Spa. All rights reserved.
+
+---
+
+## Email 3: send Wed Dec 23
 
 **Subject:** The gift you can still give tonight
 **Preview text:** No shipping. No lines. Just a day of self care.
@@ -74,7 +107,7 @@ Lalita & The Body Temple Spa team
 
 ---
 
-## Email 3: send Thu Dec 24 (morning)
+## Email 4: send Thu Dec 24 (morning)
 
 **Subject:** It's not too late 🎄
 **Preview text:** A last-minute gift that doesn't look last-minute.
@@ -96,7 +129,7 @@ Lalita & The Body Temple Spa team
 
 ---
 
-## Email 4: send Fri Dec 25 (Christmas Day, morning)
+## Email 5: send Fri Dec 25 (Christmas Day, morning)
 
 **Subject:** Merry Christmas from The Body Temple Spa ✨
 **Preview text:** Forgot someone? You can still give them something beautiful today.
