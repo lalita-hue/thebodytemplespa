@@ -165,10 +165,6 @@ Direction (Lalita): stores are packed; save time and money; keep it simple (use 
 
 > The Body Temple Spa: We know the stores are packed this week, and your time is precious 🤍 If you'd rather skip the lines, a spa gift card is a simple way to give someone you love rest and self care: https://thebodytemplespas.com/giftcards Reply STOP to opt out
 
-*(Alternative:)*
-
-> The Body Temple Spa: Thinking of you this busy week 🤍 If the crowds feel like too much, we're here to keep it simple. A moment of rest and self care is a beautiful gift: https://thebodytemplespas.com/giftcards Reply STOP to opt out
-
 ## Text 3: send Thu Dec 24 (afternoon)
 
 > The Body Temple Spa: No pressure, just a little idea ✨ We know how busy Christmas can be, and we want to make this easy for you. The best gifts can't be wrapped: an hour of rest, healing and self care. https://thebodytemplespas.com/giftcards Reply STOP to opt out
