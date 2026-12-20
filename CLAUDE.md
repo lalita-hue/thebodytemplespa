@@ -84,6 +84,16 @@ business facts in this file.
   Older payroll sheets in Drive ("Payroll", "Payroll System - ...") aren't this one.
   Tabs: Yearly Dashboard, Payslip, January–December (2026), January–December 2027, Dropdown Lists,
   Category Report, Category by Source, Package Payments, Price List, Staff, Payroll Data, plus an empty Sheet1.
+- How payroll works: each month tab is BOTH the lead tracker and the payroll source (one sheet, not two).
+  Lead stats (daily counts, revenue) key off the lead date in col A. Payroll pulls any row with a Therapist (col N),
+  using Appointment Date (D), Status (E: Cancelled/No-show/Rescheduled = not paid), service (O, else G),
+  cost (P, else M), add-on (Q/R), tip (S). 'Payroll Data' tab mirrors every row; Payslip filters by therapist + cycle.
+- Appointments seen in GHL but never logged as leads (packages, memberships, repeat bookings) go in as
+  payroll-only rows: col A (lead date) left blank so lead stats aren't inflated, note in col T.
+- Payslip detailed breakdown is sorted by appointment date (changed Dec 20, 2026).
+- Pay cycles are 2 weeks, Sun–Sat (e.g. Dec 6–19, 2026). Cycle list lives on the Staff tab.
+- Couples bookings in GHL sit under one contact, so the second guest's name differs from the sheet.
+- Mabry's lash/esthetics appointments aren't in GHL (her calendar is inactive); keep them on the sheet as is.
 - The Google Sheets connector is connected to thewomenstemplecoaching@gmail.com (same account as
   Drive), reconnected Dec 20, 2026. If it ever says "Spreadsheet not found", it's on the wrong account.
 
