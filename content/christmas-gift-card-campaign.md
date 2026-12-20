@@ -10,7 +10,7 @@ No discount. Gift card page: https://thebodytemplespas.com/giftcards
 |---|---|
 | Mon Dec 21 | Email 1 |
 | Tue Dec 22 | Email 2 + Text 1 |
-| Wed Dec 23 | Email 3 |
+| Wed Dec 23 | Email 3: "Skip the crowds. Keep it simple." |
 | Thu Dec 24 (Christmas Eve) | Email 4 (morning) + Text 2 (afternoon) |
 | Fri Dec 25 (Christmas Day) | Email 5 |
 
@@ -85,21 +85,30 @@ Lalita & The Body Temple Spa team
 
 ## Email 3: send Wed Dec 23
 
-**Subject:** The gift you can still give tonight
-**Preview text:** No shipping. No lines. Just a day of self care.
+Direction (Lalita, Dec 20 2026): stores are packed right now; we help save time and money and keep it
+simple. Use "simple" more than "easy".
+
+**Subject:** Skip the crowds. Keep it simple. 🎁
+**Preview text:** Stores are packed this week. Your gift doesn't have to be.
 
 Hi {first_name},
 
-Shipping deadlines have passed and the stores are packed. Here's the good news: there's still a gift
-you can give without leaving the house.
+This close to Christmas, stores are packed: long lines, no parking and picked-over shelves.
 
-A Body Temple Spa gift card is a gift of time, rest and feeling good in their body. Mom, your partner,
-your best friend, the one who takes care of everyone else: this is how you take care of them.
+You don't have to go through that this year. Let us help you save time, and the gas, parking and
+wrapping paper too.
 
-**[Give the Gift of Self Care →](https://thebodytemplespas.com/giftcards)**
+A Body Temple Spa gift card keeps it simple:
 
-Self care is self love. Give some this Christmas.
+- Buy it online, from wherever you are
+- No lines, no traffic, no wrapping
+- They choose the massage, facial or lymphatic session their body needs most
 
+And you're giving them rest, healing and self care, not another thing to find room for.
+
+**[Keep It Simple →](https://thebodytemplespas.com/giftcards)**
+
+With love,
 Lalita & The Body Temple Spa team
 
 *The Future Is Yours.*
