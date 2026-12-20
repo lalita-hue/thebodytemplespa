@@ -107,6 +107,15 @@ business facts in this file.
   (1) the contact's service tags, (2) the lead form name, (3) the pipeline/stage the opportunity was added to.
   If none of those say, use the channel as the source (e.g. "Call", "Chat Widget") and read the conversation
   to find the service they wanted.
+- Lead tracker goal (Lalita, Dec 20, 2026): know, for EVERY offer (spa services AND programs like the acne/skin
+  "Gut-Skin" webinar, Feminine Gut / 7-Day Reset, lymphatic training, events), where each lead came from,
+  what service/offer they wanted, whether they bought, what they bought, or why not. Purpose: see what marketing
+  spend brings in (leads, conversions) and what needs fixing. Acne/skin webinar leads (Webinar Form | Wojo,
+  tag webinar_opt) DO go on the tracker. "Google Business Profile" = came from the free Google listing/Maps
+  (utm gmb-listing), separate from paid Google Ads.
+- GHL pipelines map to offers (e.g. "Lymphatic lead form meta ads", "Lash Services", "Wojo Webinar Pipeline",
+  "GLP & Hormone Gut Audit", "7 Day - GLP1 & Hormone Reset Program", "Lymphatic drainage training program",
+  "Acne Treatments", "Body Contouring services", "Cacao Ceremony", "Deep Recovery Retreat").
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
