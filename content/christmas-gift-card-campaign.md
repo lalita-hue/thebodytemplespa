@@ -109,9 +109,9 @@ Lalita & The Body Temple Spa team
 
 ## Email 4: send Thu Dec 24 (morning)
 
-**Subject:** Last-minute gift, done in minutes 🎄
-**Preview text:** Buy it online in minutes. No wrapping, no lines.
-*(Other subject options: "The fastest gift you'll buy today 🎄" · "Forgot a gift? Fixed in minutes" · "Super easy. Super fast. 🎁")*
+**Subject:** You were busy. The fastest gift you'll buy today 🎄
+**Preview text:** December got away from you. We've got you: this gift takes minutes.
+*(Other preview options: "Life got busy, and that's okay. Grab their gift in minutes." · "No time to shop? A spa gift card takes minutes, no lines.")*
 
 Hi {first_name},
 
