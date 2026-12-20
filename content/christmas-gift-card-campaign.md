@@ -2,7 +2,7 @@
 
 **Angle (Lalita, Dec 19 2026):** for people who still haven't bought a Christmas gift. A gift card is the
 super easy answer, and it's a better gift: an experience instead of another object.
-No discount. Fill in `https://thebodytemplespas.com/giftcards` and `[SPA PHONE]` before sending.
+No discount. Gift card page: https://thebodytemplespas.com/giftcards
 
 **Schedule: Mon Dec 21 – Fri Dec 25** (Lalita starts Monday)
 
