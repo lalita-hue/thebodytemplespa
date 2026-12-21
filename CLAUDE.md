@@ -127,6 +127,13 @@ business facts in this file.
 - Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
   Windsor.ai, Supermetrics (all cover Google + Meta). Lalita chose **Windsor.ai** (Dec 21, 2026); use it for ad spend
   (Google Ads, Meta Ads, Google Business Profile) once connected.
+  Connected Dec 21, 2026. Windsor accounts: facebook 8313906198733091, google_ads 191-720-5815,
+  google_my_business locations/3817468812296675208, instagram iam.lalita.sundari.
+  Campaign names: Meta "Leads - Webinar - Wojo - 28/10/26", "Static | CBO | Lymphatic | Messaging | 12-07-2026",
+  "Static | CBO | Lymphatic | Lead form | 12-16-2026", "Static | a | Gift Cards | Website | 12-14-2026 - Copy";
+  Google "Massage & Spa - Leads - Athens GA" (22788976700), "Lymphatic Massage" (23443797556),
+  "Body Contouring" (23999231405), "Esthetics Services" (24160306070), "Reiki Therapist", "Brand Campaing".
+  GHL form links carry utm_campaign = Google campaign id, so leads can be matched to campaigns.
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
