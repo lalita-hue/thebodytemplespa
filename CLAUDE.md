@@ -33,6 +33,16 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Lalita's tasks are the ones assigned to "Lalita Sundari - Owner". Show those first,
   sorted by due date, then team tasks (Georgina, Russell, Sebastian, Alex, Ann) and unassigned ones.
 
+## Team roles (Dec 21, 2026)
+
+- **Lead tracking** is now done by Lalita with Claude, not Georgina. Georgina only fills the "why didn't they book"
+  column (col L) at the end of each day, and focuses on working leads (Lalita will train her to use Claude for this).
+- **Hind** (new, works 1 day a week) takes over Google Business Profile posts, SEO pages and articles.
+  Georgina may review Hind's work but doesn't do it herself.
+- **Door code**: the daily door-code task is being replaced. Lalita plans to automate it and switch from codes to
+  key cards (Georgina may still do it for a few more days).
+- Lalita asked Georgina for her full list of daily tasks (Dec 21, 2026).
+
 ## Sending emails / messages: ALWAYS get approval first
 
 - **Never send an email or text without Lalita's approval.** Always show her the full draft
