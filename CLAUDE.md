@@ -144,6 +144,8 @@ business facts in this file.
   Hours = (Total pay - Tips) / hourly rate. Hourly rates live on the Staff tab, col H (added Dec 21, 2026).
   Payslip All Therapists table cols V-Y show Truist rate, TRUIST: Hours, TRUIST: Tips, and a wages check
   (a few cents of rounding difference is normal).
+  Staff col I = Type. Employees: hours = commission / rate, tips entered separately in Truist.
+  Contractors: hours = (commission + tips) / rate, no separate tips (Lalita, Dec 21, 2026).
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
