@@ -118,6 +118,14 @@ business facts in this file.
 - GHL pipelines map to offers (e.g. "Lymphatic lead form meta ads", "Lash Services", "Wojo Webinar Pipeline",
   "GLP & Hormone Gut Audit", "7 Day - GLP1 & Hormone Reset Program", "Lymphatic drainage training program",
   "Acne Treatments", "Body Contouring services", "Cacao Ceremony", "Deep Recovery Retreat").
+- December tab col U = "Offer / Campaign" (added Dec 21, 2026): the form/pipeline/ad a lead came through, e.g.
+  "Gut-Skin Webinar (Wojo) – Facebook ad", "Lymphatic lead form meta ads (12-16-2026)", "Google Ads – Lash Services form",
+  "Home page form – Google listing", "Online booking calendar", "Phone call". Webinar leads: G "Gut-Skin Connection Webinar",
+  H "Acne & Skin Program", F Facebook. Col L can be filled when the reason is a fact in GHL ("Opted out (DND)",
+  "Did not attend webinar", "Attended webinar, no purchase yet"); otherwise leave L for the team.
+- Lead dates use Eastern time (GHL timestamps are UTC). Team test submissions (e.g. Russel's own FB lead) are skipped.
+- Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
+  Windsor.ai, Supermetrics (all cover Google + Meta).
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
