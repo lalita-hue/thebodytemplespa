@@ -140,6 +140,10 @@ business facts in this file.
   cost per lead, cost per booking, ROAS). Row 22 TOTAL. Rows 25–36 = raw Windsor campaign table.
   To refresh: pull spend from Windsor (facebook + google_ads, campaign + spend) and update D6–D13, B3 and rows 27–36.
   Webinar sign-ups for Dec 1–18 were backfilled to December rows 319–415 (one row per person, first sign-up date).
+- Truist payroll: therapists are entered as hourly REGULAR hours + "Tips" other compensation.
+  Hours = (Total pay - Tips) / hourly rate. Hourly rates live on the Staff tab, col H (added Dec 21, 2026).
+  Payslip All Therapists table cols V-Y show Truist rate, TRUIST: Hours, TRUIST: Tips, and a wages check
+  (a few cents of rounding difference is normal).
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
