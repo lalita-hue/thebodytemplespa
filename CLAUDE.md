@@ -105,6 +105,7 @@ business facts in this file.
   Elvira's GHL user email is the right one for her payslips (confirmed Dec 21, 2026).
   Timing: send payslips Friday early morning (6 AM ET) on payday; Thursday is OK too (Lalita, Dec 21, 2026).
 - Pay cycles are 2 weeks, Sun–Sat (e.g. Dec 6–19, 2026; next Dec 20–Jan 2, 2027). Cycle list lives on the Staff tab (E2:G53, Jan 2026–Jan 2028).
+  Payslip pay-cycle dropdown reads Staff col J (auto list: last cycle + upcoming ones), so it starts at the current cycle (Dec 21, 2026).
   Payday is the Friday after the cycle ends (Dec 6–19 paid Dec 25). Payday is not shown on the sheet or slips.
 - Couples bookings in GHL sit under one contact, so the second guest's name differs from the sheet.
 - Mabry's lash/esthetics appointments aren't in GHL (her calendar is inactive); keep them on the sheet as is.
