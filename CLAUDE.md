@@ -125,7 +125,8 @@ business facts in this file.
   "Did not attend webinar", "Attended webinar, no purchase yet"); otherwise leave L for the team.
 - Lead dates use Eastern time (GHL timestamps are UTC). Team test submissions (e.g. Russel's own FB lead) are skipped.
 - Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
-  Windsor.ai, Supermetrics (all cover Google + Meta).
+  Windsor.ai, Supermetrics (all cover Google + Meta). Lalita chose **Windsor.ai** (Dec 21, 2026); use it for ad spend
+  (Google Ads, Meta Ads, Google Business Profile) once connected.
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
