@@ -134,6 +134,9 @@ business facts in this file.
   "Home page form – Google listing", "Online booking calendar", "Phone call". Webinar leads: G "Gut-Skin Connection Webinar",
   H "Acne & Skin Program", F Facebook. Col L can be filled when the reason is a fact in GHL ("Opted out (DND)",
   "Did not attend webinar", "Attended webinar, no purchase yet"); otherwise leave L for the team.
+- Gift bookings (someone books and pays for another person): log on the lead date of the person who called, name column
+  "<recipient> (booked & paid by <buyer>)", note "Gift ... Already paid", and add a GHL appointment note saying it is
+  already paid so the recipient is not charged (Lalita, Dec 21, 2026).
 - Lead dates use Eastern time (GHL timestamps are UTC). Team test submissions (e.g. Russel's own FB lead) are skipped.
 - Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
   Windsor.ai, Supermetrics (all cover Google + Meta). Lalita chose **Windsor.ai** (Dec 21, 2026); use it for ad spend
