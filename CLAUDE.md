@@ -172,6 +172,10 @@ business facts in this file.
 - Repeat sign-ups (Lalita, Dec 21, 2026): count each person ONCE, on their first sign-up date. If they first came in this
   month, keep one row with col A = first date and note the later sign-up in col T (no new row). If they were already a
   contact before this month, log col B = "Repeat Sign-up" (daily stats and Marketing ROI skip it).
+- Couples / two-person bookings: one row per person, each with its own therapist; tips paid together are split evenly
+  per therapist. Payment by gift card counts as collected (M); anything over the price is a tip (Dec 21, 2026).
+- Leads who book by replying to a text campaign: F "Other", U names the campaign (e.g. "Christmas gift text (12/21)").
+  Old contacts who book for the first time count as "New Client". Chat widget leads: F "Website", U "Chat widget".
 - Lead dates use Eastern time (GHL timestamps are UTC). Team test submissions (e.g. Russel's own FB lead) are skipped.
 - Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
   Windsor.ai, Supermetrics (all cover Google + Meta). Lalita chose **Windsor.ai** (Dec 21, 2026); use it for ad spend
