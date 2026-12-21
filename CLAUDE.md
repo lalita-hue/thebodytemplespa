@@ -113,6 +113,8 @@ business facts in this file.
   spend brings in (leads, conversions) and what needs fixing. Acne/skin webinar leads (Webinar Form | Wojo,
   tag webinar_opt) DO go on the tracker. "Google Business Profile" = came from the free Google listing/Maps
   (utm gmb-listing), separate from paid Google Ads.
+  Lalita (Dec 20): "Website" leads are most likely from the Google listing too. Use "Google Business Profile" when
+  the form link shows utm gmb-listing; untracked website leads stay "Website" (likely Google listing).
 - GHL pipelines map to offers (e.g. "Lymphatic lead form meta ads", "Lash Services", "Wojo Webinar Pipeline",
   "GLP & Hormone Gut Audit", "7 Day - GLP1 & Hormone Reset Program", "Lymphatic drainage training program",
   "Acne Treatments", "Body Contouring services", "Cacao Ceremony", "Deep Recovery Retreat").
