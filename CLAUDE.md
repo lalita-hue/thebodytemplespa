@@ -136,6 +136,13 @@ business facts in this file.
   (utm gmb-listing), separate from paid Google Ads.
   Lalita (Dec 20): "Website" leads are most likely from the Google listing too. Use "Google Business Profile" when
   the form link shows utm gmb-listing; untracked website leads stay "Website" (likely Google listing).
+- Leads who only call or text the spa number get a bare GHL contact (tag "name via lookup", no source, no opportunity),
+  so they never show on a pipeline. Add them by hand (Lalita, Dec 21, 2026). Massage Therapy Pipeline id
+  HScZdy0ksBVwO2rvnH7Q; stages: New Lead 1cca4b06-5e45-4fa4-85d9-281c16e23b9b, Didn't respond 5f77ee37-44a1-4e13-9e50-badbd2b5146c,
+  Responded but need follow up 6f3b931c-c6ad-43b1-9c57-2860346ca7a3, New Booking c438b567-86ee-4f0b-81e0-a65cb1cbc6d3,
+  Lost & Cant Contact c93535ee-5c17-446b-805f-cf35fadd535c. Create: POST /opportunities/ {locationId,pipelineId,
+  pipelineStageId,contactId,name,status:"open",source}. Suggested fix: a GHL workflow that adds new call/text contacts
+  to the pipeline automatically (must be built in the dashboard).
 - GHL pipelines map to offers (e.g. "Lymphatic lead form meta ads", "Lash Services", "Wojo Webinar Pipeline",
   "GLP & Hormone Gut Audit", "7 Day - GLP1 & Hormone Reset Program", "Lymphatic drainage training program",
   "Acne Treatments", "Body Contouring services", "Cacao Ceremony", "Deep Recovery Retreat").
