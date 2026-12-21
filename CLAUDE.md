@@ -102,6 +102,7 @@ business facts in this file.
   subject "Payslip", body like "Hey <name>, here is your detailed breakdown of this cycle's paycheck. Let me know if
   you see any discrepancies or errors." with her Gmail signature. Therapist emails = their GHL user emails
   (Mabry isn't a GHL user; use the address Lalita has sent her payslips to before). Show drafts first.
+  Timing: send payslips Friday early morning (6 AM ET) on payday; Thursday is OK too (Lalita, Dec 21, 2026).
 - Pay cycles are 2 weeks, Sun–Sat (e.g. Dec 6–19, 2026). Cycle list lives on the Staff tab.
 - Couples bookings in GHL sit under one contact, so the second guest's name differs from the sheet.
 - Mabry's lash/esthetics appointments aren't in GHL (her calendar is inactive); keep them on the sheet as is.
