@@ -43,6 +43,19 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   key cards (Georgina may still do it for a few more days).
 - Lalita asked Georgina for her full list of daily tasks (Dec 21, 2026).
 
+## Working the pipeline (discussed Dec 21, 2026)
+
+- Georgina's current practice: messages every New Lead but leaves them in New Lead ~4 days before moving them.
+  Claude recommended moving cards right after each contact so the stage always says whose move it is.
+- Proposed stages: New Lead → Contacted – Waiting for reply → Responded – Needs follow-up → Followed up – Waiting on
+  them (Lalita's new stage idea) → New Booking / No response – Nurture / Lost (with reason).
+- Proposed follow-up timing (no reply): Day 0 call within 5 min + text/email, 2nd call same day; Day 1 call + text;
+  Day 2 text → move to week-2 follow-up; Day 4–5 call + text with an offer; Day 7 "should I close your file?" text;
+  Day 10 last text; Day 14 → Nurture (Kit). Replied then went quiet: Day 1 nudge, Day 3, Day 7, Day 10–14 → Nurture.
+  "Lost" only when they say no, STOP, wrong number, bad fit or booked elsewhere. Texts 9 AM–8 PM, max 1 a day.
+- Suggested GHL automations (built in dashboard): reply → move to "Responded – Needs follow-up"; 14 days no reply →
+  Nurture + Kit; new call/text contacts → New Lead card.
+
 ## Sending emails / messages: ALWAYS get approval first
 
 - **Never send an email or text without Lalita's approval.** Always show her the full draft
