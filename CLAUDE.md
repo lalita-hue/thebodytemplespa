@@ -90,6 +90,7 @@ business facts in this file.
   cost (P, else M), add-on (Q/R), tip (S). 'Payroll Data' tab mirrors every row; Payslip filters by therapist + cycle.
 - Appointments seen in GHL but never logged as leads (packages, memberships, repeat bookings) go in as
   payroll-only rows: col A (lead date) left blank so lead stats aren't inflated, note in col T.
+- Membership setup fee is $50, charged with the first membership visit. It is NOT a tip (Lalita, Dec 21, 2026).
 - Membership visits (90 min Deep Recovery) count as $165 service on payroll; the membership itself is billed
   separately as a subscription. Extra money paid at the visit is a tip.
 - Prepaid packages: value each session at the package's discounted per-session price (e.g. 15% off $199 = $169.15).
