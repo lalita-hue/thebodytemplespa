@@ -134,6 +134,8 @@ business facts in this file.
   "Home page form – Google listing", "Online booking calendar", "Phone call". Webinar leads: G "Gut-Skin Connection Webinar",
   H "Acne & Skin Program", F Facebook. Col L can be filled when the reason is a fact in GHL ("Opted out (DND)",
   "Did not attend webinar", "Attended webinar, no purchase yet"); otherwise leave L for the team.
+- Lalita's own massages (booked under her contact with a therapist): payroll-only row (col A blank, not a lead),
+  therapist gets commission on the price-list amount; no charge (Lalita, Dec 21, 2026).
 - Gift bookings (someone books and pays for another person): log on the lead date of the person who called, name column
   "<recipient> (booked & paid by <buyer>)", note "Gift ... Already paid", and add a GHL appointment note saying it is
   already paid so the recipient is not charged (Lalita, Dec 21, 2026).
