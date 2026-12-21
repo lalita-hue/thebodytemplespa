@@ -201,6 +201,12 @@ business facts in this file.
   website/Google listing, esthetics, anxiety & depression plan, Google Ads, lymphatic, gift cards. NOT for booked clients,
   NOT for Acne/Gut-Skin webinar or Feminine Gut leads (different offers, not spa services), not for untagged contacts.
   "Not booked" = no appointment in GHL. 322 added on Dec 21.
+- Acne webinar facts (Dec 21, 2026): weekly live training Sundays 5 PM EST; sign-up page thebodytemplespas.com/info;
+  offer = Feminine Gut Clear Skin Program (personalized, four months, high ticket); CTA = free personalized acne
+  consultation at thebodytemplespas.com/heal-acne. GHL's Wojo workflow already sends reminders, the attended →
+  free-consultation email and the weekly "You missed it" re-invite. The Kit "Wojo Ance-Gut Webinar Attented / Did Not
+  Attented" sequences were Black Friday copies (placeholder subject "ghsfgh"); new drafts in
+  `marketing/kit-webinar-sequences.md` (not yet in Kit, awaiting approval).
 - Lalita wants a separate nurture sequence per service/problem (Dec 21, 2026), since leads come in with different problems.
 - Kit API key can't use /v4/bulk/* endpoints (OAuth only); tag one by one: POST /v4/tags/{tag}/subscribers/{id}.
   Rate limit ~120 requests/min ("Retry later"): pause ~0.5 s between calls.
