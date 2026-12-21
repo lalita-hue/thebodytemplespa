@@ -168,6 +168,11 @@ business facts in this file.
 - The Google Sheets connector is connected to thewomenstemplecoaching@gmail.com (same account as
   Drive), reconnected Dec 20, 2026. If it ever says "Spreadsheet not found", it's on the wrong account.
 
+## Email marketing (Kit)
+
+- Lalita wants Kit (email marketing) connected to Claude (asked Dec 21, 2026). Kit connector exists in the claude.ai
+  directory; connect at https://claude.ai/customize/connectors, then start a new session to use it.
+
 ## Automations
 
 - Esthetics pre-care automations (facials, waxing, lash & brow, chemical peels): `automations/esthetics.md`.
