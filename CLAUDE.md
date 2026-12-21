@@ -96,6 +96,8 @@ business facts in this file.
 - ClassPass tips show up as separate GHL transactions close to the appointment, not on the booking.
 - GHL orders show tips in amountSummary.tip; invoices often have a "Tip <therapist>" line.
 - Payslip detailed breakdown is sorted by appointment date (changed Dec 20, 2026).
+- Add-ons pay commission only (therapist's % of the add-on price), never the full add-on price (Lalita, Dec 21, 2026).
+  Payslip summary and All Therapists table show Service commission / Add-on commission / Total commission (not price totals).
 - Payslip emails (each cycle): one PDF per therapist (summary + appointments), sent from Lalita's spa Gmail,
   subject "Payslip", body like "Hey <name>, here is your detailed breakdown of this cycle's paycheck. Let me know if
   you see any discrepancies or errors." with her Gmail signature. Therapist emails = their GHL user emails
