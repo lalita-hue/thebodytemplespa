@@ -187,8 +187,9 @@ business facts in this file.
 
 ## Zoom
 
-- Lalita wants Zoom connected (Dec 21, 2026). Use the "Zoom for Claude" connector from the claude.ai directory
-  (https://claude.ai/customize/connectors); start a new session after connecting.
+- Zoom is connected ("Zoom for Claude", Dec 21, 2026): mcp__Zoom_for_Claude__* tools (meeting_create, search_meetings,
+  recordings, meeting assets). Use it to create Zoom meetings for the team.
+- Google Calendar invites get a Google Meet link added by default; when a meeting is on Zoom, say so in the invite.
 - The Zoom link she has used for team meetings is in her Nov 10, 2026 Gmail "October performance meeting"
   (us06web.zoom.us meeting 831 0912 7750).
 
