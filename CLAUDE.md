@@ -184,6 +184,14 @@ business facts in this file.
 ## Email marketing (Kit)
 
 - Kit (email marketing) is connected to Claude (Dec 21, 2026); the mcp__Kit__* tools work in new sessions.
+- A Kit V4 API key is saved as a network secret for api.kit.com (header X-Kit-Api-Key), so scripts can call
+  https://api.kit.com/v4/... directly (bulk download / import). If Lalita replaces the key in Kit, update the
+  saved secret in the environment settings too.
+- GHL → Kit sync stopped in Aug 2026: ~1,136 GHL contacts with email are missing from Kit (Dec 21 audit).
+  Plan: `marketing/kit-sync-plan.md`. Kit sequences: Welcome Sequence (5 emails), Christmas Gift Cards,
+  Funtional Black Friday (+ copy), Funtional Medicine Introduction, Functional Health Coaching - 30 days (empty),
+  "Wojo Ance-Gut Webinar Attented" / "Did Not Attented" (12 emails each, never used as of Dec 21).
+  Never add opted-out, bounced, spam or DND contacts to Kit. Adding people to a sequence sends emails: get approval.
 
 ## Zoom
 
