@@ -134,6 +134,12 @@ business facts in this file.
   Google "Massage & Spa - Leads - Athens GA" (22788976700), "Lymphatic Massage" (23443797556),
   "Body Contouring" (23999231405), "Esthetics Services" (24160306070), "Reiki Therapist", "Brand Campaing".
   GHL form links carry utm_campaign = Google campaign id, so leads can be matched to campaigns.
+- **Marketing ROI tab** (built Dec 21, 2026; sheetId 1696944352): rows 6–21 = channel/offer, col B = Source match
+  (December col F), col C = regex on Category (col H), col D = ad spend (typed in from Windsor.ai; B3 = "spend through"
+  date), E–K = live formulas from the December tab (leads, booked, booking rate, revenue = P else M + R of booked rows,
+  cost per lead, cost per booking, ROAS). Row 22 TOTAL. Rows 25–36 = raw Windsor campaign table.
+  To refresh: pull spend from Windsor (facebook + google_ads, campaign + spend) and update D6–D13, B3 and rows 27–36.
+  Webinar sign-ups for Dec 1–18 were backfilled to December rows 319–415 (one row per person, first sign-up date).
 - Couples guests: the second guest (or both guests, when someone books for others) often shows up in GHL as a
   new contact with only Massage Intake answers (emergency contact = the booker), created around the visit.
   That is NOT a new lead; it belongs to the booker's couples booking. Use guest names on the two rows if known.
