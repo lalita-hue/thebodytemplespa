@@ -139,6 +139,9 @@ business facts in this file.
 - Gift bookings (someone books and pays for another person): log on the lead date of the person who called, name column
   "<recipient> (booked & paid by <buyer>)", note "Gift ... Already paid", and add a GHL appointment note saying it is
   already paid so the recipient is not charged (Lalita, Dec 21, 2026).
+- Repeat sign-ups (Lalita, Dec 21, 2026): count each person ONCE, on their first sign-up date. If they first came in this
+  month, keep one row with col A = first date and note the later sign-up in col T (no new row). If they were already a
+  contact before this month, log col B = "Repeat Sign-up" (daily stats and Marketing ROI skip it).
 - Lead dates use Eastern time (GHL timestamps are UTC). Team test submissions (e.g. Russel's own FB lead) are skipped.
 - Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
   Windsor.ai, Supermetrics (all cover Google + Meta). Lalita chose **Windsor.ai** (Dec 21, 2026); use it for ad spend
