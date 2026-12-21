@@ -60,3 +60,18 @@ Aug 203, Sep 227, Oct 193, Nov 291, Dec 199. Older contacts are already in Kit.
    - Webinar sign-ups → Acne & Skin Program
 
 Nothing gets added to Kit and no sequence starts until Lalita approves, because sequences send emails.
+
+## Done (Dec 21, 2026)
+
+- All 1,136 missing contacts imported to Kit with group and service tags (133 opted-out/bounced left out).
+- Lalita's rule: Welcome Sequence only for spa-service leads who did NOT book (website/Google listing, esthetics,
+  anxiety & depression, Google Ads, lymphatic, gift cards). Not for booked clients, webinar (acne) or Feminine Gut leads.
+  322 such people added to the Welcome Sequence.
+- Of those 322: 193 named no service (home page / general form), 63 esthetics, 46 anxiety & depression, 17 massage,
+  2 body contouring, 1 gift card.
+
+## Next: one nurture sequence per service (Lalita's idea)
+
+After the Welcome Sequence, move each not-booked lead into a sequence for the problem they came with:
+massage (stress & pain), lymphatic, esthetics (facials / waxing / lashes / PMU), body contouring,
+anxiety & depression plan. Webinar sign-ups use the two existing webinar sequences.

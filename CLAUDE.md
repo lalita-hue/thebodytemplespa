@@ -192,6 +192,18 @@ business facts in this file.
   Funtional Black Friday (+ copy), Funtional Medicine Introduction, Functional Health Coaching - 30 days (empty),
   "Wojo Ance-Gut Webinar Attented" / "Did Not Attented" (12 emails each, never used as of Dec 21).
   Never add opted-out, bounced, spam or DND contacts to Kit. Adding people to a sequence sends emails: get approval.
+- Import done Dec 21, 2026: all 1,136 added to Kit, tagged "Imported from GHL – Dec 2026" + group tags ("GHL: Spa client
+  (booked)", "GHL: Website / Google listing lead", "GHL: Esthetics / body contouring lead", "GHL: Anxiety & depression plan lead",
+  "GHL: Google Ads lead", "GHL: Lymphatic", "GHL: Gift card", "GHL: Acne webinar - attended / - did not attend",
+  "GHL: Feminine Gut / 7-Day Reset", "GHL: Untagged contact", "GHL: Not booked") + existing service tags (massage therapy,
+  lymphatic drainage, esthetics, waxing, permanent makeup, body sculpting).
+- **Welcome Sequence rule (Lalita, Dec 21, 2026):** the Welcome Sequence is ONLY for spa-service leads who did NOT book:
+  website/Google listing, esthetics, anxiety & depression plan, Google Ads, lymphatic, gift cards. NOT for booked clients,
+  NOT for Acne/Gut-Skin webinar or Feminine Gut leads (different offers, not spa services), not for untagged contacts.
+  "Not booked" = no appointment in GHL. 322 added on Dec 21.
+- Lalita wants a separate nurture sequence per service/problem (Dec 21, 2026), since leads come in with different problems.
+- Kit API key can't use /v4/bulk/* endpoints (OAuth only); tag one by one: POST /v4/tags/{tag}/subscribers/{id}.
+  Rate limit ~120 requests/min ("Retry later"): pause ~0.5 s between calls.
 
 ## Zoom
 
