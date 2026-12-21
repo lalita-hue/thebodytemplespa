@@ -96,6 +96,10 @@ business facts in this file.
 - ClassPass tips show up as separate GHL transactions close to the appointment, not on the booking.
 - GHL orders show tips in amountSummary.tip; invoices often have a "Tip <therapist>" line.
 - Payslip detailed breakdown is sorted by appointment date (changed Dec 20, 2026).
+- Payslip emails (each cycle): one PDF per therapist (summary + appointments), sent from Lalita's spa Gmail,
+  subject "Payslip", body like "Hey <name>, here is your detailed breakdown of this cycle's paycheck. Let me know if
+  you see any discrepancies or errors." with her Gmail signature. Therapist emails = their GHL user emails
+  (Mabry isn't a GHL user; use the address Lalita has sent her payslips to before). Show drafts first.
 - Pay cycles are 2 weeks, Sun–Sat (e.g. Dec 6–19, 2026). Cycle list lives on the Staff tab.
 - Couples bookings in GHL sit under one contact, so the second guest's name differs from the sheet.
 - Mabry's lash/esthetics appointments aren't in GHL (her calendar is inactive); keep them on the sheet as is.
