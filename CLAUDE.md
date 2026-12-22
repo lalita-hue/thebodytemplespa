@@ -130,6 +130,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   voicemail and F2 say "your permanent makeup appointment" (Lalita OK, Dec 22). PMU cycle fully reviewed Dec 22.
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
+  Objections show the TONE next to them (Lalita, Dec 22). "That's expensive" (approved Dec 22): "Expensive? May I know what you mean
+  by expensive?" (tone: confused) → "May I ask what made you want to do this in the first place? Is there something specific that you're
+  dealing with? Because we do things a little bit differently than most places here, so I just want to make sure that I understand."
+  Reviewed so far: price, gets defensive, specific-service price, expensive.
   NEXT (Lalita, Dec 22, stepped away for a client): review EACH objection in the Call Guide with her, one by one (all 14, not just the 2 drafts).
   Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
