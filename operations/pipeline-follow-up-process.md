@@ -72,7 +72,7 @@ talking. Day 1 after your answer: one nudge with a specific time (B1). Still qui
 
 **On the phone? Use the Call Guide** (tap-through page: opener by situation → 3 problem questions → recommend →
 book → confirm → goodbye, plus one tap per objection): https://claude.ai/artifact/UHcCfQ56zqB3uhrDgQELWj
-Printable versions: `operations/call-guide/BTS-Call-Guide-Massage.pdf` and `BTS-Call-Guide-Lymphatic.pdf`.
+Printable versions, one per service: `operations/call-guide/BTS-Call-Guide-<service>.pdf`.
 
 Built from our own BTS scripts ("BTS: Follow up Massage Client Scritps" and "BTS: Massage Spa Client Communication"),
 with two ideas from our sales training: say it calmly like a busy expert (never desperate), and the last message is a
