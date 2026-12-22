@@ -97,7 +97,7 @@ back:["Calling back","Came in at night, or they didn't pick up the first time (d
 check:["Checking back","1 or 2 weeks later, no reply yet.",
  ["{name}? This is just {me} from The Body Temple here in Athens. I saw you wanted {service} a little while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {problem}?"]],
 past:["Past client","They've been here before.",
- ["Hi {name}, good morning! This is just {me} from The Body Temple, here in Athens. It's been a little while since your {svc} with [therapist]. How {hv} your {area} been feeling since then?"],"Then make a recommendation based on their problem."],
+ ["Hi {name}, good morning! This is just {me} from The Body Temple, here in Athens. It's been a little while since your {svc} with [therapist]. {pq}"],"Then make a recommendation based on their problem."],
 inbound:["They call us","Someone calls the spa.",
  ["Hello, this is {me} at The Body Temple. How can I help make your day better today?"],"They want to book? \"Yes, of course! Were you hoping to {problem}?\" Then go to the problem questions."],
 vm:["Voicemail","No answer.",
@@ -134,7 +134,7 @@ const STEPS=[["Opener"],["Problem"],["Recommend"],["Book"],["Confirm"],["Goodbye
 const $=i=>document.getElementById(i);
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let st={step:0,open:"now",obj:"price"};
-const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3],area:s[4],hv:/ and /.test(s[4])?"have":"has",svc:s[1].replace(/^an? /,"")};
+const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3],area:s[4],pq:s[4]==="face"?"How is your skin doing since then?":`How ${/ and /.test(s[4])?"have":"has"} your ${s[4]} been feeling since then?`,svc:s[1].replace(/^an? /,"")};
  return esc(t).replace(/\{(\w+)\}/g,(m,k)=>"<b>"+esc(v[k])+"</b>")};
 const say=a=>a.map(t=>`<div class="say">${fill(t)}</div>`).join("");
 const tip=t=>t?`<p class="tip">${fill(t)}</p>`:"";

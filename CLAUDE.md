@@ -98,7 +98,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   source `operations/call-guide/index.html` (PDFs per service in the same folder). Built from her BTS call scripts.
   Top of the page has only the Service picker; scripts show [Name] / [your name] for the team to say (Lalita, Dec 22).
   Past-client text (Lalita, Dec 22): "How has your [body/face/skin] been feeling since then?" matched to the service
-  (massage/lymphatic/post-op/body contouring = body; facials = face; waxing = skin; lash & brow = lashes and brows; PMU = brows and lips).
+  (massage/lymphatic/post-op/body contouring = body; facials = "How is your skin doing since then?" (not "face"); waxing = skin; lash & brow = lashes and brows; PMU = brows and lips).
   Snippets: only the 11 general ones with [brackets], not per-service versions (too many).
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
