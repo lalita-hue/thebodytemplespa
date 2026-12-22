@@ -23,7 +23,7 @@ def steps(s):
  ("Stage 3 · Responded but Needs Follow Up","Answer the same day",[
   ("\"How much is it?\"",None,(T(d["price"]) if d.get("price") else f"Yes, absolutely, I can share prices! We have a lot of different options, so just so I can help best… {T(d['pq'])}")),
   ("After they tell you","Share the options that fit (see the Call Guide menu), then always end with:","May I know which one will work better for you?"),
-  ("They ask the price of a specific service","Several lengths → ask which length first. Only one price → give it right away. Then always:","It's [price]. And just so I can make sure it's the right one for you… may I know what's going on that made you want [service]?"),
+  ("They ask the price of a one-price service (like dermaplaning)","Give the price right away, then ask (a service with different lengths or options, like lymphatic, uses the answer above):","It's [price]. And just so I can make sure it's the right one for you… may I know what's going on that made you want [service]?"),
   ("Booking",None,"Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you. What would be the best day and time for you, just to see if we can match it with our availability?"),
   ("Confirm",None,"Perfect, your therapist will be [therapist] for [day] at [time]. To finalize your confirmation and reserve your therapist's time and room, we need to put a card on file or do a prepay link. May I know which one would be better for you?"),
   ("B1 · went quiet after our answer (day 1)",None,f"Hi [Name]! I still have [day] at [time] open for your {T(d.get("b1",svc2))}. Would you like me to hold it for you? 💛"),

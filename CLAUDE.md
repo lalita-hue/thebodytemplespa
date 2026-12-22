@@ -96,11 +96,11 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   You get 15% off a series of sessions, and each area has its own price. May I know which area of your body you're wanting to treat?"
   "Gets defensive" objection (Lalita, Dec 22): apology line + per-service question, e.g. "May I know if you're wanting more like a
   60 or 90 minutes?" style: asks the LENGTH (massage/post-op 60 or 90, lymphatic 60 or 100) or the specific service (services.py field dq).
-  PRICE RULE (Lalita, Dec 22, to refine later; applies to every service): if they ask the price of a SPECIFIC service that comes in
-  several lengths → ask which length first. If it has only one length/price (e.g. dermaplaning facial, 60 min only) → give the
-  price right away, then ask a follow-up question that gets them to tell us about their problem.
-  Follow-up line for EVERY price (approved Dec 22): "It's [price]. And just so I can make sure it's the right one for you… may I know
-  what's going on that made you want [service]?" (Call Guide objection "They ask the price of a specific service").
+  PRICE RULE (Lalita, Dec 22, corrected): the "How much is it?" answer stays for everything (ask about their PROBLEM first), also when
+  they name a service with different lengths/options (e.g. "how much is lymphatic?"). ONLY a service with one price (e.g.
+  dermaplaning) → give the price right away, then the follow-up line. Don't ask for the length instead of the problem.
+  Follow-up line after a one-price answer (approved Dec 22): "It's [price]. And just so I can make sure it's the right one for you… may I know
+  what's going on that made you want [service]?" (Call Guide objection "They ask the price of a one-price service").
   Prices are only shared AFTER they answer the question. Price List prices stay as they are (Lalita, Dec 22).
   Waxing price question ends "…so just so I can help best… what area of your body are you wanting to get waxed?" (Lalita, Dec 22).
 - Booking line (Lalita, Dec 23, 2026): "Yes, of course! Let me check… We are a little booked, but I can definitely find a
