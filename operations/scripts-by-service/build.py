@@ -17,7 +17,7 @@ def steps(s):
  ("Stage 2 · Didn't Respond (Day 0–2)","Every call here uses Opener 2",[
   ("Call · Opener 2",None,f"[Name]? This is just… [your name], from The Body Temple here in Athens. It looks like you put your information to {T(prob)}. I had a few minutes between clients to call you back… have you found what you were looking for, or did you want something specific?"),
   ("Day 0, 6–8 h later","Call again (Opener 2). No text.",None),
-  ("Day 1 · text A2, then call",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted to {T(prob)}. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or are you still needing to care for yourself?"),
+  ("Day 1 · text A2, then call",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted to {T(prob)}. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or {T(d.get("a2end","are you still needing to care for yourself"))}?"),
   ("Day 2 · text A3",None,f"Hi [Name], just making sure that we are able to help best. {T(d['a3'])}"),
   ("Then","No answer → move to No Reply – 1 Week Follow Up.",None)]),
  ("Stage 3 · Responded but Needs Follow Up","Answer the same day",[

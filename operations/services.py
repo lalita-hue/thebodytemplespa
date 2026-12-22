@@ -37,7 +37,7 @@ S={
  photo="Thank you so much for sending it! They're healing in a good progression. There are a few sections where the color needs to be evened out, but in general they're looking great! The next step is your perfecting session, just to make sure you get the best results possible and they last the 2–3 years they're supposed to. Would it be helpful if I save you a spot this week or next?",
  refresh="It's been about a year and a half since your [brows/lips] with [therapist]. I wanted to check in… how are you doing? Could you send me a picture, just so we can see how the color is holding up? 💛",
  refreshphoto="Thank you so much for sending it! They still look lovely, and around this time the color starts to soften a little. A color refresh brings back that definition, so they keep looking their best. Would it be helpful if I save you a spot this week or next?"),
-"body":dict(label="Body contouring",svc="body contouring",short="body contouring",problem="reduce localized fat",
+"body":dict(a2end="are you still wanting to reduce some localized fat",label="Body contouring",svc="body contouring",short="body contouring",problem="reduce localized fat",
  oq="Are you wanting something for reducing localized fat?",a3="Are you still looking for body contouring to help with reducing localized fat?",
  pq="is there something specific you're looking for? Stomach, arms, or legs?",
  back="It's been a little while since your body contouring with [therapist]. How has your body been feeling since then?"),
