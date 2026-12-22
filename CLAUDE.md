@@ -104,8 +104,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).
   Lash and Brow are SEPARATE services (Lalita, Dec 22). All per-service wording lives in `operations/services.py`
   (used by the review page build and copied into the Call Guide). Coming-back texts must END ON A QUESTION about helping
-  them (Lalita, Dec 22). Lash: "It's been about 6 weeks since your last lash lift… how are your lashes doing? Would you
-  like me to help you get them lifted again, so you keep waking up ready?" (lash lifts last ~6–8 weeks).
+  them (Lalita, Dec 22). Lash (Lalita picked, Dec 22): "It's been about 6 weeks since your last lash lift, so they're probably starting to come
+  down. Would it be helpful if I save you a spot this week or next, to keep them lifted and beautiful?" Brow: same, "…since your
+  last brow appointment, so they're probably starting to lose their shape… to keep them defined and beautiful?" (lash lifts last ~6–8 weeks).
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
   Plan: the process doc stays short with links; texts become GHL Snippets; phone wording lives in the Call Guide.

@@ -50,5 +50,5 @@ for s in SVC:
         rows="".join(f'<div class="it"><h4>{html.escape(n)}</h4>'+(f'<p class="tip">{html.escape(w)}</p>' if w else "")+(f'<div class="say">{t if "<b>" in t else html.escape(t)}</div>' if t else "")+"</div>" for n,w,t in items)
         body+=f'<section class="st"><h3>{html.escape(title)}</h3><p class="when">{html.escape(when)}</p>{rows}</section>'
     secs+=f'<article id="{s[0]}" data-svc="{s[0]}"><h2>{s[1]["label"]}: the full cycle</h2>{body}</article>'
-page=open("template.html").read().replace("%TABS%",tabs).replace("%SECS%",secs)
-open("index.html","w").write(page)
+page=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"template.html")).read().replace("%TABS%",tabs).replace("%SECS%",secs)
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"index.html"),"w").write(page)
