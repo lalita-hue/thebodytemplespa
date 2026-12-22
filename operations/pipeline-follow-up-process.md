@@ -162,7 +162,7 @@ Answer every reply the same day, using the call script. Common answers:
   | Lymphatic | fluid retention, bloating, or inflammation |
   | Post-op lymphatic | healing, swelling, or preventing fibrosis after surgery |
   | Facials / esthetics | clearer skin, more glow, or rejuvenation |
-  | Waxing | which area: face, body, or bikini/Brazilian |
+  | Waxing | "What area of your body are you wanting to get waxed?" |
   | Lash / brow | lashes, brows, or both |
   | Permanent makeup | brows, lips, or both |
   | Body contouring | which area: stomach, arms, or legs |

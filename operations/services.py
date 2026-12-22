@@ -20,7 +20,7 @@ S={
  back="It's been a little while since your facial with [therapist]. How is your skin doing since then?"),
 "wax":dict(label="Waxing",svc="a wax",short="wax",problem="get smooth, hair-free skin",
  oq="Are you wanting something for smooth, hair-free skin?",a3="Are you still looking for a wax to help with smooth, hair-free skin?",
- pq="is there something specific you're looking for? Face, body, or bikini/Brazilian?",
+ pq="what area of your body are you wanting to get waxed?",
  back="It's been a little while since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"),
 "lash":dict(label="Lash",svc="a lash lift",short="lash lift",problem="have lifted, beautiful lashes and wake up ready",
  oq="Are you wanting a lash lift, a lash tint, or both?",a3="Are you still looking for a lash lift?",
