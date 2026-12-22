@@ -246,8 +246,7 @@ not a fit).
 
 ### Past clients (been here before, haven't rebooked)
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. It's been a little while
-> since your [service] with [therapist]. How has your [problem] been feeling since then? If you'd like, I can find you
-> a time this week or next.
+> since your [service] with [therapist]. How has your [problem] been feeling since then?
 
 ### Instagram / Facebook DMs
 Same stages and timing. In DMs: answer what they asked first, end every message with a question, and offer 2 times
