@@ -112,8 +112,8 @@ An automatic text goes out as soon as they put their information. Wait 1–2 min
 
 **Opener 1 – Calling right away (they answer):**
 > "Hi [Name], this is just [your name] from The Body Temple Spa. I saw you put your information to possibly
-> receive [service]. May I know how I can help make your day better today? Is there a specific problem you're
-> dealing with?"
+> receive [service]. May I know how I can help make your day better today? Are you wanting something for
+> [what they want, e.g. relaxation or pain relief]?"
 Then follow the outbound call script (3 problem questions → recommendation → time → card on file or prepay link).
 
 **Voicemail:** "Hi [Name], this is [your name] from The Body Temple in Athens. I just saw your request for [service]
@@ -142,7 +142,8 @@ Every call in this stage uses **Opener 2 – Calling back (they answer):**
 > to [problem]. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or are you
 > still needing to care for yourself?
 - **Day 2, text only (A3):**
-> Hi [Name], just making sure that we are able to help best. Are you still looking for [service]?
+> Hi [Name], just making sure that we are able to help best. Are you still looking for [service] to help with
+> [what they want, e.g. relaxation or pain relief]?
 
 → No answer after day 2: move to **No Reply – 1 Week Follow Up**.
 

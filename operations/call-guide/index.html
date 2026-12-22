@@ -80,18 +80,18 @@ section.p{break-inside:avoid;margin:10px 0}h2{font-size:17px;margin:14px 0 4px}}
 <script>
 {
 const SVC={
-massage:["Massage","a massage","relax or relieve some pain","relaxation, stress relief, or pain relief","body"],
-lymph:["Lymphatic","a lymphatic drainage massage","get help with fluid retention, bloating and inflammation","fluid retention, bloating, or inflammation","body"],
-postop:["Post-op lymphatic","post-op lymphatic drainage","heal and recover after your surgery, and prevent fibrosis","healing, swelling, or preventing fibrosis","body"],
-facial:["Facials / esthetics","a facial","get clear, glowing, rejuvenated skin","clearer skin, more glow, or rejuvenation","face"],
-wax:["Waxing","a wax","get smooth, hair-free skin","face, body, or bikini/Brazilian","skin"],
-lash:["Lash & brow","lash and brow services","frame and accentuate your eyes, so you feel more beautiful and confident","lashes, brows, or both","lashes and brows"],
-pmu:["Permanent makeup","permanent makeup","save time and wake up with your brows and lips already done","brows, lips, or both","brows and lips"],
-body:["Body contouring","body contouring","reduce localized fat","stomach, arms, or legs","body"]};
+massage:["Massage","a massage","relax or relieve some pain","relaxation, stress relief, or pain relief","body","relaxation or pain relief"],
+lymph:["Lymphatic","a lymphatic drainage massage","get help with fluid retention, bloating and inflammation","fluid retention, bloating, or inflammation","body","fluid retention, bloating, or inflammation"],
+postop:["Post-op lymphatic","post-op lymphatic drainage","heal and recover after your surgery, and prevent fibrosis","healing, swelling, or preventing fibrosis","body","healing and recovery after surgery"],
+facial:["Facials / esthetics","a facial","get clear, glowing, rejuvenated skin","clearer skin, more glow, or rejuvenation","face","clearer, glowing skin"],
+wax:["Waxing","a wax","get smooth, hair-free skin","face, body, or bikini/Brazilian","skin","smooth, hair-free skin"],
+lash:["Lash & brow","lash and brow services","frame and accentuate your eyes, so you feel more beautiful and confident","lashes, brows, or both","lashes and brows","lashes, brows, or both"],
+pmu:["Permanent makeup","permanent makeup","save time and wake up with your brows and lips already done","brows, lips, or both","brows and lips","brows, lips, or both"],
+body:["Body contouring","body contouring","reduce localized fat","stomach, arms, or legs","body","reducing localized fat"]};
 
 const OPEN={
 now:["Calling right away","Within the hour after they put their info in.",
- ["Hi {name}, this is just {me} from The Body Temple Spa. I saw you put your information to possibly receive {service}. May I know how I can help make your day better today? Is there a specific problem you're dealing with?"]],
+ ["Hi {name}, this is just {me} from The Body Temple Spa. I saw you put your information to possibly receive {service}. May I know how I can help make your day better today? Are you wanting something for {want}?"]],
 back:["Calling back","Came in at night, or they didn't pick up the first time (day 0–2).",
  ["{name}? This is just… {me}, from The Body Temple here in Athens. It looks like you put your information to {problem}. I had a few minutes between clients to call you back… have you found what you were looking for, or did you want something specific?"]],
 check:["Checking back","1 or 2 weeks later, no reply yet.",
@@ -134,7 +134,7 @@ const STEPS=[["Opener"],["Problem"],["Recommend"],["Book"],["Confirm"],["Goodbye
 const $=i=>document.getElementById(i);
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let st={step:0,open:"now",obj:"price"};
-const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3],area:s[4],pq:s[4]==="face"?"How is your skin doing since then?":s[4]==="skin"?"I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?":`How ${/ and /.test(s[4])?"have":"has"} your ${s[4]} been feeling since then?`,svc:s[4]==="skin"?"last wax":s[1].replace(/^an? /,"")};
+const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3],area:s[4],want:s[5],pq:s[4]==="face"?"How is your skin doing since then?":s[4]==="skin"?"I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?":`How ${/ and /.test(s[4])?"have":"has"} your ${s[4]} been feeling since then?`,svc:s[4]==="skin"?"last wax":s[1].replace(/^an? /,"")};
  return esc(t).replace(/\{(\w+)\}/g,(m,k)=>"<b>"+esc(v[k])+"</b>")};
 const say=a=>a.map(t=>`<div class="say">${fill(t)}</div>`).join("");
 const tip=t=>t?`<p class="tip">${fill(t)}</p>`:"";

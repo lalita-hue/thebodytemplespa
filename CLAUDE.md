@@ -84,7 +84,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
   permanent makeup = saves time, wake up with brows and lips done; body contouring = localized fat reduction.
 - New-lead timing (Lalita, Dec 23, 2026): the automatic text goes out when they put their info → wait 1–2 min for a reply
-  → no reply = call (no extra text right after) → same-day follow-up 6–8 hours after they put their info = call only, no text. Day 1: text, then call. Day 2 text (her words): "Hi [Name], just making sure that we are able to help best. Are you still looking for [service]?"
+  → no reply = call (no extra text right after) → same-day follow-up 6–8 hours after they put their info = call only, no text. Day 1: text, then call. Day 2 text (her words): "Hi [Name], just making sure that we are able to help best. Are you still looking for [service] to help with [relaxation or pain relief]?" (Dec 22)
 - Price question answer (Lalita, Dec 23, 2026): "Yes, absolutely, I can share prices! We have a lot of different options,
   so just so I can help best… is there something specific you're dealing with?" + 3 options that match the service
   (lymphatic: fluid retention, bloating, inflammation; massage: relaxation or pain relief). Table in the process doc (all 8 services approved Dec 23).
@@ -112,7 +112,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Opt-outs: people sometimes write "remove me" instead of STOP; GHL doesn't flag that. Treat it like STOP (DND + Lost).
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
   Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
-  better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between
+  better today? Are you wanting something for [relaxation or pain relief]?" (changed Dec 22; per-service wording in the Call Guide)); 2 calling back later (BTS "few minutes between
   clients" opener); 3 checking back after 1–2 weeks (short, her words: "[Name]? This is just [name] from The Body Temple here in Athens. I saw you wanted [service] a little while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to [problem]?"); past clients.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
   (Dec 22, 2026). Stage renames/adds are done by hand in GHL (Opportunities → Pipelines → edit). Rename stages rather than
