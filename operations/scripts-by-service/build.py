@@ -25,7 +25,7 @@ def steps(s):
   ("After they tell you","Share the options that fit (see the Call Guide menu), then always end with:","May I know which one will work better for you?"),
   ("Booking",None,"Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you. What would be the best day and time for you, just to see if we can match it with our availability?"),
   ("Confirm",None,"Perfect, your therapist will be [therapist] for [day] at [time]. To finalize your confirmation and reserve your therapist's time and room, we need to put a card on file or do a prepay link. May I know which one would be better for you?"),
-  ("B1 · went quiet after our answer (day 1)",None,f"Hi [Name]! I still have [day] at [time] open for your {T(svc2)}. Would you like me to hold it for you? 💛"),
+  ("B1 · went quiet after our answer (day 1)",None,f"Hi [Name]! I still have [day] at [time] open for your {T(d.get("b1",svc2))}. Would you like me to hold it for you? 💛"),
   ("B2 · prepay link not paid",None,f"Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at [time], and it looks like it hasn't gone through yet. Do you need any help, or do you still want to secure your time to {T(prob)}?"),
   ("B3 · time didn't work",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple. I know you really wanted to {T(prob)}, and we couldn't make the time work. May I know if you were able to get it taken care of, or are you still looking?"),
   ("Then","Still quiet after day 2 → move to No Reply – 1 Week Follow Up.",None)]),

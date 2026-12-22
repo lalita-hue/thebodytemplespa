@@ -113,7 +113,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   of their [brows/lips] → therapist looks → reply (Lalita's wording, Dec 22: good progression, a few sections where the color needs to be evened out, but
   looking great) leading to the PERFECTING SESSION (2nd session that sets the color evenly so it
   lasts the 2–3 years it should) → ~1.5 years after the perfecting session, a check-in text that again asks for a picture → reply leading to a color refresh (reply approved Dec 22). Always say brows or lips specifically.
-  Wording in `operations/services.py` (pmu back / photo / refresh).
+  Wording in `operations/services.py` (pmu back / photo / refresh). PMU B1 says "your [brows/lips] appointment"; the final
+  voicemail and F2 say "your permanent makeup appointment" (Lalita OK, Dec 22). PMU cycle fully reviewed Dec 22.
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
   Plan: the process doc stays short with links; texts become GHL Snippets; phone wording lives in the Call Guide.
