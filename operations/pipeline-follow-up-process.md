@@ -90,7 +90,7 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 
 | Facials / esthetics | get clear, glowing, rejuvenated skin |
 | Waxing | get smooth, hair-free skin |
 | Lash / brow | frame and accentuate your eyes, so you feel more beautiful and confident |
-| Permanent makeup | save time and wake up with your brows and lips beautifully done |
+| Permanent makeup | enhance your natural beauty with defined brows and lips, and save more time every morning |
 | Body contouring | reduce localized fat and sculpt [area] |
 
 ---
