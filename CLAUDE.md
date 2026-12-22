@@ -94,6 +94,11 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Week 1 follow-up = call only (Opener 3); no F1 text (removed by Lalita, Dec 23, 2026); F1-R text only for people who
   replied before. The "reason to come back" (tip/video about their problem, any service) moved to week 2 (day 8–10),
   then the final F2 call + text (day 12–14).
+- Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
+  goes to "No Response – Nurture" (emails take over), not a manual rebooking text. Example: Rebeca Garcia Testa (wax).
+- GHL contact "Adriana Sanchez Loyer" (W8A9dHjwVHorYDOFnnKB) is Lalita's own test contact: skip it on lead lists and the
+  tracker. Greg Kline asked to be removed (9/28/2026): DND + Lost (done 12/22).
+- Opt-outs: people sometimes write "remove me" instead of STOP; GHL doesn't flag that. Treat it like STOP (DND + Lost).
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
   Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
   better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between

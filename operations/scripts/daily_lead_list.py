@@ -50,11 +50,12 @@ for p in pipes:
 
 out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog"]}
 OPTOUT = ["remove me", "stop texting", "unsubscribe", "take me off", "stop messaging", "do not contact", "don't contact"]
+TEAM_CONTACTS = {"W8A9dHjwVHorYDOFnnKB"}  # "Adriana Sanchez Loyer" = Lalita's own test contact
 OLD = 14  # days: anything quiet longer than this is backlog, not today's work
 for pname, stage, key, o in rows:
     cid = o["contactId"]; c = o.get("contact") or {}
     name = c.get("name") or o["name"]; svc = SERVICE[pname]
-    if "test" in name.lower() or name.lower().startswith("russel cabudbud"): continue  # team tests
+    if "test" in name.lower() or name.lower().startswith("russel cabudbud") or cid in TEAM_CONTACTS: continue  # team tests
     entered = ts(((o.get("stageTime") or {}).get("currentStage") or {}).get("enteredAt")) or ts(o.get("lastStageChangeAt"))
     created = ts(o["createdAt"])
     con = get(f"/contacts/{cid}").get("contact", {})
