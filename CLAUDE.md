@@ -59,6 +59,12 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   5 No Reply – 2 Weeks Follow Up; 6 New Booking; 7 No Response – Nurture; 8 Lost & Can't Contact. Only 2 follow-ups after day 2
   (one within week 1, one in week 2), then Nurture. GHL setup section removed from the doc at her request.
   8 stages total: "Followed Up – Waiting on Them" was dropped (Dec 22); answered leads stay in Responded until they go quiet.
+- Stage-rename email sent to Georgina Dec 22, 2026 (exact names, per-pipeline rename list). Once she confirms, move
+  every card to the right stage.
+- NEXT (Dec 23): text templates per stage, built from Lalita's BTS scripts in Drive folder "Sales & Communication
+  Scripts" (BTS: Follow up Massage Client Scritps, BTS: Massage Spa Client Communication, Time objection) adapted with
+  the Sales Resources PDFs (Ghostbuster follow-up, 8-Figure Follow-Up Process, Generic DM Setting). Summary + file IDs:
+  `operations/follow-up-scripts-source.md`.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
   (Dec 22, 2026). Stage renames/adds are done by hand in GHL (Opportunities → Pipelines → edit). Rename stages rather than
   delete them, so cards and workflow triggers that point at the stage keep working.
