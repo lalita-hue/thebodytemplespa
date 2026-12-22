@@ -83,6 +83,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   retention, bloating, inflammation; post-op = healing & recovery after surgery + fibrosis prevention; facials/esthetics =
   clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
   permanent makeup = saves time, wake up with brows and lips done; body contouring = localized fat reduction.
+- Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
+  Temple Spa. I saw you put your information in to possibly receive [service]. May I know how I can help make your day
+  better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between
+  clients" opener); 3 checking back after 1–2 weeks ("don't want to assume anything"); past clients.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
   (Dec 22, 2026). Stage renames/adds are done by hand in GHL (Opportunities → Pipelines → edit). Rename stages rather than
   delete them, so cards and workflow triggers that point at the stage keep working.

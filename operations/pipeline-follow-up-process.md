@@ -105,8 +105,9 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 
 The automatic text already went out. Wait 5 minutes for a reply. No reply → **call**.
 
 **Opener 1 – Calling right away (they answer):**
-> "Hi, is this [Name]? This is [your name] from The Body Temple here in Athens. I just saw your request for
-> [service] come in and wanted to call you right away! Can I ask… what's going on that made you want to [problem]?"
+> "Hi [Name], this is just [your name] from The Body Temple Spa. I saw you put your information in to possibly
+> receive [service]. May I know how I can help make your day better today? Is there a specific problem you're
+> dealing with?"
 Then follow the outbound call script (3 problem questions → recommendation → time → card on file or prepay link).
 
 **Voicemail:** "Hi [Name], this is [your name] from The Body Temple in Athens. I just saw your request for [service]
