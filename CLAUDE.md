@@ -33,6 +33,18 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Lalita's tasks are the ones assigned to "Lalita Sundari - Owner". Show those first,
   sorted by due date, then team tasks (Georgina, Russell, Sebastian, Alex, Ann) and unassigned ones.
 
+## Agenda for Dec 23, 2026 (Lalita, Dec 22 night)
+
+1. **Numbers**: monthly numbers review (leads, bookings, revenue, ad spend / ROI per offer; Dec 8 160% booking-rate
+   oddity still to explain).
+2. **Finish the follow-up process**: text templates per stage from her BTS scripts (`operations/follow-up-scripts-source.md`),
+   then move cards once Georgina renames the stages.
+3. **Automate the daily payroll & lead tracker update**: e.g. a scheduled task each morning that pulls yesterday's
+   leads/bookings/payments from GHL and prepares the rows (writes only after Lalita approves, per the tracker rule).
+4. **Automate monthly numbers**: a monthly report (Marketing ROI tab + Windsor spend).
+5. **How Georgina works with Claude** so every lead gets contacted: daily lead list per stage, who's due today,
+   what to send (uses the 8 stages + templates).
+
 ## Team roles (Dec 21, 2026)
 
 - **Lead tracking** is now done by Lalita with Claude, not Georgina. Georgina only fills the "why didn't they book"
