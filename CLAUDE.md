@@ -53,6 +53,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Day 2 text → move to week-2 follow-up; Day 4–5 call + text with an offer; Day 7 "should I close your file?" text;
   Day 10 last text; Day 14 → Nurture (Kit). Replied then went quiet: Day 1 nudge, Day 3, Day 7, Day 10–14 → Nurture.
   "Lost" only when they say no, STOP, wrong number, bad fit or booked elsewhere. Texts 9 AM–8 PM, max 1 a day.
+- Full process (stages, timing, daily routine, text templates, GHL setup): `operations/pipeline-follow-up-process.md`
+  (drafted Dec 22, 2026). Final stage list: New Lead, Contacted – Waiting for Reply, No Reply – Week 2 Follow-up,
+  Responded – Needs Follow-up, Followed Up – Waiting on Them, New Booking, No Response – Nurture, Lost.
 - Suggested GHL automations (built in dashboard): reply → move to "Responded – Needs follow-up"; 14 days no reply →
   Nurture + Kit; new call/text contacts → New Lead card.
 
