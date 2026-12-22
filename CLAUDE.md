@@ -100,6 +100,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Past-client text (Lalita, Dec 22): "How has your [body/face/skin] been feeling since then?" matched to the service
   (massage/lymphatic/post-op/body contouring = body; facials = "How is your skin doing since then?" (not "face"); waxing = "…since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"; lash & brow = lashes and brows; PMU = brows and lips).
   Snippets: only the 11 general ones with [brackets], not per-service versions (too many).
+  Review page "Scripts by service" (full cycle + coming-back text per service): https://claude.ai/artifact/7CvN4SQcPigMv82ZhjTexg,
+  built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
   Plan: the process doc stays short with links; texts become GHL Snippets; phone wording lives in the Call Guide.

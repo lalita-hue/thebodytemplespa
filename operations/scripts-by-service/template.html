@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scripts by service</title>
+<meta name="claude:search" content="A review page of spa follow-up scripts, one tab per service. Each tab shows the whole cycle in order, from the first call to the two-week final text, plus the message for returning clients, with the service wording filled in and highlighted. Warm peach and plum look.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8f2,#1d1220);--card:light-dark(#fff,#2a1b2e);--ink:light-dark(#2b1a24,#f7ece6);--soft:light-dark(#7a5d68,#c9b3bb);--peach:light-dark(#ffe2d1,#4a2a2a);--acc:light-dark(#d94a1e,#ff8a5c);--plum:light-dark(#4a2140,#f2c1a8);--line:light-dark(#f1ddd0,#41293f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(160deg,#ffb48a,#ff8a5c 55%,#e8582a);color:#2b1a24;padding:20px max(4vw,16px)}
+header div{max-width:960px;margin:auto}h1{font:700 clamp(28px,5vw,40px)/1.05 Outfit,sans-serif;margin:0}header p{margin:4px 0 0}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px)}
+nav div{max-width:960px;margin:auto;display:flex;gap:6px;overflow-x:auto}
+button{flex:none;font:700 15px "Nunito Sans",sans-serif;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.on{background:var(--plum);color:var(--bg);border-color:var(--plum)}button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:960px;margin:auto;padding:18px max(4vw,16px) 40px}
+h2{font:700 30px/1.1 Outfit,sans-serif;margin:8px 0 14px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:0 0 14px}
+h3{font:700 21px/1.2 Outfit,sans-serif;margin:0}.when{color:var(--acc);font-weight:700;margin:2px 0 8px}
+h4{font-size:15px;margin:12px 0 4px}.tip{color:var(--soft);margin:2px 0;font-size:15px}
+.say{background:var(--peach);border-radius:12px;padding:10px 14px}.say b{color:var(--acc)}
+article{display:none}article.on{display:block}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
+@media print{nav{display:none}article{display:block;break-before:page}header{background:none}.st{break-inside:avoid}}
+</style></head><body>
+<header><div><h1>Scripts by service</h1><p>The whole cycle for each service, in order. The orange words change with the service.</p></div></header>
+<nav><div id="tabs">%TABS%</div></nav>
+<main>%SECS%</main>
+<footer>The Future Is Yours.<br>© 2026 The Body Temple Spa. All rights reserved.</footer>
+<script>{const show=k=>{document.querySelectorAll("article").forEach(a=>a.classList.toggle("on",a.id===k));document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.s===k))};
+document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){show(b.dataset.s);history.replaceState(null,"","#"+b.dataset.s);scrollTo(0,0)}});
+const go=()=>show(document.getElementById(location.hash.slice(1))?location.hash.slice(1):"massage");addEventListener("hashchange",go);go()}</script>
+</body></html>
