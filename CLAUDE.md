@@ -91,6 +91,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   After they share the problem: share the options, then ALWAYS end with "May I know which one will work better for you?"
 - Booking line (Lalita, Dec 23, 2026): "Yes, of course! Let me check… We are a little booked, but I can definitely find a
   time for you. What would be the best day and time for you, just to see if we can match it with our availability?"
+- Week 1 follow-up = call only (Opener 3); no F1 text (removed by Lalita, Dec 23, 2026); F1-R text only for people who
+  replied before. The "reason to come back" (tip/video about their problem, any service) moved to week 2 (day 8–10),
+  then the final F2 call + text (day 12–14).
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
   Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
   better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between

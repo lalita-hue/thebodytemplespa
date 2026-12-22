@@ -36,8 +36,8 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 | **Didn't Respond (Day 0–2)** | Day 0, 6–8 h after they put their information | Same-day follow-up: call again. No text | stays |
 | | Day 1 | Text (A2), then call | stays |
 | | Day 2 | Text (A3): "just making sure we are able to help best" | No Reply – 1 Week Follow Up |
-| **No Reply – 1 Week Follow Up** | One time, between day 3 and day 7 | Call + text with a reason to come in (F1) | No Reply – 2 Weeks Follow Up |
-| **No Reply – 2 Weeks Follow Up** | One time, between day 8 and day 14 | "Should I close your file?" text + booking link (F2) | Nurture |
+| **No Reply – 1 Week Follow Up** | One time, between day 3 and day 7 | Call (Opener 3). Text only if they replied before (F1-R) | No Reply – 2 Weeks Follow Up |
+| **No Reply – 2 Weeks Follow Up** | Day 8–10: tip/video about their problem (V1). Day 12–14: final call + text (F2) | Nurture |
 | **Nurture (After 2 Weeks)** | Day 14 on | No more manual follow-up; they get Kit emails | – |
 
 **When someone replies:** answer them the same day. The card stays in **Responded but Needs Follow Up** while you are
@@ -188,22 +188,14 @@ Answer every reply the same day, using the call script. Common answers:
 ---
 
 ### Stage 4 · No Reply – 1 Week Follow Up (one time, day 3–7)
-Call once. No answer → text.
+Call once with Opener 3. Text only the people who replied before (F1-R).
 
 **Opener 3 – Checking back (they answer):**
 > "[Name]? This is just [your name] from The Body Temple here in Athens. I saw you wanted [service] a little while
 > ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help
 > to [problem]?"
 
-**F1 (never replied):**
-> Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I saw you wanted [service].
-> Sorry I didn't check back sooner, we've been swamped! Now I don't want to assume anything… have you found what you're
-> looking for, or are you still looking for help to [problem]?
-
-Add one line that gives them a reason to come in (pick one):
-- Massage, first visit: "If it's your first time, our Deep Recovery is $125 for 60 min instead of $170."
-- Any service: a short tip or video about their problem (e.g. lymphatic: "Here's a quick tip for swelling you can try
-  at home: [link]"). It gives value and a reason to talk again.
+**Never replied:** call only (Opener 3). No text this week.
 
 **F1-R (replied before, then went quiet):**
 > Hi [Name]! This is just [your name] from The Body Temple. I was thinking about what you told me about [their
@@ -214,8 +206,15 @@ Add one line that gives them a reason to come in (pick one):
 
 ---
 
-### Stage 5 · No Reply – 2 Weeks Follow Up (one time, day 8–14)
-The final, calm message. Call once (voicemail below), then text right after.
+### Stage 5 · No Reply – 2 Weeks Follow Up (day 8–14)
+**Early in week 2 (day 8–10): a reason to come back (V1).** Send a short tip or video about their problem. It gives
+value and a reason to talk again:
+> Hi [Name]! This is just [your name] from The Body Temple. I thought this might help with [problem]: [tip or link].
+> Would you like me to find you a time this week?
+
+(Lymphatic example: "Here's a quick tip for swelling you can try at home: [link]".)
+
+**End of week 2 (day 12–14): the final, calm message.** Call once (voicemail below), then text right after.
 
 **Voicemail:** "Hi [Name], just [your name] from The Body Temple again. I tried to reach you a few times about your
 [service] and didn't hear back. My question is, how would you like to go from here? I'll be at the front for a little

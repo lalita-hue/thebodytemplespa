@@ -86,7 +86,7 @@ for pname, stage, key, o in rows:
                             + ("" if key == "resp" else ", move to Responded but Needs Follow Up"))); continue
     age = (now - created).total_seconds() / 3600
     if key == "new" and last_out and age > 48:
-        out["w1"].append((name, pname, stage, f"{info} · contacted before but card never moved → send F1, move to No Reply – 2 Weeks Follow Up"))
+        out["w1"].append((name, pname, stage, f"{info} · contacted before but card never moved → call (Opener 3), move to No Reply – 2 Weeks Follow Up"))
     elif key == "new":
         out["new"].append((name, pname, stage, f"{info} · came in {ago(created)} ago → call now (Opener 1, or 2 if it's been hours), move to Didn't Respond (Day 0–2)"))
     elif key == "d02":
@@ -94,7 +94,7 @@ for pname, stage, key, o in rows:
         elif age < 24: out["d02"].append((name, pname, stage, f"{info} · Day 0 → call again (no text)"))
         elif age < 48: out["d02"].append((name, pname, stage, f"{info} · Day 1 → text A2, then call"))
         elif age < 72: out["d02"].append((name, pname, stage, f"{info} · Day 2 → text A3, move to No Reply – 1 Week Follow Up"))
-        else: out["w1"].append((name, pname, stage, f"{info} · past day 2 → send F1 (1-week follow-up), move to No Reply – 2 Weeks Follow Up"))
+        else: out["w1"].append((name, pname, stage, f"{info} · past day 2 → call (Opener 3, 1-week follow-up), move to No Reply – 2 Weeks Follow Up"))
     elif key == "resp":
         if last_out and (now - last_out).days >= 2:
             out["w1"].append((name, pname, stage, f"{info} · quiet {ago(last_out)} since our answer → send F1-R, move to No Reply – 1 Week Follow Up"))
@@ -104,13 +104,13 @@ for pname, stage, key, o in rows:
     elif key == "w1":
         since = (now - (entered or created)).days
         if last_out and entered and last_out > entered: out["wait"].append((name, pname, stage, f"{info} · 1-week follow-up already sent → 2-week one next"))
-        elif since >= 0: out["w1"].append((name, pname, stage, f"{info} · send F1 (call + text), move to No Reply – 2 Weeks Follow Up"))
+        elif since >= 0: out["w1"].append((name, pname, stage, f"{info} · call (Opener 3), move to No Reply – 2 Weeks Follow Up"))
     elif key == "w2":
         since = (now - (entered or created)).days
         if last_out and entered and last_out > entered and since >= 7:
             out["w2"].append((name, pname, stage, f"{info} · 2-week message sent, no answer → move to No Response – Nurture"))
         elif not (last_out and entered and last_out > entered):
-            out["w2"].append((name, pname, stage, f"{info} · send F2 (final voicemail + text)"))
+            out["w2"].append((name, pname, stage, f"{info} · send V1 tip (day 8–10) or F2 final voicemail + text (day 12–14)"))
         else: out["wait"].append((name, pname, stage, f"{info} · final message sent, wait"))
     else:
         out["wait"].append((name, pname, stage, f"{info} · unknown stage"))
