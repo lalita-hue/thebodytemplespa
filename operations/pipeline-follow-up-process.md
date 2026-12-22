@@ -146,8 +146,20 @@ Every call in this stage uses **Opener 2 – Calling back (they answer):**
 
 ### Stage 3 · Responded but Needs Follow Up (answer the same day)
 Answer every reply the same day, using the call script. Common answers:
-- **"How much is it?"** → "Yes, absolutely, we can go over prices! We have a few options, like [options]. What were
-  you looking for specifically?" Then recommend and give the price.
+- **"How much is it?"** → "Yes, absolutely, I can share prices! We have a lot of different options, so just so I can
+  help best… is there something specific you're dealing with? [3 options for their service]?" Then recommend and
+  give the price.
+
+  | Service | The 3 options to ask about |
+  |---|---|
+  | Massage | relaxation, stress relief, or pain relief |
+  | Lymphatic | fluid retention, bloating, or inflammation |
+  | Post-op lymphatic | healing, swelling, or preventing fibrosis after surgery |
+  | Facials / esthetics | clearer skin, more glow, or rejuvenation |
+  | Waxing | which area: face, body, or bikini/Brazilian |
+  | Lash / brow | lashes, brows, or both |
+  | Permanent makeup | brows, lips, or both |
+  | Body contouring | which area: stomach, arms, or legs |
 - **First-time massage:** Deep Recovery (hot stones, hand or foot hydration, aromatherapy, anti-inflammatory cream):
   60 min **$125** first time (normally $170), 90 min **$165** first time (normally $195).
 - **Booking:** "We're pretty booked, BUT I can definitely find a time for you. Does mornings or afternoons work
