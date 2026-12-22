@@ -40,7 +40,9 @@ def steps(s):
   ("Day 12–14 · F2 text",None,f"Hi [Name], I tried to reach you a few times about your {T(svc2)} but didn't hear back from you… How would you like to go from here? 💛"),
   ("Then","No answer → move to No Response – Nurture. The emails take over.",None)]),
  ("Clients coming back","Been here before, haven't rebooked",[
-  ("Text",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['back'])}"),
+  ("Text · 6 weeks after the first session (healing check)" if "photo" in d else "Text",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['back'])}"),
+ ]+([("When they send the picture","The [therapist] looks at it first, then reply:",T(d["photo"])),
+     ("About a year after the perfecting session · color refresh",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['refresh'])}")] if "photo" in d else [])+[
   ("When they reply","Make a recommendation based on what they tell you, then use the booking line.",None)])]
 tabs="".join(f'<button data-s="{s[0]}">{s[1]["label"]}</button>' for s in SVC)
 secs=""
