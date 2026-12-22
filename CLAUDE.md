@@ -94,6 +94,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Lash "both": no combo price, the team decides what to say on the call (Lalita, Dec 22). Price answers for all 9 services reviewed Dec 22.
   Body contouring price answer (Lalita, Dec 22): "Yes, absolutely, I can share prices! It depends on the area and how many sessions.
   You get 15% off a series of sessions, and each area has its own price. May I know which area of your body you're wanting to treat?"
+  "Gets defensive" objection (Lalita, Dec 22): apology line + per-service question, e.g. "May I know if you're wanting something more for
+  relaxation, stress relief, or pain relief?" (services.py field dq).
   Prices are only shared AFTER they answer the question. Price List prices stay as they are (Lalita, Dec 22).
   Waxing price question ends "…so just so I can help best… what area of your body are you wanting to get waxed?" (Lalita, Dec 22).
 - Booking line (Lalita, Dec 23, 2026): "Yes, of course! Let me check… We are a little booked, but I can definitely find a
