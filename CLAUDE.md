@@ -100,7 +100,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   source `operations/call-guide/index.html` (PDFs per service in the same folder). Built from her BTS call scripts.
   Top of the page has only the Service picker; scripts show [Name] / [your name] for the team to say (Lalita, Dec 22).
   Past-client text (Lalita, Dec 22): "How has your [body/face/skin] been feeling since then?" matched to the service
-  (massage/lymphatic/post-op/body contouring = body; facials = "How is your skin doing since then?" (not "face"); waxing = "…since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"; lash & brow = lashes and brows; PMU = brows and lips).
+  (massage/lymphatic/post-op = body; body contouring = "How has your body been feeling and looking since then?" (Lalita, Dec 22); facials = "How is your skin doing since then?" (not "face"); waxing = "…since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"; lash & brow = lashes and brows; PMU = brows and lips).
   Snippets: only the 11 general ones with [brackets], not per-service versions (too many).
   Review page "Scripts by service" (full cycle + coming-back text per service): https://claude.ai/artifact/7CvN4SQcPigMv82ZhjTexg,
   built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).

@@ -40,5 +40,5 @@ S={
 "body":dict(a2end="are you still wanting to reduce some localized fat",label="Body contouring",svc="body contouring",short="body contouring",problem="reduce localized fat",
  oq="Are you wanting something for reducing localized fat?",a3="Are you still looking for body contouring to help with reducing localized fat?",
  pq="is there something specific you're looking for? Stomach, arms, or legs?",
- back="It's been a little while since your body contouring with [therapist]. How has your body been feeling since then?"),
+ back="It's been a little while since your body contouring with [therapist]. How has your body been feeling and looking since then?"),
 }
