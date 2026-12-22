@@ -48,7 +48,8 @@ for p in pipes:
         if not m.get("nextPage"): break
         after = f"&startAfter={m['startAfter']}&startAfterId={m['startAfterId']}"
 
-out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait"]}
+out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog"]}
+OLD = 14  # days: anything quiet longer than this is backlog, not today's work
 for pname, stage, key, o in rows:
     cid = o["contactId"]; c = o.get("contact") or {}
     name = c.get("name") or o["name"]; svc = SERVICE[pname]
@@ -71,14 +72,22 @@ for pname, stage, key, o in rows:
             if "ACTIVITY" in mt: continue
             t = ts(msg["dateAdded"])
             if msg.get("direction") == "inbound": last_in = max(filter(None, [last_in, t]))
-            elif msg.get("direction") == "outbound": last_out = max(filter(None, [last_out, t]))
+            elif msg.get("direction") == "outbound" and msg.get("userId"):  # a person on the team, not an automation
+                last_out = max(filter(None, [last_out, t]))
     phone = c.get("phone") or con.get("phone") or ""
     info = f"{name} ({phone}) · {pname} · in “{stage}” {ago(entered) if entered else ''}"
+    last_any = max(filter(None, [last_in, last_out, created]))
+    if last_in and (not last_out or last_in > last_out) and (now - last_in).days > OLD:
+        out["oldreply"].append((name, pname, stage, f"{info} · replied {ago(last_in)} ago and never got an answer → one checking-back text (Opener 3 wording), then 1-week stage")); continue
+    if not (last_in and (not last_out or last_in > last_out)) and (now - last_any).days > OLD and key in ("new", "d02", "w1", "resp"):
+        out["backlog"].append((name, pname, stage, f"{info} · quiet {ago(last_any)} → move to No Response – Nurture")); continue
     if last_in and (not last_out or last_in > last_out):
         out["resp"].append((name, pname, stage, f"{info} · **replied {ago(last_in)} ago, we owe them an answer** → answer today"
                             + ("" if key == "resp" else ", move to Responded but Needs Follow Up"))); continue
     age = (now - created).total_seconds() / 3600
-    if key == "new":
+    if key == "new" and last_out and age > 48:
+        out["w1"].append((name, pname, stage, f"{info} · contacted before but card never moved → send F1, move to No Reply – 2 Weeks Follow Up"))
+    elif key == "new":
         out["new"].append((name, pname, stage, f"{info} · came in {ago(created)} ago → call now (Opener 1, or 2 if it's been hours), move to Didn't Respond (Day 0–2)"))
     elif key == "d02":
         if age < 6: out["wait"].append((name, pname, stage, f"{info} · 6–8 h call later today"))
@@ -108,10 +117,11 @@ for pname, stage, key, o in rows:
 
 T = {"book": "✅ Already booked: move to New Booking", "dnd": "⛔ Opted out: move to Lost & Can't Contact",
      "resp": "1. They replied: answer today", "new": "2. New leads: call now", "d02": "3. Day 0–2 follow-ups due today",
-     "w1": "4. 1-week follow-ups due", "w2": "5. 2-week follow-ups / move to Nurture", "wait": "Waiting (nothing due today)"}
+     "w1": "4. 1-week follow-ups due", "w2": "5. 2-week follow-ups / move to Nurture", "wait": "Waiting (nothing due today)",
+     "oldreply": "6. Old replies never answered (one-time cleanup)", "backlog": "7. Backlog: quiet over 2 weeks → move to No Response – Nurture (one-time cleanup)"}
 today = now.astimezone(ET).strftime("%A, %b %d, %Y %I:%M %p ET")
 lines = [f"# Daily lead list – {today}", "", "Texts and scripts: see the follow-up process (section 4). Texts 9 AM – 8 PM, max 1 a day.", ""]
-for k in ["resp", "new", "d02", "w1", "w2", "book", "dnd", "wait"]:
+for k in ["resp", "new", "d02", "w1", "w2", "book", "dnd", "oldreply", "backlog", "wait"]:
     lines.append(f"## {T[k]} ({len(out[k])})")
     for r in out[k]:
         lines.append(f"- {r[3] if k not in ('book','dnd') else f'{r[0]} · {r[1]} · in “{r[2]}” · {r[3]}'}")
