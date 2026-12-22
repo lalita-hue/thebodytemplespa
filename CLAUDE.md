@@ -175,7 +175,8 @@ business facts in this file.
 - Couples / two-person bookings: one row per person, each with its own therapist; tips paid together are split evenly
   per therapist. Payment by gift card counts as collected (M); anything over the price is a tip (Dec 21, 2026).
 - Leads who book by replying to a text campaign: F "Other", U names the campaign (e.g. "Christmas gift text (12/21)").
-  Old contacts who book for the first time count as "New Client". Chat widget leads: F "Website", U "Chat widget".
+  Old contacts who book for the first time count as "New Client". Replies to a text campaign go on the tracker ONLY
+  if they buy or book (Lalita, Dec 21, 2026). Chat widget leads: F "Website", U "Chat widget".
 - Lead dates use Eastern time (GHL timestamps are UTC). Team test submissions (e.g. Russel's own FB lead) are skipped.
 - Ad spend: no Google Ads / Meta Ads connector yet. Options suggested Dec 21: Adspirer Marketing Analytics (read-only),
   Windsor.ai, Supermetrics (all cover Google + Meta). Lalita chose **Windsor.ai** (Dec 21, 2026); use it for ad spend
