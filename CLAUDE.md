@@ -88,6 +88,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Price question answer (Lalita, Dec 23, 2026): "Yes, absolutely, I can share prices! We have a lot of different options,
   so just so I can help best… is there something specific you're dealing with?" + 3 options that match the service
   (lymphatic: fluid retention, bloating, inflammation; massage: relaxation or pain relief). Table in the process doc (all 8 services approved Dec 23).
+  After they share the problem: share the options, then ALWAYS end with "May I know which one will work better for you?"
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
   Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
   better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between

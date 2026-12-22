@@ -147,8 +147,9 @@ Every call in this stage uses **Opener 2 – Calling back (they answer):**
 ### Stage 3 · Responded but Needs Follow Up (answer the same day)
 Answer every reply the same day, using the call script. Common answers:
 - **"How much is it?"** → "Yes, absolutely, I can share prices! We have a lot of different options, so just so I can
-  help best… is there something specific you're dealing with? [3 options for their service]?" Then recommend and
-  give the price.
+  help best… is there something specific you're dealing with? [3 options for their service]?"
+  They tell you the problem → share the options that fit it (service, length, price) → **always end with:**
+  "May I know which one will work better for you?"
 
   | Service | The 3 options to ask about |
   |---|---|
