@@ -44,6 +44,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 4. **Automate monthly numbers**: a monthly report (Marketing ROI tab + Windsor spend).
 5. **How Georgina works with Claude** so every lead gets contacted: daily lead list per stage, who's due today,
    what to send (uses the 8 stages + templates).
+6. **Emails & email sequences (Kit)**: the acne webinar sequences (drafts in `marketing/kit-webinar-sequences.md`,
+   parked), one nurture sequence per service/problem, and the "No Response – Nurture" handoff from GHL to Kit.
 
 ## Team roles (Dec 21, 2026)
 
