@@ -84,7 +84,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
   permanent makeup = saves time, wake up with brows and lips done; body contouring = localized fat reduction.
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
-  Temple Spa. I saw you put your information in to possibly receive [service]. May I know how I can help make your day
+  Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
   better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between
   clients" opener); 3 checking back after 1–2 weeks ("don't want to assume anything"); past clients.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"

@@ -105,7 +105,7 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 
 The automatic text already went out. Wait 5 minutes for a reply. No reply → **call**.
 
 **Opener 1 – Calling right away (they answer):**
-> "Hi [Name], this is just [your name] from The Body Temple Spa. I saw you put your information in to possibly
+> "Hi [Name], this is just [your name] from The Body Temple Spa. I saw you put your information to possibly
 > receive [service]. May I know how I can help make your day better today? Is there a specific problem you're
 > dealing with?"
 Then follow the outbound call script (3 problem questions → recommendation → time → card on file or prepay link).
@@ -120,7 +120,7 @@ number."
 
 **If the lead came in at night or when nobody was on shift:** call first thing when we open, using **Opener 2**,
 and send **A1-L** if they don't answer:
-> Good [morning/afternoon] [Name], I saw you put your information in to [problem]. I called! I'm sorry we got
+> Good [morning/afternoon] [Name], I saw you put your information to [problem]. I called! I'm sorry we got
 > really busy, I couldn't reach you before. Were you able to find what you were looking for, or do you still need
 > help with it?
 
@@ -131,7 +131,7 @@ and send **A1-L** if they don't answer:
 ### Stage 2 · Didn't Respond (Day 0–2)
 Every call in this stage uses **Opener 2 – Calling back (they answer):**
 > "[Name]? This is just… [your name], from The Body Temple here in Athens. It looks like you put your information
-> in to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for,
+> to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for,
 > or did you want something specific?"
 
 - **Day 0, 3–4 hours later:** second call, no voicemail, no text.
