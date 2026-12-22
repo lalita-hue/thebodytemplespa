@@ -99,6 +99,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   PRICE RULE (Lalita, Dec 22, to refine later; applies to every service): if they ask the price of a SPECIFIC service that comes in
   several lengths → ask which length first. If it has only one length/price (e.g. dermaplaning facial, 60 min only) → give the
   price right away, then ask a follow-up question that gets them to tell us about their problem.
+  Follow-up line for EVERY price (approved Dec 22): "It's [price]. And just so I can make sure it's the right one for you… may I know
+  what's going on that made you want [service]?" (Call Guide objection "They ask the price of a specific service").
   Prices are only shared AFTER they answer the question. Price List prices stay as they are (Lalita, Dec 22).
   Waxing price question ends "…so just so I can help best… what area of your body are you wanting to get waxed?" (Lalita, Dec 22).
 - Booking line (Lalita, Dec 23, 2026): "Yes, of course! Let me check… We are a little booked, but I can definitely find a
