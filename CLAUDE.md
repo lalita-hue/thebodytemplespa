@@ -84,7 +84,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
   permanent makeup = saves time, wake up with brows and lips done; body contouring = localized fat reduction.
 - New-lead timing (Lalita, Dec 23, 2026): the automatic text goes out when they put their info → wait 1–2 min for a reply
-  → no reply = call (no extra text right after) → same-day follow-up 6–8 hours after they put their info (call, then text).
+  → no reply = call (no extra text right after) → same-day follow-up 6–8 hours after they put their info = call only, no text. Day 1: text, then call. Day 2: text.
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
   Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
   better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between

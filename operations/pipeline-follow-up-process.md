@@ -33,8 +33,8 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 | Stage | When | What to do | Then move to |
 |---|---|---|---|
 | **New Lead** | 1–2 minutes after they put their information | The automatic text already went out. No reply to it → call. No extra text | Didn't Respond (Day 0–2) |
-| **Didn't Respond (Day 0–2)** | Day 0, 6–8 h after they put their information | Same-day follow-up: call, no answer → text (A1) | stays |
-| | Day 1 | Call + text (A2) | stays |
+| **Didn't Respond (Day 0–2)** | Day 0, 6–8 h after they put their information | Same-day follow-up: call again. No text | stays |
+| | Day 1 | Text (A2), then call | stays |
 | | Day 2 | Text, easy yes/no question (A3) | No Reply – 1 Week Follow Up |
 | **No Reply – 1 Week Follow Up** | One time, between day 3 and day 7 | Call + text with a reason to come in (F1) | No Reply – 2 Weeks Follow Up |
 | **No Reply – 2 Weeks Follow Up** | One time, between day 8 and day 14 | "Should I close your file?" text + booking link (F2) | Nurture |
@@ -117,7 +117,10 @@ and wanted to reach you right away. I'll be at the front for a little bit, so yo
 number."
 
 **If the lead came in at night or when nobody was on shift:** call first thing when we open, using **Opener 2**.
-No answer → send **A1** (below).
+No answer → send **A1**:
+> Good [morning/afternoon] [Name], I saw you put your information to [problem]. I called! I'm sorry we got
+> really busy, I couldn't reach you before. Were you able to find what you were looking for, or do you still need
+> help with it?
 
 → Move to **Didn't Respond (Day 0–2)**.
 
@@ -129,11 +132,8 @@ Every call in this stage uses **Opener 2 – Calling back (they answer):**
 > to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for,
 > or did you want something specific?"
 
-- **Day 0, 6–8 hours after they put their information:** same-day follow-up. Call; no answer → text (A1):
-> Good [morning/afternoon] [Name], I saw you put your information to [problem]. I called! I'm sorry we got
-> really busy, I couldn't reach you before. Were you able to find what you were looking for, or do you still need
-> help with it?
-- **Day 1, call + text (A2):**
+- **Day 0, 6–8 hours after they put their information:** same-day follow-up. **Call again. No text.**
+- **Day 1, text (A2), then call:**
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted
 > to [problem]. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or are you
 > still needing to care for yourself?
