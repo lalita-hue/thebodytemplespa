@@ -140,7 +140,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   (Lalita, Dec 22; wording kept).
   "Can you call me later?" (Lalita, Dec 22): "Oh yes, I only have a minute to myself between clients, just to make sure I take care of you…"
   then the per-service Opener 1 problem question (oq), e.g. "Are you wanting something for relaxation or pain relief?"
-  Reviewed so far: price, gets defensive, specific-service price, expensive, time, card (+ later inside it), call me later.
+  "I don't remember signing up" (Lalita, Dec 22): "No worries at all! It looks like you put your information through [our Facebook ad /
+  website / Google], since that's the only way we could have your information. May I know if you're still wanting something for [problem]?"
+  (problem per service = services.py field wf).
+  Reviewed so far: price, gets defensive, specific-service price, expensive, time, card (+ later inside it), call me later, forgot.
   NEXT (Lalita, Dec 22, stepped away for a client): review EACH objection in the Call Guide with her, one by one (all 14, not just the 2 drafts).
   Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
