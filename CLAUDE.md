@@ -96,6 +96,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   then the final F2 call + text (day 12–14).
 - Call Guide (Dec 22, 2026; Lalita chose a tap-through page + PDF): https://claude.ai/artifact/UHcCfQ56zqB3uhrDgQELWj,
   source `operations/call-guide/index.html` (PDFs per service in the same folder). Built from her BTS call scripts.
+  Top of the page has only the Service picker; scripts show [Name] / [your name] for the team to say (Lalita, Dec 22).
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
   Plan: the process doc stays short with links; texts become GHL Snippets; phone wording lives in the Call Guide.

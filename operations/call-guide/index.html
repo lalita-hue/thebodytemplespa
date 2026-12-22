@@ -19,7 +19,7 @@ header{background:linear-gradient(160deg,#ffb48a,#ff8a5c 55%,#e8582a);color:#2b1
 .top{display:flex;align-items:center;gap:12px;max-width:1100px;margin:auto}
 h1{font:700 clamp(28px,5vw,40px)/1.05 Outfit,sans-serif;margin:0}
 .top p{margin:2px 0 0;font-size:15px}
-.fields{max-width:1100px;margin:14px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.fields{max-width:1100px;margin:14px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,360px));gap:10px}
 label{font-size:14px;font-weight:700;display:grid;gap:4px}
 input,select{font:16px "Nunito Sans",sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:0;background:#fff8f2;color:#2b1a24}
 main{max-width:1100px;margin:auto;padding:18px max(4vw,16px) 40px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px}
@@ -57,8 +57,6 @@ section.p{break-inside:avoid;margin:10px 0}h2{font-size:17px;margin:14px 0 4px}}
 <div><h1>Call guide</h1><p>The Body Temple Spa · pick the service, then tap through the call</p></div>
 </div>
 <div class="fields">
-<label>Their name<input id="fName" placeholder="e.g. Maria" autocomplete="off"></label>
-<label>Your name<input id="fMe" placeholder="e.g. Georgina" autocomplete="off"></label>
 <label>Service<select id="fSvc"></select></label>
 </div>
 </header>
@@ -136,7 +134,7 @@ const STEPS=[["Opener"],["Problem"],["Recommend"],["Book"],["Confirm"],["Goodbye
 const $=i=>document.getElementById(i);
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let st={step:0,open:"now",obj:"price"};
-const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:$("fName").value.trim()||"[Name]",me:$("fMe").value.trim()||"[your name]",service:s[1],problem:s[2],opts:s[3]};
+const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3]};
  return esc(t).replace(/\{(\w+)\}/g,(m,k)=>"<b>"+esc(v[k])+"</b>")};
 const say=a=>a.map(t=>`<div class="say">${fill(t)}</div>`).join("");
 const tip=t=>t?`<p class="tip">${fill(t)}</p>`:"";
@@ -161,10 +159,10 @@ function draw(){
  $("obj").innerHTML=Object.entries(OBJ).map(([k,o])=>`<button data-obj="${k}" class="${k===st.obj?"on":""}">${o[0]}</button>`).join("");
  $("objOut").innerHTML=objBody(st.obj);
  $("print").innerHTML=`<h2>Pick the opener by when you are calling</h2>`+stepBody(0,1)+STEPS.slice(1).map((s,i)=>`<section class="p">${stepBody(i+1,1)}</section>`).join("")+`<h2>Objections</h2>`+Object.keys(OBJ).map(k=>`<section class="p">${objBody(k)}</section>`).join("");
- try{localStorage.setItem("btsMe",$("fMe").value);localStorage.setItem("btsSvc",$("fSvc").value)}catch(e){}
+ try{localStorage.setItem("btsSvc",$("fSvc").value)}catch(e){}
 }
 $("fSvc").innerHTML=Object.entries(SVC).map(([k,s])=>`<option value="${k}">${s[0]}</option>`).join("");
-try{$("fMe").value=localStorage.getItem("btsMe")||"";const v=localStorage.getItem("btsSvc");if(v&&SVC[v])$("fSvc").value=v}catch(e){}
+try{const v=localStorage.getItem("btsSvc");if(v&&SVC[v])$("fSvc").value=v}catch(e){}
 const q=new URLSearchParams(location.search);if(q.get("svc")&&SVC[q.get("svc")])$("fSvc").value=q.get("svc");
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
  if(b.dataset.step)st.step=+b.dataset.step;else if(b.dataset.go)st.step=Math.max(0,Math.min(5,st.step+ +b.dataset.go));
