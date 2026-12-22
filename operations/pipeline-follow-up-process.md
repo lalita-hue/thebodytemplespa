@@ -163,8 +163,12 @@ Answer every reply the same day, using the call script. Common answers:
   | Body contouring | which area: stomach, arms, or legs |
 - **First-time massage:** Deep Recovery (hot stones, hand or foot hydration, aromatherapy, anti-inflammatory cream):
   60 min **$125** first time (normally $170), 90 min **$165** first time (normally $195).
-- **Booking:** "We're pretty booked, BUT I can definitely find a time for you. Does mornings or afternoons work
-  better? Weekdays or the weekend?" Offer 2 times, not "whenever."
+- **Booking:** "Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you.
+  What would be the best day and time for you, just to see if we can match it with our availability?"
+  - If they ask what we have: "It depends, I have a few spaces open. Do mornings or afternoons work better for you?
+    Weekdays or the weekend?"
+  - If their time doesn't work: "Mmm… let me see if I can move something around… I don't have that time, but would
+    you be 100% opposed to [a time we have]?"
 - **Confirm:** card on file or prepay link, then the intake form email.
 - **"I don't have time":** use "BTS: Time objection massage client".
 
