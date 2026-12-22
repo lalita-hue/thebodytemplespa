@@ -49,6 +49,7 @@ for p in pipes:
         after = f"&startAfter={m['startAfter']}&startAfterId={m['startAfterId']}"
 
 out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog"]}
+OPTOUT = ["remove me", "stop texting", "unsubscribe", "take me off", "stop messaging", "do not contact", "don't contact"]
 OLD = 14  # days: anything quiet longer than this is backlog, not today's work
 for pname, stage, key, o in rows:
     cid = o["contactId"]; c = o.get("contact") or {}
@@ -65,16 +66,21 @@ for pname, stage, key, o in rows:
         a = future[0]
         out["book"].append((name, pname, stage, f"Has an appointment {a['startTime'][:16]} → move to New Booking")); continue
     convs = get(f"/conversations/search?locationId={L}&contactId={cid}", "2021-04-15").get("conversations", [])
-    last_in = last_out = None
+    last_in = last_out = None; opted = False
     for cv in convs[:2]:
         msgs = get(f"/conversations/{cv['id']}/messages?limit=30", "2021-04-15").get("messages", {}).get("messages", [])
         for msg in msgs:
             mt = msg.get("messageType") or ""
             if "ACTIVITY" in mt: continue
             t = ts(msg["dateAdded"])
+            body = (msg.get("body") or "").lower()
+            if msg.get("direction") == "inbound" and any(w in body for w in OPTOUT): opted = True
             if msg.get("direction") == "inbound": last_in = max(filter(None, [last_in, t]))
-            elif msg.get("direction") == "outbound" and msg.get("userId") and msg.get("source") in (None, "app"):  # a person on the team, not an automation
+            elif msg.get("direction") == "outbound" and msg.get("userId") and msg.get("source") in (None, "app") \
+                    and "EMAIL" not in mt:  # promo emails sent from the app are not personal follow-up  # a person on the team, not an automation
                 last_out = max(filter(None, [last_out, t]))
+    if opted:
+        out["dnd"].append((name, pname, stage, "Asked to be removed (\"remove me\" / \"stop\") → mark DND, move to Lost & Can't Contact")); continue
     phone = c.get("phone") or con.get("phone") or ""
     info = f"{name} ({phone}) · {pname} · in “{stage}” {ago(entered) if entered else ''}"
     last_any = max(filter(None, [last_in, last_out, created]))
