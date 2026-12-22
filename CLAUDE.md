@@ -54,10 +54,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Day 10 last text; Day 14 → Nurture (Kit). Replied then went quiet: Day 1 nudge, Day 3, Day 7, Day 10–14 → Nurture.
   "Lost" only when they say no, STOP, wrong number, bad fit or booked elsewhere. Texts 9 AM–8 PM, max 1 a day.
 - Full process (stages, timing, daily routine, text templates, GHL setup): `operations/pipeline-follow-up-process.md`
-  (drafted Dec 22, 2026). Final stage names (Lalita, Dec 22: timing goes IN the stage name so whoever works it knows):
-  New Lead – Contact Now; Contacted – Waiting for Reply (Days 0–2); Responded – Needs Follow-up (Answer Today) (3rd, per Lalita);
-  No Reply – 1st Follow-up (Within 1 Week); No Reply – 2nd Follow-up (Week 2);
-  New Booking; No Response – Nurture (After 2 Weeks); Lost (Said No / STOP). Only 2 follow-ups after day 2
+  (drafted Dec 22, 2026). Final stage names, EXACT (Lalita, Dec 22: use these exact names, the timing is part of the name):
+  1 New Lead; 2 Didn't Respond (Day 0–2); 3 Responded but Needs Follow Up; 4 No Reply – 1 Week Follow Up;
+  5 No Reply – 2 Weeks Follow Up; 6 New Booking; 7 No Response – Nurture; 8 Lost & Can't Contact. Only 2 follow-ups after day 2
   (one within week 1, one in week 2), then Nurture. GHL setup section removed from the doc at her request.
   8 stages total: "Followed Up – Waiting on Them" was dropped (Dec 22); answered leads stay in Responded until they go quiet.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
