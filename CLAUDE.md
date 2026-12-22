@@ -84,7 +84,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
   permanent makeup = "enhance your natural beauty with defined brows and/or lips" (Lalita, Dec 22: the main desire is
   beauty, shape and definition; "save more time every morning" was dropped as too long. Don't say "confident" to new leads: people we don't
-  know may not want to admit they don't feel confident); body contouring = localized fat reduction (body A2 ends "…or are you still wanting to reduce some localized fat?", Lalita, Dec 22).
+  know may not want to admit they don't feel confident); body contouring = localized fat reduction (Lalita keeps "reduce localized fat" in every body text, Dec 22: each text goes out on a different day, so repeating is fine; body A2 ends "…or are you still wanting to reduce some localized fat?", Lalita, Dec 22).
 - New-lead timing (Lalita, Dec 23, 2026): the automatic text goes out when they put their info → wait 1–2 min for a reply
   → no reply = call (no extra text right after) → same-day follow-up 6–8 hours after they put their info = call only, no text. Day 1: text, then call. Day 2 text (her words): "Hi [Name], just making sure that we are able to help best. Are you still looking for [service] to help with [relaxation or pain relief]?" (Dec 22)
 - Price question answer (Lalita, Dec 23, 2026): "Yes, absolutely, I can share prices! We have a lot of different options,
