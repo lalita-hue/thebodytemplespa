@@ -82,7 +82,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Service "problem" wording for follow-up texts (Lalita, Dec 23, 2026): massage = relax / relieve pain; lymphatic = fluid
   retention, bloating, inflammation; post-op = healing & recovery after surgery + fibrosis prevention; facials/esthetics =
   clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
-  permanent makeup = saves time, wake up with brows and lips done; body contouring = localized fat reduction.
+  permanent makeup = "save time and wake up with your brows and lips beautifully done" (Lalita, Dec 22: "beautifully", not "already"); body contouring = localized fat reduction.
 - New-lead timing (Lalita, Dec 23, 2026): the automatic text goes out when they put their info → wait 1–2 min for a reply
   → no reply = call (no extra text right after) → same-day follow-up 6–8 hours after they put their info = call only, no text. Day 1: text, then call. Day 2 text (her words): "Hi [Name], just making sure that we are able to help best. Are you still looking for [service] to help with [relaxation or pain relief]?" (Dec 22)
 - Price question answer (Lalita, Dec 23, 2026): "Yes, absolutely, I can share prices! We have a lot of different options,
