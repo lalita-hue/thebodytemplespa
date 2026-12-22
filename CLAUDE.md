@@ -132,7 +132,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
   Objections show the TONE next to them (Lalita, Dec 22). "That's expensive" (approved Dec 22): "Expensive? May I know what you mean
   by expensive?" (tone: confused) → "May I ask… what made you want to do this in the first place? Just because we do things a little bit differently here, just so I can understand."
-  Reviewed so far: price, gets defensive, specific-service price, expensive.
+  "I don't have time" (Lalita, Dec 22): only 2 lines kept: "Can I ask you… when you say time, is it more that your schedule is just
+  packed, or that you feel like you shouldn't take time for yourself right now?" → "In your experience, when you have made time to take
+  care of yourself, do you feel like it helps you show up better in everything else?" (tone: slow, concerned, not salesy).
+  Reviewed so far: price, gets defensive, specific-service price, expensive, time.
   NEXT (Lalita, Dec 22, stepped away for a client): review EACH objection in the Call Guide with her, one by one (all 14, not just the 2 drafts).
   Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
