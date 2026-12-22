@@ -92,6 +92,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   (lymphatic: fluid retention, bloating, inflammation; massage: relaxation or pain relief). Table in the process doc (all 8 services approved Dec 23).
   After they share the problem: share the options, then ALWAYS end with "May I know which one will work better for you?"
   Lash "both": no combo price, the team decides what to say on the call (Lalita, Dec 22). Price answers for all 9 services reviewed Dec 22.
+  Body contouring price answer (Lalita, Dec 22): "Yes, absolutely, I can share prices! It depends on the area and how many sessions.
+  You get 15% off a series of sessions, and each area has its own price. May I know which area of your body you're wanting to treat?"
   Waxing price question ends "…so just so I can help best… what area of your body are you wanting to get waxed?" (Lalita, Dec 22).
 - Booking line (Lalita, Dec 23, 2026): "Yes, of course! Let me check… We are a little booked, but I can definitely find a
   time for you. What would be the best day and time for you, just to see if we can match it with our availability?"

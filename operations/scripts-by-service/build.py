@@ -21,7 +21,7 @@ def steps(s):
   ("Day 2 · text A3",None,f"Hi [Name], just making sure that we are able to help best. {T(d['a3'])}"),
   ("Then","No answer → move to No Reply – 1 Week Follow Up.",None)]),
  ("Stage 3 · Responded but Needs Follow Up","Answer the same day",[
-  ("\"How much is it?\"",None,f"Yes, absolutely, I can share prices! We have a lot of different options, so just so I can help best… {T(d['pq'])}"),
+  ("\"How much is it?\"",None,(T(d["price"]) if d.get("price") else f"Yes, absolutely, I can share prices! We have a lot of different options, so just so I can help best… {T(d['pq'])}")),
   ("After they tell you","Share the options that fit (see the Call Guide menu), then always end with:","May I know which one will work better for you?"),
   ("Booking",None,"Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you. What would be the best day and time for you, just to see if we can match it with our availability?"),
   ("Confirm",None,"Perfect, your therapist will be [therapist] for [day] at [time]. To finalize your confirmation and reserve your therapist's time and room, we need to put a card on file or do a prepay link. May I know which one would be better for you?"),

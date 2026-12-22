@@ -165,7 +165,7 @@ Answer every reply the same day, using the call script. Common answers:
   | Waxing | "What area of your body are you wanting to get waxed?" |
   | Lash / brow | lashes, brows, or both |
   | Permanent makeup | brows, lips, or both |
-  | Body contouring | which area: stomach, arms, or legs |
+  | Body contouring | (own answer) "It depends on the area and how many sessions. You get 15% off a series of sessions, and each area has its own price. May I know which area of your body you're wanting to treat?" |
 - **First-time massage:** Deep Recovery (hot stones, hand or foot hydration, aromatherapy, anti-inflammatory cream):
   60 min **$125** first time (normally $170), 90 min **$165** first time (normally $195).
 - **Booking:** "Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you.
