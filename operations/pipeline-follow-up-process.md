@@ -19,10 +19,9 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 | 3 | **Responded – Needs Follow-up (Answer Today)** | They replied, **we owe them an answer** | Responded but need follow up (rename) |
 | 4 | **No Reply – 1st Follow-up (Within 1 Week)** | Still no answer after day 2 | **new** |
 | 5 | **No Reply – 2nd Follow-up (Week 2)** | No answer to the 1st follow-up | **new** |
-| 6 | **Followed Up – Waiting on Them (Days 0–2)** | We answered (price, times, link); their move | **new** |
-| 7 | **New Booking** | Booked | New Booking (keep) |
-| 8 | **No Response – Nurture (After 2 Weeks)** | No answer after the 2nd follow-up; Kit emails take over | **new** |
-| 9 | **Lost (Said No / STOP)** | Clear "no": not interested, STOP, wrong number, not a fit, booked elsewhere | rename "Lost & Cant Contact" |
+| 6 | **New Booking** | Booked | New Booking (keep) |
+| 7 | **No Response – Nurture (After 2 Weeks)** | No answer after the 2nd follow-up; Kit emails take over | **new** |
+| 8 | **Lost (Said No / STOP)** | Clear "no": not interested, STOP, wrong number, not a fit, booked elsewhere | rename "Lost & Cant Contact" |
 
 > "Didn't answer" is **never** Lost. Silence goes to **Nurture**. Lost is only for a clear no, and always gets a reason
 > in column L of the lead tracker.
@@ -41,9 +40,9 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 | **2nd Follow-up (Week 2)** | One time, between day 8 and day 14 | "Should I close your file?" text + booking link (F2) | Nurture |
 | **Nurture (After 2 Weeks)** | Day 14 on | No more manual follow-up; they get Kit emails | – |
 
-**When someone replies:** answer them the same day, then move the card to **Followed Up – Waiting on Them (Days 0–2)**.
-Day 1: one nudge with a specific time (B1). Still quiet after day 2 → **1st Follow-up (Within 1 Week)**, then
-**2nd Follow-up (Week 2)**, same as above (use F1-R and F2).
+**When someone replies:** answer them the same day. The card stays in **Responded – Needs Follow-up** while you are
+talking. Day 1 after your answer: one nudge with a specific time (B1). Still quiet after day 2 → **1st Follow-up
+(Within 1 Week)**, then **2nd Follow-up (Week 2)**, same as above (use F1-R and F2).
 
 **Anytime** someone replies, the card goes to **Responded – Needs Follow-up (Answer Today)**.
 **Anytime** they book, the card goes to **New Booking**.
@@ -61,8 +60,8 @@ Day 1: one nudge with a specific time (B1). Still quiet after day 2 → **1st Fo
 ## 3. Daily routine (in this order)
 
 1. **New Lead – Contact Now**: contact everyone. Move each card to *Contacted (Days 0–2)*.
-2. **Responded – Needs Follow-up (Answer Today)**: answer everyone. Move to *Followed Up – Waiting on Them* or *New Booking*.
-3. **Contacted (Days 0–2)** and **Followed Up – Waiting on Them (Days 0–2)**: messages that are due today.
+2. **Responded – Needs Follow-up (Answer Today)**: answer everyone. If they book → *New Booking*. Send the day-1 nudge (B1) to anyone you answered yesterday.
+3. **Contacted (Days 0–2)**: second call, day-1 and day-2 messages that are due today.
 4. **1st Follow-up (Within 1 Week)** and **2nd Follow-up (Week 2)**: only cards that are **due**. Sort by
    "time in stage."
 5. 2nd Follow-up done with no answer → **Nurture**. Clear "no" → **Lost** with a reason.
@@ -80,7 +79,7 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606.
 - **A2 (Day 1):** Hi [Name]! We have openings for [service] on [day] at [time] or [time]. Would one of those work for you? 💛
 - **A3 (Day 2):** Hi [Name], quick question: are you still looking for a [service] this week? A simple yes or no is perfect 🙂
 
-**Followed Up – Waiting on Them (Days 0–2)**
+**Responded – Needs Follow-up (went quiet after our answer)**
 - **B1 (Day 1):** Hi [Name]! Want me to hold [day] at [time] for you? I can lock it in with a quick deposit.
 
 **No Reply – 1st Follow-up (Within 1 Week)**

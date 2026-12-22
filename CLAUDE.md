@@ -56,9 +56,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Full process (stages, timing, daily routine, text templates, GHL setup): `operations/pipeline-follow-up-process.md`
   (drafted Dec 22, 2026). Final stage names (Lalita, Dec 22: timing goes IN the stage name so whoever works it knows):
   New Lead – Contact Now; Contacted – Waiting for Reply (Days 0–2); Responded – Needs Follow-up (Answer Today) (3rd, per Lalita);
-  No Reply – 1st Follow-up (Within 1 Week); No Reply – 2nd Follow-up (Week 2); Followed Up – Waiting on Them (Days 0–2);
+  No Reply – 1st Follow-up (Within 1 Week); No Reply – 2nd Follow-up (Week 2);
   New Booking; No Response – Nurture (After 2 Weeks); Lost (Said No / STOP). Only 2 follow-ups after day 2
   (one within week 1, one in week 2), then Nurture. GHL setup section removed from the doc at her request.
+  8 stages total: "Followed Up – Waiting on Them" was dropped (Dec 22); answered leads stay in Responded until they go quiet.
 - Suggested GHL automations (built in dashboard): reply → move to "Responded – Needs follow-up"; 14 days no reply →
   Nurture + Kit; new call/text contacts → New Lead card.
 
