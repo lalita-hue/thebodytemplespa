@@ -101,7 +101,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Top of the page has only the Service picker; scripts show [Name] / [your name] for the team to say (Lalita, Dec 22).
   Past-client text (Lalita, Dec 22): "How has your [body/face/skin] been feeling since then?" matched to the service
   (massage/lymphatic/post-op = body; body contouring = "How has your body been feeling and looking since then?" (Lalita, Dec 22; B1/voicemail/F2 keep "your body contouring", no "session"; body contouring cycle fully reviewed Dec 22); facials = "How is your skin doing since then?" (not "face"); waxing = "…since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"; lash & brow = lashes and brows; PMU = brows and lips).
-  Snippets: only the 11 general ones with [brackets], not per-service versions (too many).
+  NO GHL snippets (Lalita, Dec 22): Georgina will talk to Claude per scenario to get the right text, and the follow-up texts
+  will be automated later. Don't create snippets.
   Review page "Scripts by service" (full cycle + coming-back text per service): https://claude.ai/artifact/7CvN4SQcPigMv82ZhjTexg,
   built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).
   Lash and Brow are SEPARATE services (Lalita, Dec 22). All per-service wording lives in `operations/services.py`
@@ -117,7 +118,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   voicemail and F2 say "your permanent makeup appointment" (Lalita OK, Dec 22). PMU cycle fully reviewed Dec 22.
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
   Two objections are new drafts awaiting her OK: "I need to think about it", "I need to check with my partner".
-  Plan: the process doc stays short with links; texts become GHL Snippets; phone wording lives in the Call Guide.
+  Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
   goes to "No Response – Nurture" (emails take over), not a manual rebooking text. Example: Rebeca Garcia Testa (wax).
 - GHL contact "Adriana Sanchez Loyer" (W8A9dHjwVHorYDOFnnKB) is Lalita's own test contact: skip it on lead lists and the
