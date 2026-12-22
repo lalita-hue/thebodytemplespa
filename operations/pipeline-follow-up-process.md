@@ -35,7 +35,7 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 | **New Lead** | 1–2 minutes after they put their information | The automatic text already went out. No reply to it → call. No extra text | Didn't Respond (Day 0–2) |
 | **Didn't Respond (Day 0–2)** | Day 0, 6–8 h after they put their information | Same-day follow-up: call again. No text | stays |
 | | Day 1 | Text (A2), then call | stays |
-| | Day 2 | Text, easy yes/no question (A3) | No Reply – 1 Week Follow Up |
+| | Day 2 | Text (A3): "just making sure we are able to help best" | No Reply – 1 Week Follow Up |
 | **No Reply – 1 Week Follow Up** | One time, between day 3 and day 7 | Call + text with a reason to come in (F1) | No Reply – 2 Weeks Follow Up |
 | **No Reply – 2 Weeks Follow Up** | One time, between day 8 and day 14 | "Should I close your file?" text + booking link (F2) | Nurture |
 | **Nurture (After 2 Weeks)** | Day 14 on | No more manual follow-up; they get Kit emails | – |
@@ -138,7 +138,7 @@ Every call in this stage uses **Opener 2 – Calling back (they answer):**
 > to [problem]. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or are you
 > still needing to care for yourself?
 - **Day 2, text only (A3):**
-> Hi [Name]! Quick question: are you still looking for [service] this week? A simple yes or no is perfect 🙂
+> Hi [Name], just making sure that we are able to help best. Are you still looking for [service]?
 
 → No answer after day 2: move to **No Reply – 1 Week Follow Up**.
 
