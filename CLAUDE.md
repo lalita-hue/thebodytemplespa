@@ -94,7 +94,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Call openers by timing (Lalita, Dec 23, 2026): 1 calling right away (her words: "Hi, this is just [name] from The Body
   Temple Spa. I saw you put your information to possibly receive [service]. May I know how I can help make your day
   better today? Is there a specific problem you're dealing with?"); 2 calling back later (BTS "few minutes between
-  clients" opener); 3 checking back after 1–2 weeks ("don't want to assume anything"); past clients.
+  clients" opener); 3 checking back after 1–2 weeks (short, her words: "[Name]? This is just [name] from The Body Temple here in Athens. I saw you wanted [service] a little while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to [problem]?"); past clients.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
   (Dec 22, 2026). Stage renames/adds are done by hand in GHL (Opportunities → Pipelines → edit). Rename stages rather than
   delete them, so cards and workflow triggers that point at the stage keep working.

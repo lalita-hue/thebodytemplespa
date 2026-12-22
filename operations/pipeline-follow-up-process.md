@@ -192,8 +192,8 @@ Call once. No answer → text.
 
 **Opener 3 – Checking back (they answer):**
 > "[Name]? This is just [your name] from The Body Temple here in Athens. I saw you wanted [service] a little while
-> ago, and I'm sorry I didn't check back sooner, we've been swamped! Now I don't want to assume anything… have you
-> found what you were looking for, or are you still looking for help to [problem]?"
+> ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help
+> to [problem]?"
 
 **F1 (never replied):**
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I saw you wanted [service].
