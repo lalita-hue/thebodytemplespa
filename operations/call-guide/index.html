@@ -134,7 +134,7 @@ const STEPS=[["Opener"],["Problem"],["Recommend"],["Book"],["Confirm"],["Goodbye
 const $=i=>document.getElementById(i);
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let st={step:0,open:"now",obj:"price"};
-const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3],area:s[4],pq:s[4]==="face"?"How is your skin doing since then?":`How ${/ and /.test(s[4])?"have":"has"} your ${s[4]} been feeling since then?`,svc:s[1].replace(/^an? /,"")};
+const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:"[Name]",me:"[your name]",service:s[1],problem:s[2],opts:s[3],area:s[4],pq:s[4]==="face"?"How is your skin doing since then?":s[4]==="skin"?"I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?":`How ${/ and /.test(s[4])?"have":"has"} your ${s[4]} been feeling since then?`,svc:s[4]==="skin"?"last wax":s[1].replace(/^an? /,"")};
  return esc(t).replace(/\{(\w+)\}/g,(m,k)=>"<b>"+esc(v[k])+"</b>")};
 const say=a=>a.map(t=>`<div class="say">${fill(t)}</div>`).join("");
 const tip=t=>t?`<p class="tip">${fill(t)}</p>`:"";

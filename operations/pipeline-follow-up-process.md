@@ -251,7 +251,8 @@ not a fit).
 ### Past clients (been here before, haven't rebooked)
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. It's been a little while
 > since your [service] with [therapist]. How has your [body / face / skin] been feeling since then? (lashes and brows / brows and lips: "How have your…")
-> (massage, lymphatic, post-op, body contouring = body; facials: "How is your skin doing since then?"; waxing = skin; lash & brow = lashes and brows; PMU = brows and lips)
+> (massage, lymphatic, post-op, body contouring = body; facials: "How is your skin doing since then?"; lash & brow = lashes and brows; PMU = brows and lips)
+> Waxing: "…It's been a little while since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"
 
 ### Instagram / Facebook DMs
 Same stages and timing. In DMs: answer what they asked first, end every message with a question, and offer 2 times
