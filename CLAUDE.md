@@ -138,7 +138,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   "Why a card on file?" (Lalita, Dec 22): "We're a professional spa, and we just want to make sure your time and your therapist's time are reserved, as we can get booked pretty easily. And if a client doesn't show up, the therapist is waiting for them, and someone else could be missing out on caring for themselves."
   "I'll do it later" is NOT its own objection: it sits INSIDE "Why a card on file?" as the follow-up when they say they'll add the card later
   (Lalita, Dec 22; wording kept).
-  Reviewed so far: price, gets defensive, specific-service price, expensive, time, card (+ later inside it).
+  "Can you call me later?" (Lalita, Dec 22): "Oh yes, I only have a minute to myself between clients, just to make sure I take care of you…"
+  then the per-service Opener 1 problem question (oq), e.g. "Are you wanting something for relaxation or pain relief?"
+  Reviewed so far: price, gets defensive, specific-service price, expensive, time, card (+ later inside it), call me later.
   NEXT (Lalita, Dec 22, stepped away for a client): review EACH objection in the Call Guide with her, one by one (all 14, not just the 2 drafts).
   Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
