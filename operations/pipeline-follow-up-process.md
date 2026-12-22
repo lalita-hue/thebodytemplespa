@@ -91,28 +91,48 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 
 
 ---
 
-### Stage 1 · New Lead (within 5 minutes)
+### Which call opener? (pick by WHEN you are calling)
+| Situation | Opener |
+|---|---|
+| They just put their info in, you call **within the hour** | **Opener 1 – Calling right away** |
+| You're calling **later**: lead came in at night / when nobody was on shift, or they didn't pick up the first time (Day 0–2) | **Opener 2 – Calling back** |
+| **1 week or 2 weeks** later, no reply yet | **Opener 3 – Checking back** (Stage 4) |
+| They've **been here before** | Past clients (end of this section) |
+
+---
+
+### Stage 1 · New Lead (call within 5 minutes)
 The automatic text already went out. Wait 5 minutes for a reply. No reply → **call**.
 
-**Call opener (they answer):**
-> "[Name]? This is just… [your name], from The Body Temple here in Athens. It looks like you put your information in
-> to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for, or
-> did you want something specific?"
+**Opener 1 – Calling right away (they answer):**
+> "Hi, is this [Name]? This is [your name] from The Body Temple here in Athens. I just saw your request for
+> [service] come in and wanted to call you right away! Can I ask… what's going on that made you want to [problem]?"
 Then follow the outbound call script (3 problem questions → recommendation → time → card on file or prepay link).
 
-**Voicemail:** "Hi [Name], this is just [your name] from The Body Temple in Athens, getting back to you about your
-[service] request. I'll be at the front for a little bit, so you can call or text me back at this number."
+**Voicemail:** "Hi [Name], this is [your name] from The Body Temple in Athens. I just saw your request for [service]
+and wanted to reach you right away. I'll be at the front for a little bit, so you can call or text me back at this
+number."
 
 **Text right after (A1):**
-> Good [morning/afternoon] [Name], I saw you put your information in to [problem]. I called! I'm sorry, we got
-> really busy and I couldn't reach you before. Were you able to find what you were looking for, or do you still
-> need help with it? 🌿
+> Hi [Name]! This is [your name] from The Body Temple in Athens 🌿 I just tried calling about your [service] request.
+> Is now a good time to talk, or is text easier for you?
+
+**If the lead came in at night or when nobody was on shift:** call first thing when we open, using **Opener 2**,
+and send **A1-L** if they don't answer:
+> Good [morning/afternoon] [Name], I saw you put your information in to [problem]. I called! I'm sorry we got
+> really busy, I couldn't reach you before. Were you able to find what you were looking for, or do you still need
+> help with it?
 
 → Move to **Didn't Respond (Day 0–2)**.
 
 ---
 
 ### Stage 2 · Didn't Respond (Day 0–2)
+Every call in this stage uses **Opener 2 – Calling back (they answer):**
+> "[Name]? This is just… [your name], from The Body Temple here in Athens. It looks like you put your information
+> in to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for,
+> or did you want something specific?"
+
 - **Day 0, 3–4 hours later:** second call, no voicemail, no text.
 - **Day 1, call + text (A2):**
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted
@@ -153,6 +173,11 @@ Answer every reply the same day, using the call script. Common answers:
 
 ### Stage 4 · No Reply – 1 Week Follow Up (one time, day 3–7)
 Call once. No answer → text.
+
+**Opener 3 – Checking back (they answer):**
+> "[Name]? This is just [your name] from The Body Temple here in Athens. I saw you wanted [service] a little while
+> ago, and I'm sorry I didn't check back sooner, we've been swamped! Now I don't want to assume anything… have you
+> found what you were looking for, or are you still looking for help to [problem]?"
 
 **F1 (never replied):**
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I saw you wanted [service].
