@@ -79,6 +79,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Scripts" (BTS: Follow up Massage Client Scritps, BTS: Massage Spa Client Communication, Time objection) adapted with
   the Sales Resources PDFs (Ghostbuster follow-up, 8-Figure Follow-Up Process, Generic DM Setting). Summary + file IDs:
   `operations/follow-up-scripts-source.md`.
+- Service "problem" wording for follow-up texts (Lalita, Dec 23, 2026): massage = relax / relieve pain; lymphatic = fluid
+  retention, bloating, inflammation; post-op = healing & recovery after surgery + fibrosis prevention; facials/esthetics =
+  clear, glowing, rejuvenated skin; waxing = smooth skin; lash & brow = frames/accentuates the face, beauty & confidence;
+  permanent makeup = saves time, wake up with brows and lips done; body contouring = localized fat reduction.
 - GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
   (Dec 22, 2026). Stage renames/adds are done by hand in GHL (Opportunities → Pipelines → edit). Rename stages rather than
   delete them, so cards and workflow triggers that point at the stage keep working.

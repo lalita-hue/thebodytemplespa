@@ -81,13 +81,13 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 
 | Service | [problem] |
 |---|---|
 | Massage | relax or relieve some pain |
-| Lymphatic | get help with fluid retention, swelling or inflammation |
-| Post-op lymphatic | get help with healing and swelling after your surgery |
-| Facials / esthetics | get your skin feeling clear and glowing again |
+| Lymphatic | get help with fluid retention, bloating and inflammation |
+| Post-op lymphatic | heal and recover after your surgery, and prevent fibrosis |
+| Facials / esthetics | get clear, glowing, rejuvenated skin |
 | Waxing | get smooth, hair-free skin |
-| Lash / brow | wake up with lashes and brows already done |
-| Permanent makeup | stop drawing on your brows (or lips) every morning |
-| Body contouring | sculpt and tone [area] |
+| Lash / brow | frame and accentuate your eyes, so you feel more beautiful and confident |
+| Permanent makeup | save time and wake up with your brows and lips already done |
+| Body contouring | reduce localized fat and sculpt [area] |
 
 ---
 
