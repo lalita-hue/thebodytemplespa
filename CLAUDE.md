@@ -96,6 +96,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   You get 15% off a series of sessions, and each area has its own price. May I know which area of your body you're wanting to treat?"
   "Gets defensive" objection (Lalita, Dec 22): apology line + per-service question, e.g. "May I know if you're wanting more like a
   60 or 90 minutes?" style: asks the LENGTH (massage/post-op 60 or 90, lymphatic 60 or 100) or the specific service (services.py field dq).
+  PRICE RULE (Lalita, Dec 22, to refine later; applies to every service): if they ask the price of a SPECIFIC service that comes in
+  several lengths → ask which length first. If it has only one length/price (e.g. dermaplaning facial, 60 min only) → give the
+  price right away, then ask a follow-up question that gets them to tell us about their problem.
   Prices are only shared AFTER they answer the question. Price List prices stay as they are (Lalita, Dec 22).
   Waxing price question ends "…so just so I can help best… what area of your body are you wanting to get waxed?" (Lalita, Dec 22).
 - Booking line (Lalita, Dec 23, 2026): "Yes, of course! Let me check… We are a little booked, but I can definitely find a
