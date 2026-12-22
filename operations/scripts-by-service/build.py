@@ -42,7 +42,8 @@ def steps(s):
  ("Clients coming back","Been here before, haven't rebooked",[
   ("Text · 6 weeks after the first session (healing check)" if "photo" in d else "Text",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['back'])}"),
  ]+([("When they send the picture","The [therapist] looks at it first, then reply:",T(d["photo"])),
-     ("About a year after the perfecting session · color refresh",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['refresh'])}")] if "photo" in d else [])+[
+     ("About a year and a half after the perfecting session · color refresh check",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['refresh'])}"),
+     ("When they send the picture","The [therapist] looks at it first, then reply:",T(d["refreshphoto"]))] if "photo" in d else [])+[
   ("When they reply","Make a recommendation based on what they tell you, then use the booking line.",None)])]
 tabs="".join(f'<button data-s="{s[0]}">{s[1]["label"]}</button>' for s in SVC)
 secs=""
