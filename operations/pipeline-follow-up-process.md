@@ -32,8 +32,8 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 
 | Stage | When | What to do | Then move to |
 |---|---|---|---|
-| **New Lead** | Within 5 minutes | Call. No answer → text + email (auto text/email already goes out) | Didn't Respond (Day 0–2) |
-| **Didn't Respond (Day 0–2)** | Day 0, 3–4 h later | Second call | stays |
+| **New Lead** | 1–2 minutes after they put their information | The automatic text already went out. No reply to it → call. No extra text | Didn't Respond (Day 0–2) |
+| **Didn't Respond (Day 0–2)** | Day 0, 6–8 h after they put their information | Same-day follow-up: call, no answer → text (A1) | stays |
 | | Day 1 | Call + text (A2) | stays |
 | | Day 2 | Text, easy yes/no question (A3) | No Reply – 1 Week Follow Up |
 | **No Reply – 1 Week Follow Up** | One time, between day 3 and day 7 | Call + text with a reason to come in (F1) | No Reply – 2 Weeks Follow Up |
@@ -101,8 +101,10 @@ Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 
 
 ---
 
-### Stage 1 · New Lead (call within 5 minutes)
-The automatic text already went out. Wait 5 minutes for a reply. No reply → **call**.
+### Stage 1 · New Lead (call within 1–2 minutes)
+An automatic text goes out as soon as they put their information. Wait 1–2 minutes for them to reply to it.
+- They reply → keep the conversation going by text (card to **Responded but Needs Follow Up**).
+- No reply → **call**. If they don't answer, leave the voicemail. **Don't send another text now**; give them some time.
 
 **Opener 1 – Calling right away (they answer):**
 > "Hi [Name], this is just [your name] from The Body Temple Spa. I saw you put your information to possibly
@@ -114,15 +116,8 @@ Then follow the outbound call script (3 problem questions → recommendation →
 and wanted to reach you right away. I'll be at the front for a little bit, so you can call or text me back at this
 number."
 
-**Text right after (A1):**
-> Hi [Name]! This is [your name] from The Body Temple in Athens 🌿 I just tried calling about your [service] request.
-> Is now a good time to talk, or is text easier for you?
-
-**If the lead came in at night or when nobody was on shift:** call first thing when we open, using **Opener 2**,
-and send **A1-L** if they don't answer:
-> Good [morning/afternoon] [Name], I saw you put your information to [problem]. I called! I'm sorry we got
-> really busy, I couldn't reach you before. Were you able to find what you were looking for, or do you still need
-> help with it?
+**If the lead came in at night or when nobody was on shift:** call first thing when we open, using **Opener 2**.
+No answer → send **A1** (below).
 
 → Move to **Didn't Respond (Day 0–2)**.
 
@@ -134,7 +129,10 @@ Every call in this stage uses **Opener 2 – Calling back (they answer):**
 > to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for,
 > or did you want something specific?"
 
-- **Day 0, 3–4 hours later:** second call, no voicemail, no text.
+- **Day 0, 6–8 hours after they put their information:** same-day follow-up. Call; no answer → text (A1):
+> Good [morning/afternoon] [Name], I saw you put your information to [problem]. I called! I'm sorry we got
+> really busy, I couldn't reach you before. Were you able to find what you were looking for, or do you still need
+> help with it?
 - **Day 1, call + text (A2):**
 > Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted
 > to [problem]. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or are you
