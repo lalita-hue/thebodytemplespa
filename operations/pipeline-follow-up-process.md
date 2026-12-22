@@ -68,22 +68,147 @@ talking. Day 1 after your answer: one nudge with a specific time (B1). Still qui
 
 ---
 
-## 4. Text templates
+## 4. Text & call templates
 
-Replace **[Name]**, **[service]**, **[day/time]**, **[link]**. Booking link: https://thebodytemplespas.com
-Address: 2350 Prince Ave Unit #21, Athens, GA 30606.
+Built from our own BTS scripts ("BTS: Follow up Massage Client Scritps" and "BTS: Massage Spa Client Communication"),
+with two ideas from our sales training: say it calmly like a busy expert (never desperate), and the last message is a
+short "how do you want to proceed?".
 
-**Didn't Respond (Day 0–2)**
-- **A1 (Day 0, after missed call):** Hi [Name]! This is [your name] from The Body Temple Spa 🌿 I just tried calling about your [service] request. Is text easier? I'd love to help you find a time.
-- **A2 (Day 1):** Hi [Name]! We have openings for [service] on [day] at [time] or [time]. Would one of those work for you? 💛
-- **A3 (Day 2):** Hi [Name], quick question: are you still looking for a [service] this week? A simple yes or no is perfect 🙂
+Fill in **[Name]**, **[your name]**, **[problem]**, **[service]**, **[day/time]**. Booking link: https://thebodytemplespas.com
+Address: 2350 Prince Ave Unit #21, Athens, GA 30606. Texts 9 AM – 8 PM, max 1 a day.
 
-**Responded but Needs Follow Up (went quiet after our answer)**
-- **B1 (Day 1):** Hi [Name]! Want me to hold [day] at [time] for you? I can lock it in with a quick deposit.
+### [problem] by service (use the words they used, if they told you)
+| Service | [problem] |
+|---|---|
+| Massage | relax or relieve some pain |
+| Lymphatic | get help with fluid retention, swelling or inflammation |
+| Post-op lymphatic | get help with healing and swelling after your surgery |
+| Facials / esthetics | get your skin feeling clear and glowing again |
+| Waxing | get smooth, hair-free skin |
+| Lash / brow | wake up with lashes and brows already done |
+| Permanent makeup | stop drawing on your brows (or lips) every morning |
+| Body contouring | sculpt and tone [area] |
 
-**No Reply – 1 Week Follow Up**
-- **F1 (never replied):** Hi [Name]! If it's your first visit, our First-Time Deep Recovery Special is $125 for 60 min (hot stones, aromatherapy, the pressure you like). Want me to save you a spot this week?
-- **F1-R (replied, then went quiet):** Hi [Name]! I was thinking about what you mentioned ([their concern]). I still have [day] at [time] open. Want me to hold it for you?
+---
 
-**No Reply – 2 Weeks Follow Up**
-- **F2:** Hi [Name], I don't want to keep bugging you! Should I close your request, or would you still like to book your [service]? Whenever you're ready, you can book here: [link] 💛
+### Stage 1 · New Lead (within 5 minutes)
+The automatic text already went out. Wait 5 minutes for a reply. No reply → **call**.
+
+**Call opener (they answer):**
+> "[Name]? This is just… [your name], from The Body Temple here in Athens. It looks like you put your information in
+> to [problem]. I had a few minutes between clients to call you back… have you found what you were looking for, or
+> did you want something specific?"
+Then follow the outbound call script (3 problem questions → recommendation → time → card on file or prepay link).
+
+**Voicemail:** "Hi [Name], this is just [your name] from The Body Temple in Athens, getting back to you about your
+[service] request. I'll be at the front for a little bit, so you can call or text me back at this number."
+
+**Text right after (A1):**
+> Good [morning/afternoon] [Name], I saw you put your information in to [problem]. I called! I'm sorry, we got
+> really busy and I couldn't reach you before. Were you able to find what you were looking for, or do you still
+> need help with it? 🌿
+
+→ Move to **Didn't Respond (Day 0–2)**.
+
+---
+
+### Stage 2 · Didn't Respond (Day 0–2)
+- **Day 0, 3–4 hours later:** second call, no voicemail, no text.
+- **Day 1, call + text (A2):**
+> Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted
+> to [problem]. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or are you
+> still needing to care for yourself?
+- **Day 2, text only (A3):**
+> Hi [Name]! Quick question: are you still looking for [service] this week? A simple yes or no is perfect 🙂
+
+→ No answer after day 2: move to **No Reply – 1 Week Follow Up**.
+
+---
+
+### Stage 3 · Responded but Needs Follow Up (answer the same day)
+Answer every reply the same day, using the call script. Common answers:
+- **"How much is it?"** → "Yes, absolutely, we can go over prices! We have a few options, like [options]. What were
+  you looking for specifically?" Then recommend and give the price.
+- **First-time massage:** Deep Recovery (hot stones, hand or foot hydration, aromatherapy, anti-inflammatory cream):
+  60 min **$125** first time (normally $170), 90 min **$165** first time (normally $195).
+- **Booking:** "We're pretty booked, BUT I can definitely find a time for you. Does mornings or afternoons work
+  better? Weekdays or the weekend?" Offer 2 times, not "whenever."
+- **Confirm:** card on file or prepay link, then the intake form email.
+- **"I don't have time":** use "BTS: Time objection massage client".
+
+**Day 1 nudge if they go quiet after our answer (B1):**
+> Hi [Name]! I still have [day] at [time] open for your [service]. Would you like me to hold it for you? 💛
+
+**Prepay link not paid yet (B2):**
+> Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at [time], and it looks like it
+> hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?
+
+**Wanted a time we couldn't give them (B3):**
+> Hi [Name], good morning! This is just [your name] from The Body Temple. I know you really wanted to [problem], and
+> we couldn't make the time work. May I know if you were able to get it taken care of, or are you still looking?
+
+→ Still quiet after day 2: move to **No Reply – 1 Week Follow Up** (use F1-R).
+
+---
+
+### Stage 4 · No Reply – 1 Week Follow Up (one time, day 3–7)
+Call once. No answer → text.
+
+**F1 (never replied):**
+> Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. I saw you wanted [service].
+> Sorry I didn't check back sooner, we've been swamped! Now I don't want to assume anything… have you found what you're
+> looking for, or are you still looking for help to [problem]?
+
+Add one line that gives them a reason to come in (pick one):
+- Massage, first visit: "If it's your first time, our Deep Recovery is $125 for 60 min instead of $170."
+- Any service: a short tip or video about their problem (e.g. lymphatic: "Here's a quick tip for swelling you can try
+  at home: [link]"). It gives value and a reason to talk again.
+
+**F1-R (replied before, then went quiet):**
+> Hi [Name]! This is just [your name] from The Body Temple. I was thinking about what you told me about [their
+> concern]. Now I don't want to assume anything… are you still looking for help with it? I can hold [day] at [time]
+> for you.
+
+→ No answer: move to **No Reply – 2 Weeks Follow Up**.
+
+---
+
+### Stage 5 · No Reply – 2 Weeks Follow Up (one time, day 8–14)
+The final, calm message. Call once (voicemail below), then text right after.
+
+**Voicemail:** "Hi [Name], just [your name] from The Body Temple again. I tried to reach you a few times about your
+[service] and didn't hear back. My question is, how would you like to go from here? I'll be at the front for a little
+bit today."
+
+**F2 text:**
+> Hi [Name], I tried to reach you a few times about your [service] but didn't hear back from you…
+>
+> How would you like to go from here? 💛
+
+(Keep it exactly that short. If they answer, the card goes to **Responded but Needs Follow Up**.)
+
+→ No answer: move to **No Response – Nurture**. Our emails take over.
+
+---
+
+### Stage 6 · New Booking
+Confirmation is automatic. Make sure the card on file or prepay is done and the intake form is sent.
+
+### Stage 7 · No Response – Nurture
+No more texts or calls. They get the Kit emails. If they reply to anything, move them back to **Responded but
+Needs Follow Up**.
+
+### Stage 8 · Lost & Can't Contact
+No messages. Write the reason in column L of the tracker (STOP, not interested, wrong number, booked elsewhere,
+not a fit).
+
+---
+
+### Past clients (been here before, haven't rebooked)
+> Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. It's been a little while
+> since your [service] with [therapist]. How has your [problem] been feeling since then? If you'd like, I can find you
+> a time this week or next.
+
+### Instagram / Facebook DMs
+Same stages and timing. In DMs: answer what they asked first, end every message with a question, and offer 2 times
+instead of "when are you free?". Aim to book within 6–8 messages.
