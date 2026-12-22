@@ -53,6 +53,7 @@ OLD = 14  # days: anything quiet longer than this is backlog, not today's work
 for pname, stage, key, o in rows:
     cid = o["contactId"]; c = o.get("contact") or {}
     name = c.get("name") or o["name"]; svc = SERVICE[pname]
+    if "test" in name.lower() or name.lower().startswith("russel cabudbud"): continue  # team tests
     entered = ts(((o.get("stageTime") or {}).get("currentStage") or {}).get("enteredAt")) or ts(o.get("lastStageChangeAt"))
     created = ts(o["createdAt"])
     con = get(f"/contacts/{cid}").get("contact", {})
@@ -72,7 +73,7 @@ for pname, stage, key, o in rows:
             if "ACTIVITY" in mt: continue
             t = ts(msg["dateAdded"])
             if msg.get("direction") == "inbound": last_in = max(filter(None, [last_in, t]))
-            elif msg.get("direction") == "outbound" and msg.get("userId"):  # a person on the team, not an automation
+            elif msg.get("direction") == "outbound" and msg.get("userId") and msg.get("source") in (None, "app"):  # a person on the team, not an automation
                 last_out = max(filter(None, [last_out, t]))
     phone = c.get("phone") or con.get("phone") or ""
     info = f"{name} ({phone}) · {pname} · in “{stage}” {ago(entered) if entered else ''}"
@@ -85,6 +86,7 @@ for pname, stage, key, o in rows:
         out["resp"].append((name, pname, stage, f"{info} · **replied {ago(last_in)} ago, we owe them an answer** → answer today"
                             + ("" if key == "resp" else ", move to Responded but Needs Follow Up"))); continue
     age = (now - created).total_seconds() / 3600
+    if key == "d02" and entered: age = (now - entered).total_seconds() / 3600  # day count starts when first contacted
     if key == "new" and last_out and age > 48:
         out["w1"].append((name, pname, stage, f"{info} · contacted before but card never moved → call (Opener 3), move to No Reply – 2 Weeks Follow Up"))
     elif key == "new":
