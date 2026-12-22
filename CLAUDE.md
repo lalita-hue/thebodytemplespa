@@ -60,6 +60,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   New Booking; No Response – Nurture (After 2 Weeks); Lost (Said No / STOP). Only 2 follow-ups after day 2
   (one within week 1, one in week 2), then Nurture. GHL setup section removed from the doc at her request.
   8 stages total: "Followed Up – Waiting on Them" was dropped (Dec 22); answered leads stay in Responded until they go quiet.
+- GHL API can't edit pipeline stages: PUT /opportunities/pipelines/{id} returns "token is not authorized for this scope"
+  (Dec 22, 2026). Stage renames/adds are done by hand in GHL (Opportunities → Pipelines → edit). Rename stages rather than
+  delete them, so cards and workflow triggers that point at the stage keep working.
 - Suggested GHL automations (built in dashboard): reply → move to "Responded – Needs follow-up"; 14 days no reply →
   Nurture + Kit; new call/text contacts → New Lead card.
 
