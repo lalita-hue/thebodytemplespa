@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTS call guide</title>
+<meta name="claude:search" content="A tap-through phone call guide for spa front-desk staff. Pick the service and the call situation, then step through opener, problem questions, recommendation, booking, confirmation and goodbye, with one-tap answers to common objections. Warm peach and deep plum look with a dragonfly mark; also prints as a full script sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff8f2,#1d1220);--card:light-dark(#ffffff,#2a1b2e);--ink:light-dark(#2b1a24,#f7ece6);--soft:light-dark(#7a5d68,#c9b3bb);
+--peach:light-dark(#ffd9c2,#5a2f2a);--acc:light-dark(#e8582a,#ff8a5c);--plum:light-dark(#4a2140,#f2c1a8);--line:light-dark(#f1ddd0,#41293f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(160deg,#ffb48a,#ff8a5c 55%,#e8582a);color:#2b1a24;padding:18px max(4vw,16px) 22px}
+.top{display:flex;align-items:center;gap:12px;max-width:1100px;margin:auto}
+h1{font:700 clamp(28px,5vw,40px)/1.05 Outfit,sans-serif;margin:0}
+.top p{margin:2px 0 0;font-size:15px}
+.fields{max-width:1100px;margin:14px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+label{font-size:14px;font-weight:700;display:grid;gap:4px}
+input,select{font:16px "Nunito Sans",sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:0;background:#fff8f2;color:#2b1a24}
+main{max-width:1100px;margin:auto;padding:18px max(4vw,16px) 40px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}}
+h2{font:700 22px/1.15 Outfit,sans-serif;margin:0 0 10px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+button{font:700 15px "Nunito Sans",sans-serif;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.on{background:var(--plum);color:var(--bg);border-color:var(--plum)}
+.card{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.say{font-size:clamp(19px,2.3vw,22px);line-height:1.45;background:var(--peach);border-radius:14px;padding:14px 16px;margin:10px 0}
+.say b{color:var(--acc)}
+.tip{color:var(--soft);font-size:15px;margin:6px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.nav button:last-child{background:var(--acc);border-color:var(--acc);color:#fff}
+.sit{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:6px}
+.sit button{border-radius:12px;text-align:left}
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.obj button{border-radius:12px;text-align:left}
+#objOut{margin-top:12px}
+.draft{display:inline-block;font-size:13px;background:var(--acc);color:#fff;border-radius:6px;padding:1px 8px;margin-left:6px}
+ul{padding-left:20px;margin:6px 0}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
+.print{display:none}
+@media print{header{background:none;padding:0}.fields,.steps,.nav,.obj,#live,#objOut{display:none}.print{display:block}main{display:block;padding:0}
+.say{background:none;border-left:4px solid #e8582a;padding:4px 10px;font-size:15px}.card{border:0;padding:0}body{font-size:13px;background:#fff;color:#000}
+section.p{break-inside:avoid;margin:10px 0}h2{font-size:17px;margin:14px 0 4px}}
+</style>
+</head>
+<body>
+<header>
+<div class="top">
+<svg width="54" height="54" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#4a2140" stroke-width="2.4" stroke-linecap="round"><path d="M32 14v40"/><ellipse cx="20" cy="22" rx="13" ry="5" transform="rotate(-18 20 22)" fill="#fff3" /><ellipse cx="44" cy="22" rx="13" ry="5" transform="rotate(18 44 22)" fill="#fff3"/><ellipse cx="21" cy="32" rx="11" ry="4" transform="rotate(14 21 32)" fill="#fff3"/><ellipse cx="43" cy="32" rx="11" ry="4" transform="rotate(-14 43 32)" fill="#fff3"/></g><circle cx="32" cy="12" r="3.5" fill="#4a2140"/></svg>
+<div><h1>Call guide</h1><p>The Body Temple Spa · tap through the call, step by step</p></div>
+</div>
+<div class="fields">
+<label>Their name<input id="fName" placeholder="e.g. Maria" autocomplete="off"></label>
+<label>Your name<input id="fMe" placeholder="e.g. Georgina" autocomplete="off"></label>
+<label>Service<select id="fSvc"></select></label>
+</div>
+</header>
+
+<main>
+<div id="live">
+<div class="steps" id="steps"></div>
+<div class="card" id="stage"></div>
+</div>
+<aside>
+<div class="card">
+<h2>They say…</h2>
+<div class="obj" id="obj"></div>
+<div id="objOut"></div>
+</div>
+</aside>
+<div class="print" id="print"></div>
+</main>
+<footer>The Future Is Yours.<br>© 2026 The Body Temple Spa. All rights reserved.</footer>
+
+<script>
+{
+const SVC={
+massage:["Massage","a massage","relax or relieve some pain","relaxation, stress relief, or pain relief"],
+lymph:["Lymphatic","a lymphatic drainage massage","get help with fluid retention, bloating and inflammation","fluid retention, bloating, or inflammation"],
+postop:["Post-op lymphatic","post-op lymphatic drainage","heal and recover after your surgery, and prevent fibrosis","healing, swelling, or preventing fibrosis"],
+facial:["Facials / esthetics","a facial","get clear, glowing, rejuvenated skin","clearer skin, more glow, or rejuvenation"],
+wax:["Waxing","a wax","get smooth, hair-free skin","face, body, or bikini/Brazilian"],
+lash:["Lash & brow","lash and brow services","frame and accentuate your eyes, so you feel more beautiful and confident","lashes, brows, or both"],
+pmu:["Permanent makeup","permanent makeup","save time and wake up with your brows and lips already done","brows, lips, or both"],
+body:["Body contouring","body contouring","reduce localized fat","stomach, arms, or legs"]};
+
+const OPEN={
+now:["Calling right away","Within the hour after they put their info in.",
+ ["Hi {name}, this is just {me} from The Body Temple Spa. I saw you put your information to possibly receive {service}. May I know how I can help make your day better today? Is there a specific problem you're dealing with?"]],
+back:["Calling back","Came in at night, or they didn't pick up the first time (day 0–2).",
+ ["{name}? This is just… {me}, from The Body Temple here in Athens. It looks like you put your information to {problem}. I had a few minutes between clients to call you back… have you found what you were looking for, or did you want something specific?"]],
+check:["Checking back","1 or 2 weeks later, no reply yet.",
+ ["{name}? This is just {me} from The Body Temple here in Athens. I saw you wanted {service} a little while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {problem}?"]],
+past:["Past client","They've been here before.",
+ ["Hi {name}, good morning! This is just {me} from The Body Temple, here in Athens. It's been a little while since your {service} with [therapist]. How has it been feeling since then?"],"Then make a recommendation based on their problem."],
+inbound:["They call us","Someone calls the spa.",
+ ["Hello, this is {me} at The Body Temple. How can I help make your day better today?"],"They want to book? \"Yes, of course! Were you hoping to {problem}?\" Then go to the problem questions."],
+vm:["Voicemail","No answer.",
+ ["Hi {name}, this is {me} from The Body Temple in Athens. I just saw your request for {service} and wanted to reach you right away. I'll be at the front for a little bit, so you can call or text me back at this number."],
+ "Final voicemail (end of week 2): \"Hi {name}, just {me} from The Body Temple again. I tried to reach you a few times about your {service} and didn't hear back. My question is, how would you like to go from here? I'll be at the front for a little bit today.\""]};
+
+const OBJ={
+price:["\"How much is it?\"",["Yes, absolutely, I can share prices! We have a lot of different options, so just so I can help best… is there something specific you're dealing with? {opts}?"],"They tell you → share the options that fit (service, length, price) → always end with: \"May I know which one will work better for you?\""],
+defense:["Gets defensive about my question",["Oh, I'm sorry, I didn't mean to offend you! The reason I ask is that pricing can vary based on the service type and length."]],
+exp:["\"That's expensive\"",["Expensive? May I know what you mean by expensive?","Can I ask you, what specifically did you call in for? Because we do things a little bit differently here. What were you really looking for?"],"Let them answer before you say anything else."],
+time:["\"I don't have time\"",["Oh, I totally understand. So time is really tight for you right now, is that right?","Can I ask you… when you say time, is it more that your schedule is just packed, or that you feel like you shouldn't take time for yourself right now?","In your experience, when you have made time to take care of yourself, do you feel like it helps you show up better in everything else?","So the time you feel like you don't have… do you think investing just one hour a month in yourself could give you back more energy and focus?","If I could get this scheduled at one set time each month, so you're not scrambling, would it make sense to at least try that for a couple of months and see how you feel?"],"Go slowly. Wait for each answer. Concerned tone, not salesy."],
+card:["\"Why a card on file?\"",["We have always done it like this. We stay pretty booked, and we just want to make sure your time and your therapist's time are reserved. Some clients don't show up, and the therapist was waiting to help them and missed out on caring for someone else."]],
+later:["\"I'll do it later\"",["That's absolutely OK, just a gentle reminder that we can't secure your time until the appointment is confirmed."]],
+callme:["\"Can you call me later?\"",["Oh yes, I only have a minute to myself between clients, just to make sure I take care of you…"],"Then go on with one question about their problem. If they really can't talk, ask for a time and call them then."],
+forgot:["\"I don't remember signing up\"",["Oh… {name}, can I ask… what specifically is going on that made you want to {problem} in the first place?"]],
+ins:["\"Do you take insurance?\"",["We don't directly, but our other clients who have used their insurance with us use their receipt to claim the service."]],
+ther:["Their therapist isn't available",["Oh, let me check if [therapist] is available… ohh, she's not available… but you know what? [other therapist] has been highly requested lately, and she is an amazing therapist as well. She is available on that day and time. Would you like to give her a try?"],"Sad tone first, then excited, like you just had an idea."],
+nofit:["The time they want doesn't work",["Mmm… let me see if I can move something around…","I don't have that time… but would you be 100% opposed to [a time we have]?"],"Wait a minute or two before the second line."],
+celebr:["It's a birthday / celebration",["Oh, that is exciting! What are you celebrating?"],"Say something happy about it, then offer an upgrade or add-on."],
+think:["\"I need to think about it\"",["Of course, I totally understand. Just so I can help best… is it more the time, the price, or making sure it's the right service for you?","That makes sense. Would it help if I hold [day] at [time] for you while you think, and you let me know?"],"",1],
+partner:["\"I need to check with my partner\"",["Of course! That's so thoughtful. Would it help if I text you the details so you can share them?","And just so I don't give the spot away… would [day] at [time] work for both of you?"],"",1]};
+
+const STEPS=[["Opener"],["Problem"],["Recommend"],["Book"],["Confirm"],["Goodbye"]];
+const $=i=>document.getElementById(i);
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let st={step:0,open:"now",obj:"price"};
+const fill=t=>{const s=SVC[$("fSvc").value]||SVC.massage,v={name:$("fName").value.trim()||"[Name]",me:$("fMe").value.trim()||"[your name]",service:s[1],problem:s[2],opts:s[3]};
+ return esc(t).replace(/\{(\w+)\}/g,(m,k)=>"<b>"+esc(v[k])+"</b>")};
+const say=a=>a.map(t=>`<div class="say">${fill(t)}</div>`).join("");
+const tip=t=>t?`<p class="tip">${fill(t)}</p>`:"";
+
+function stepBody(i,all){
+ const m=$("fSvc").value==="massage";
+ if(i===0){const pick=k=>{const o=OPEN[k];return `<h2>${o[0]}</h2><p class="tip">${o[1]}</p>${say(o[2])}${tip(o[3])}`};
+  if(all)return Object.keys(OPEN).map(k=>`<section class="p">${pick(k)}</section>`).join("");
+  return `<h2>Which call is this?</h2><div class="sit">${Object.entries(OPEN).map(([k,o])=>`<button data-open="${k}" class="${k===st.open?"on":""}">${o[0]}</button>`).join("")}</div>${pick(st.open)}`}
+ if(i===1)return `<h2>Dig into the problem (3 questions)</h2><p class="tip">Concerned tone: "oh… mmm, yes, that can be a problem." Use their own words back.</p>${say(["How long has that been going on?",m?"Where do you feel it in your body?":"Where is it bothering you most?","From 1 to 10, how much would you say it bothers you?","Are you currently doing something to help with it?"])}<p class="tip">Short answer? Ask: "Could you tell me a little more so I can guide you better?" Then: "Ohh… we can definitely help with that."</p>`;
+ if(i===2)return m?`<h2>Recommend</h2><p class="tip">Ask first: "Would this be your first time with us, or have you been here before?"</p><h2>First time</h2>${say(["Based on what you are sharing, I would recommend our Deep Recovery. It includes hot stones, hand or foot hydration, aromatherapy, and anti-inflammatory cream, to maximize muscle relaxation and decrease inflammation and pain.","Especially because you said [their problem]. Normally it's $170 for 60 minutes, and the first time is $125. 90 minutes is normally $195, and the first time is $165. Would you prefer 60 or 90 minutes?"])}<p class="tip">"What's the difference?" → "The body enters deep relaxation and recovery after about 45 minutes, so 60 minutes gives you 15 more minutes in that state, and 90 minutes gives you 45 more."</p><h2>Been here before</h2>${say(["Based on what you are sharing, I can recommend [service] to help with [their problem], because [how it helps]. Would it be helpful to book you for that one?"])}`
+  :`<h2>Recommend</h2>${say(["Based on what you are sharing, I can recommend {service} for [their problem], because [how it helps]. Would it be helpful to book you for that one?"])}<p class="tip">If they ask the price, share the options that fit and end with "May I know which one will work better for you?"</p>`;
+ if(i===3)return `<h2>Book the time</h2>${say(["Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you. What would be the best day and time for you, just to see if we can match it with our availability?"])}<p class="tip">"What do you have?" →</p>${say(["Well, it depends. I have a few spaces open. Do mornings or afternoons work better for you? Weekdays or the weekend?"])}<p class="tip">Their time doesn't work → "Mmm… let me see if I can move something around…" (wait a minute) →</p>${say(["I don't have that time… but would you be 100% opposed to [a time we have]?"])}`;
+ if(i===4)return `<h2>Confirm</h2>${say(["Perfect, your therapist will be [therapist] for [day] at [time]. To finalize your confirmation and reserve your therapist's time and room, we need to put a card on file or do a prepay link. May I know which one would be better for you?"])}<ul><li><b>Prepay:</b> "Perfect, one moment, I'll reserve this for you." Book them, then send the prepay link.</li><li><b>Card on file:</b> "Of course, I will call to add a card on file securely." Add the card, then finish the booking.</li></ul>${say(["Please check your email to fill out the intake form before the appointment, so we can start you on time once you arrive. We look forward to caring for you."])}<p class="tip">Then move their card to <b>New Booking</b>.</p>`;
+ return `<h2>Goodbye</h2>${say(["I have to go, but it was an absolute pleasure to talk with you. We look forward to caring for you on [day] at [time]."])}<p class="tip">No booking? Move the card to the right stage and note why in GHL.</p>`;
+}
+const objBody=k=>{const o=OBJ[k];return `<h2>${o[0]}${o[3]?'<span class="draft">New · needs Lalita\'s OK</span>':""}</h2>${say(o[1])}${tip(o[2])}`};
+
+function draw(){
+ $("steps").innerHTML=STEPS.map((s,i)=>`<button data-step="${i}" class="${i===st.step?"on":""}">${i+1}. ${s[0]}</button>`).join("");
+ $("stage").innerHTML=stepBody(st.step)+`<div class="nav"><button data-go="-1" ${st.step?"":"disabled"}>Back</button><button data-go="1" ${st.step<5?"":"disabled"}>Next: ${st.step<5?STEPS[st.step+1][0]:"done"}</button></div>`;
+ $("obj").innerHTML=Object.entries(OBJ).map(([k,o])=>`<button data-obj="${k}" class="${k===st.obj?"on":""}">${o[0]}</button>`).join("");
+ $("objOut").innerHTML=objBody(st.obj);
+ $("print").innerHTML=`<h2>Pick the opener by when you are calling</h2>`+stepBody(0,1)+STEPS.slice(1).map((s,i)=>`<section class="p">${stepBody(i+1,1)}</section>`).join("")+`<h2>Objections</h2>`+Object.keys(OBJ).map(k=>`<section class="p">${objBody(k)}</section>`).join("");
+ try{localStorage.setItem("btsMe",$("fMe").value);localStorage.setItem("btsSvc",$("fSvc").value)}catch(e){}
+}
+$("fSvc").innerHTML=Object.entries(SVC).map(([k,s])=>`<option value="${k}">${s[0]}</option>`).join("");
+try{$("fMe").value=localStorage.getItem("btsMe")||"";const v=localStorage.getItem("btsSvc");if(v&&SVC[v])$("fSvc").value=v}catch(e){}
+const q=new URLSearchParams(location.search);if(q.get("svc")&&SVC[q.get("svc")])$("fSvc").value=q.get("svc");
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.step)st.step=+b.dataset.step;else if(b.dataset.go)st.step=Math.max(0,Math.min(5,st.step+ +b.dataset.go));
+ else if(b.dataset.open)st.open=b.dataset.open;else if(b.dataset.obj)st.obj=b.dataset.obj;else return;draw()});
+document.addEventListener("input",draw);
+addEventListener("keydown",e=>{if(e.target.matches("input,select"))return;if(e.key==="ArrowRight"&&st.step<5){st.step++;draw()}if(e.key==="ArrowLeft"&&st.step>0){st.step--;draw()}});
+draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
