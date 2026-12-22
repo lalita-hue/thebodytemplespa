@@ -16,9 +16,9 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 |---|---|---|---|
 | 1 | **New Lead – Contact Now** | Nobody has contacted them yet | New Lead (rename) |
 | 2 | **Contacted – Waiting for Reply (Days 0–2)** | We reached out, no answer yet | rename "Didn't respond" |
-| 3 | **No Reply – 1st Follow-up (Within 1 Week)** | Still no answer after day 2 | **new** |
-| 4 | **No Reply – 2nd Follow-up (Week 2)** | No answer to the 1st follow-up | **new** |
-| 5 | **Responded – Needs Follow-up (Answer Today)** | They replied, **we owe them an answer** | Responded but need follow up (rename) |
+| 3 | **Responded – Needs Follow-up (Answer Today)** | They replied, **we owe them an answer** | Responded but need follow up (rename) |
+| 4 | **No Reply – 1st Follow-up (Within 1 Week)** | Still no answer after day 2 | **new** |
+| 5 | **No Reply – 2nd Follow-up (Week 2)** | No answer to the 1st follow-up | **new** |
 | 6 | **Followed Up – Waiting on Them (Days 0–2)** | We answered (price, times, link); their move | **new** |
 | 7 | **New Booking** | Booked | New Booking (keep) |
 | 8 | **No Response – Nurture (After 2 Weeks)** | No answer after the 2nd follow-up; Kit emails take over | **new** |
