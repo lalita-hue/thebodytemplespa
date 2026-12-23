@@ -149,7 +149,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Stages are already renamed in GHL to the 8 exact names (seen Dec 22, 2026, in Lymphatic Clients, Lymphatic lead form meta ads,
   Massage). Dec 22 moves (approved): Laura Crews → Massage Therapy Pipeline / Responded (she wants massage for daily lower back pain,
   came in on the lymphatic ad); Crystal Scott → Lymphatic Clients / Responded (asked for phone Dec 10, never called back);
-  Mitsy Smith → Lymphatic Clients / New Booking (facial client). Lalita is checking Roshani Pettway herself.
+  Mitsy Smith → Lymphatic Clients / New Booking (facial client); Roshani Pettway → Lymphatic lead form meta ads / Responded (said she'd
+  check her schedule; check back around Friday Dec 25/26, contact note added).
   The 6 lymphatic "replies" (Melissa Barnett, Dan Matthews, Alisha Walters, Jami Smith, Jamia Johnson, Charlotte Appling) were only the
   Facebook form auto-message: call with Opener 2, Day 2 text if no answer (not sent yet; plan not approved yet).
   daily_lead_list.py fix (Dec 22): Facebook form messages ("Hello! I filled out your form…") don't count as replies; personal
