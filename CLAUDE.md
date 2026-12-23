@@ -182,6 +182,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 
 ## Sending emails / messages: ALWAYS get approval first
 
+- **Don't send (or offer to send) any email unless Lalita says "send email" (Lalita, Dec 22, 2026).** Don't suggest extra
+  follow-up emails on my own. When she asks to see an email, just show it.
 - **Never send an email or text without Lalita's approval.** Always show her the full draft
   (to, subject, body) first and wait for her OK before sending.
 - Connected Gmail account: **lalita@thebodytemplespas.com** (Lalita's spa email).
