@@ -1,0 +1,37 @@
+---
+name: daily-tracker
+description: Daily lead & payroll tracker update for The Body Temple Spa. Pulls one day's leads, bookings, payments, tips and missed calls from GHL, proposes rows for the month tab of the payroll tracker sheet, and writes them only after Lalita approves. Use when Lalita says "daily tracker", "lead tracker", "update the tracker", or types /daily-tracker [YYYY-MM-DD].
+---
+
+# Daily tracker
+
+The sheet, its tabs and every tracker rule are in CLAUDE.md under "Google Sheets". Read that section first; it wins over
+anything below.
+
+## Steps
+1. Date = the argument, else today (Eastern). Run `python3 operations/scripts/daily_tracker.py <date>` and save the output in
+   the scratchpad. It lists new contacts, opportunities created, appointments that day or booked that day, payments (with tips)
+   and inbound conversations.
+2. Read the month tab (col C names, col D dates) to find the last used row and the rows that already exist for these people
+   (bookings made on earlier days, couples guests, earlier lead rows). Count each person once.
+3. Build the plan in three groups:
+   - **Updates to existing rows:** money collected at the visit (M = total incl. deposit), tips (S), the therapist who really
+     did it (GHL calendar), status (E: Cancelled / No-show / Rescheduled), appointment date (D), facts for col L (DND etc.).
+   - **New rows:** bookings and payments (gift cards, ClassPass), then leads not booked (webinar, Facebook lead forms,
+     Google Ads forms, website and treatment-plan forms, texts, calls), then payroll-only rows (col A blank: package or
+     membership visits, a 2nd service or 2nd guest of a booking, the owner's own massages).
+   - **Questions:** manual payments with no item, overpayments, missing therapist or price.
+4. Show Lalita the plan and wait for her OK before writing. Then write with Google Sheets update_values and tell her the rows.
+5. Save any new rule she gives to CLAUDE.md, commit and push.
+
+## Key rules (summary)
+- Col A = the Eastern date the lead came in. Col D = the day the service is DONE: therapists are paid on D, never on the
+  booking date. Deposits go in M when paid.
+- Tips come from the GHL order tip, invoice "Tip" lines, or separate ClassPass tip invoices. An overpayment with no clear
+  reason is NOT a tip until Lalita confirms; note it in col T.
+- Couples: one row per person with their own therapist; tips split evenly.
+- Missed calls go on as leads with L = "Missed call" (named callers and unknown numbers). Callers who said what they wanted
+  get the service in G. Skip vendors, staff, ClassPass system numbers, existing clients' guests and test contacts.
+- Text-campaign replies only if they book or buy.
+- Col U = offer/campaign (form, pipeline, ad, "Phone call", "Text message", "Online booking calendar", "ClassPass", ...).
+- Leave col L for the team unless the reason is a fact in GHL.

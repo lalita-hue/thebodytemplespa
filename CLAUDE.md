@@ -237,6 +237,11 @@ business facts in this file.
   cost (P, else M), add-on (Q/R), tip (S). 'Payroll Data' tab mirrors every row; Payslip filters by therapist + cycle.
 - Appointments seen in GHL but never logged as leads (packages, memberships, repeat bookings) go in as
   payroll-only rows: col A (lead date) left blank so lead stats aren't inflated, note in col T.
+- DAILY TRACKER (Dec 22, 2026): run the `/daily-tracker` skill (`.claude/skills/daily-tracker/SKILL.md`; data pull
+  `operations/scripts/daily_tracker.py <date>`). A scheduled task prepares the plan each evening (~8:40 PM ET); writes only
+  after Lalita approves.
+- Missed calls (Lalita, Dec 22): log them on the tracker as leads with L = "Missed call" (named callers and unknown numbers);
+  people who said what they wanted get the service in G. Overpayments with no clear reason are NOT tips until Lalita checks.
 - PAYROLL TIMING RULE (Lalita, Dec 22, 2026): a therapist is paid for an appointment on the day it was DONE, not the day it was
   booked. Col A = lead/booking date, col D = appointment date; payroll keys off D, so always put the real appointment date in D
   (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
