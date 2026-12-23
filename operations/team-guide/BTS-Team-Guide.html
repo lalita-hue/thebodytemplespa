@@ -7,22 +7,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff8f2,#1d1220);--ink:light-dark(#2b1a24,#f7ece6);--plum:#4a2140;--acc:#e8582a}
-*{box-sizing:border-box}
-html,body{margin:0;height:100%}
-body{background:var(--bg);color:var(--ink);font:16px "Nunito Sans",system-ui,sans-serif;display:flex;flex-direction:column}
-.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px max(3vw,12px);background:linear-gradient(160deg,#ffb48a,#ff8a5c 55%,#e8582a);color:#2b1a24}
-.brand{display:flex;align-items:center;gap:8px;font:700 19px Outfit,sans-serif;margin-right:auto}
-.tabs{display:flex;gap:6px}
-.tabs button{font:700 15px "Nunito Sans",sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #4a2140;background:#fff8f2;color:#2b1a24;cursor:pointer}
-.tabs button[aria-selected=true]{background:#4a2140;color:#fff8f2}
-.tabs button:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.pdf{font-weight:700;font-size:14px;color:#2b1a24}
-iframe{flex:1;width:100%;border:0;display:block}
-iframe[hidden]{display:none}
+#bts{position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;background:#fff8f2;color:#2b1a24;font:16px "Nunito Sans",system-ui,sans-serif;width:100vw;height:100vh;height:100dvh;margin:0;padding:0}
+#bts *{box-sizing:border-box}
+#bts .bar{flex:none;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px max(3vw,12px);background:linear-gradient(160deg,#ffb48a,#ff8a5c 55%,#e8582a);color:#2b1a24}
+#bts .brand{display:flex;align-items:center;gap:8px;font:700 19px Outfit,sans-serif;margin-right:auto}
+#bts .tabs{display:flex;gap:6px}
+#bts .tabs button{font:700 15px "Nunito Sans",sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #4a2140;background:#fff8f2;color:#2b1a24;cursor:pointer;margin:0;line-height:1.2}
+#bts .tabs button[aria-selected=true]{background:#4a2140;color:#fff8f2}
+#bts .tabs button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#bts iframe{flex:1 1 auto;width:100%;height:100%;min-height:0;border:0;display:block;margin:0}
+#bts iframe[hidden]{display:none}
+html,body{margin:0;overflow:hidden}
 </style>
 </head>
 <body>
+<div id="bts">
 <div class="bar">
   <div class="brand"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#4a2140" stroke-width="2.4" stroke-linecap="round"><path d="M32 14v40"/><ellipse cx="20" cy="22" rx="13" ry="5" transform="rotate(-18 20 22)" fill="#fff3" /><ellipse cx="44" cy="22" rx="13" ry="5" transform="rotate(18 44 22)" fill="#fff3"/><ellipse cx="21" cy="32" rx="11" ry="4" transform="rotate(14 21 32)" fill="#fff3"/><ellipse cx="43" cy="32" rx="11" ry="4" transform="rotate(-14 43 32)" fill="#fff3"/></g><circle cx="32" cy="12" r="3.5" fill="#4a2140"/></svg> The Body Temple · Team guide</div>
   <div class="tabs" role="tablist">
@@ -233,7 +232,9 @@ document.getElementById(&quot;tabs&quot;).addEventListener(&quot;click&quot;,e=&
 const go=()=&gt;show(document.getElementById(location.hash.slice(1))?location.hash.slice(1):&quot;massage&quot;);addEventListener(&quot;hashchange&quot;,go);go()}&lt;/script&gt;
 &lt;/body&gt;&lt;/html&gt;
 " title="Scripts by service" hidden></iframe>
+</div>
 <script>
+(function(){const w=document.getElementById("bts");if(w&&w.parentNode!==document.body)document.body.appendChild(w);document.documentElement.style.overflow="hidden";document.body.style.overflow="hidden"})();
 const tabs={call:document.getElementById("t-call"),scripts:document.getElementById("t-scripts")};
 function show(k){for(const [n,b] of Object.entries(tabs)){const on=n===k;b.setAttribute("aria-selected",on);document.getElementById("f-"+n).hidden=!on}try{localStorage.setItem("btsTab",k)}catch(e){}}
 tabs.call.onclick=()=>show("call");tabs.scripts.onclick=()=>show("scripts");
