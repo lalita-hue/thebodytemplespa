@@ -21,8 +21,15 @@ h3{font:700 21px/1.2 Outfit,sans-serif;margin:0}.when{color:var(--acc);font-weig
 h4{font-size:15px;margin:12px 0 4px}.tip{color:var(--soft);margin:2px 0;font-size:15px}
 .say{background:var(--peach);border-radius:12px;padding:10px 14px}.say b{color:var(--acc)}
 article{display:none}article.on{display:block}
+main{max-width:none;padding-left:0;padding-right:0}main h2,main .hint{max-width:none;padding:0 max(2vw,16px)}
+.hint{color:var(--soft);font-size:15px;margin:-8px 0 10px}
+.board{display:flex;gap:14px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x proximity;padding:4px max(2vw,16px) 18px}
+.board .st{flex:0 0 min(340px,86vw);margin:0;scroll-snap-align:start;position:relative;border-top:6px solid var(--acc)}
+.board .st:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:14px;font:700 18px Outfit,sans-serif;color:var(--acc)}
+.board .st h3{font-size:19px}
+.board .say{font-size:16px}
 footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
-@media print{nav{display:none}article{display:block;break-before:page}header{background:none}.st{break-inside:avoid}}
+@media print{nav{display:none}.board{display:block;overflow:visible}.board .st{margin:0 0 14px}.board .st::after{display:none}.hint{display:none}article{display:block;break-before:page}header{background:none}.st{break-inside:avoid}}
 </style></head><body>
 <header><div><h1>Scripts by service</h1><p>The whole cycle for each service, in order. The orange words change with the service.</p></div></header>
 <nav><div id="tabs">%TABS%</div></nav>
