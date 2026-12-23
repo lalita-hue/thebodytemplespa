@@ -146,6 +146,14 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Reviewed so far: price, gets defensive, specific-service price, expensive, time, card (+ later inside it), call me later, forgot, insurance (kept), therapist not available (kept), time doesn't work (kept), celebration (kept + follow-ups: birthday "Oh, happy birthday! How old are you turning?", anniversary
   "Oh, congratulations! How many years are you celebrating?"), think about it (approved), check with partner (approved). ALL objections reviewed Dec 22.
   Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
+- Stages are already renamed in GHL to the 8 exact names (seen Dec 22, 2026, in Lymphatic Clients, Lymphatic lead form meta ads,
+  Massage). Dec 22 moves (approved): Laura Crews → Massage Therapy Pipeline / Responded (she wants massage for daily lower back pain,
+  came in on the lymphatic ad); Crystal Scott → Lymphatic Clients / Responded (asked for phone Dec 10, never called back);
+  Mitsy Smith → Lymphatic Clients / New Booking (facial client). Lalita is checking Roshani Pettway herself.
+  The 6 lymphatic "replies" (Melissa Barnett, Dan Matthews, Alisha Walters, Jami Smith, Jamia Johnson, Charlotte Appling) were only the
+  Facebook form auto-message: call with Opener 2, Day 2 text if no answer (not sent yet; plan not approved yet).
+  daily_lead_list.py fix (Dec 22): Facebook form messages ("Hello! I filled out your form…") don't count as replies; personal
+  Messenger/IG replies count as our contact; the FB auto-reply "Our team will contact you" doesn't.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
   goes to "No Response – Nurture" (emails take over), not a manual rebooking text. Example: Rebeca Garcia Testa (wax).
 - GHL contact "Adriana Sanchez Loyer" (W8A9dHjwVHorYDOFnnKB) is Lalita's own test contact: skip it on lead lists and the

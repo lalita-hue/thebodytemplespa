@@ -76,7 +76,11 @@ for pname, stage, key, o in rows:
             t = ts(msg["dateAdded"])
             body = (msg.get("body") or "").lower()
             if msg.get("direction") == "inbound" and any(w in body for w in OPTOUT): opted = True
+            if msg.get("direction") == "inbound" and body.startswith("hello! i filled out your form"): continue  # FB lead-form auto message, not a reply
             if msg.get("direction") == "inbound": last_in = max(filter(None, [last_in, t]))
+            elif msg.get("direction") == "outbound" and ("FACEBOOK" in mt or "INSTAGRAM" in mt) \
+                    and "our team will contact you" not in body:  # personal Messenger/IG replies (sent from Meta, no GHL user)
+                last_out = max(filter(None, [last_out, t]))
             elif msg.get("direction") == "outbound" and msg.get("userId") and msg.get("source") in (None, "app") \
                     and "EMAIL" not in mt:  # promo emails sent from the app are not personal follow-up  # a person on the team, not an automation
                 last_out = max(filter(None, [last_out, t]))
