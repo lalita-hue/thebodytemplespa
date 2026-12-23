@@ -253,6 +253,8 @@ business facts in this file.
   NEXT (Lalita, Dec 22): add these 3 treatment plans (anxiety & depression first) to the BTS team guide (services.py + Call Guide +
   Scripts by service + GHL single file). Waiting on Lalita: what each plan includes + price, the "problem" words, and whether
   texts may say "anxiety"/"depression" to new leads.
+- Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
+  Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
   double-check, refund the $75 and call/email the client (DND on texts). Once refunded, note it in col T (M stays $290).
 - Mother & daughter couples 12/22 (tracker rows 417–418): $50 of the visit payment is the tip ($25 each, Lalita), so the service
