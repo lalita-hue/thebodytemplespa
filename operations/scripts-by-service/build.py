@@ -53,6 +53,6 @@ for s in SVC:
     for title,when,items in steps(s):
         rows="".join(f'<div class="it"><h4>{html.escape(n)}</h4>'+(f'<p class="tip">{html.escape(w)}</p>' if w else "")+(f'<div class="say">{t if "<b>" in t else html.escape(t)}</div>' if t else "")+"</div>" for n,w,t in items)
         body+=f'<section class="st"><h3>{html.escape(title)}</h3><p class="when">{html.escape(when)}</p>{rows}</section>'
-    secs+=f'<article id="{s[0]}" data-svc="{s[0]}"><h2>{s[1]["label"]}: the full cycle</h2><p class="hint">Scroll sideways → each column is a pipeline stage, in order.</p><div class="board">{body}</div></article>'
+    secs+=f'<article id="{s[0]}" data-svc="{s[0]}"><h2>{s[1]["label"]}: the full cycle</h2><div class="jump"><button class="arr" data-d="-1" aria-label="Previous stage">←</button>{"".join(f'<button class="chip" data-i="{i}">{html.escape(t.split(" · ")[-1])}</button>' for i,(t,w,it) in enumerate(steps(s)))}<button class="arr" data-d="1" aria-label="Next stage">→</button></div><div class="board">{body}</div></article>'
 page=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"template.html")).read().replace("%TABS%",tabs).replace("%SECS%",secs)
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"index.html"),"w").write(page)

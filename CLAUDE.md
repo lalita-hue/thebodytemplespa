@@ -124,7 +124,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   confirmed working Dec 22). Call Guide: the objection answer box sits ABOVE the objection buttons (Lalita, Dec 22).
   Review page "Scripts by service" (full cycle + coming-back text per service): https://claude.ai/artifact/7CvN4SQcPigMv82ZhjTexg,
   built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).
-  Stages show HORIZONTALLY as columns, like the GHL pipeline (Lalita, Dec 22); the PDF/print stays vertical.
+  Stages show HORIZONTALLY as columns, like the GHL pipeline (Lalita, Dec 22); all 7 fit on a wide screen, with stage buttons + arrows to jump; the PDF/print stays vertical.
   Lash and Brow are SEPARATE services (Lalita, Dec 22). All per-service wording lives in `operations/services.py`
   (used by the review page build and copied into the Call Guide). Coming-back texts must END ON A QUESTION about helping
   them (Lalita, Dec 22). Lash (Lalita picked, Dec 22): "It's been about 6 weeks since your last lash lift, so they're probably starting to come

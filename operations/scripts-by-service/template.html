@@ -24,12 +24,16 @@ article{display:none}article.on{display:block}
 main{max-width:none;padding-left:0;padding-right:0}main h2,main .hint{max-width:none;padding:0 max(2vw,16px)}
 .hint{color:var(--soft);font-size:15px;margin:-8px 0 10px}
 .board{display:flex;gap:14px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x proximity;padding:4px max(2vw,16px) 18px}
-.board .st{flex:0 0 min(340px,86vw);margin:0;scroll-snap-align:start;position:relative;border-top:6px solid var(--acc)}
+.board .st{flex:1 0 250px;max-width:380px;margin:0;scroll-snap-align:start;position:relative;border-top:6px solid var(--acc)}
 .board .st:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:14px;font:700 18px Outfit,sans-serif;color:var(--acc)}
 .board .st h3{font-size:19px}
 .board .say{font-size:16px}
 footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
-@media print{nav{display:none}.board{display:block;overflow:visible}.board .st{margin:0 0 14px}.board .st::after{display:none}.hint{display:none}article{display:block;break-before:page}header{background:none}.st{break-inside:avoid}}
+@media(max-width:700px){.board .st{flex:0 0 86vw}}
+.jump{display:flex;gap:6px;flex-wrap:wrap;padding:0 max(2vw,16px) 10px;align-items:center}
+.jump .chip{font-size:14px;min-height:38px;padding:6px 12px}.jump .chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.jump .arr{font-size:18px;min-height:38px;padding:4px 14px}
+@media print{.jump{display:none}nav{display:none}.board{display:block;overflow:visible}.board .st{margin:0 0 14px}.board .st::after{display:none}.hint{display:none}article{display:block;break-before:page}header{background:none}.st{break-inside:avoid}}
 </style></head><body>
 <header><div><h1>Scripts by service</h1><p>The whole cycle for each service, in order. The orange words change with the service.</p></div></header>
 <nav><div id="tabs">%TABS%</div></nav>
@@ -37,5 +41,8 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
 <footer>The Future Is Yours.<br>© 2026 The Body Temple Spa. All rights reserved.</footer>
 <script>{const show=k=>{document.querySelectorAll("article").forEach(a=>a.classList.toggle("on",a.id===k));document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.s===k))};
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){show(b.dataset.s);history.replaceState(null,"","#"+b.dataset.s);scrollTo(0,0)}});
+document.addEventListener("click",e=>{const c=e.target.closest(".jump button");if(!c)return;const a=c.closest("article"),bd=a.querySelector(".board"),cols=[...bd.children];
+let i=c.dataset.i!=null?+c.dataset.i:Math.max(0,Math.min(cols.length-1,cols.findIndex(x=>x.offsetLeft-bd.offsetLeft>=bd.scrollLeft-5)+ +c.dataset.d));
+bd.scrollTo({left:cols[i].offsetLeft-bd.offsetLeft-16,behavior:"smooth"});a.querySelectorAll(".chip").forEach((x,j)=>x.classList.toggle("on",j===i))});
 const go=()=>show(document.getElementById(location.hash.slice(1))?location.hash.slice(1):"massage");addEventListener("hashchange",go);go()}</script>
 </body></html>
