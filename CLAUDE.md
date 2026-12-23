@@ -163,6 +163,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Facebook form auto-message: call with Opener 2, Day 2 text if no answer (not sent yet; plan not approved yet).
   daily_lead_list.py fix (Dec 22): Facebook form messages ("Hello! I filled out your form…") don't count as replies; personal
   Messenger/IG replies count as our contact; the FB auto-reply "Our team will contact you" doesn't.
+- Team guide email sent to Georgina Dec 22, 2026 (GHL page link). Meeting Lalita + Georgina to go over it: Thu Dec 24, 2026,
+  10–11 AM ET on Zoom (meeting 897 6177 5312), Google Calendar invite sent to both (hello@ and lalita@thebodytemplespas.com).
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
   goes to "No Response – Nurture" (emails take over), not a manual rebooking text. Example: Rebeca Garcia Testa (wax).
 - GHL contact "Adriana Sanchez Loyer" (W8A9dHjwVHorYDOFnnKB) is Lalita's own test contact: skip it on lead lists and the
