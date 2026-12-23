@@ -237,6 +237,10 @@ business facts in this file.
   cost (P, else M), add-on (Q/R), tip (S). 'Payroll Data' tab mirrors every row; Payslip filters by therapist + cycle.
 - Appointments seen in GHL but never logged as leads (packages, memberships, repeat bookings) go in as
   payroll-only rows: col A (lead date) left blank so lead stats aren't inflated, note in col T.
+- PAYROLL TIMING RULE (Lalita, Dec 22, 2026): a therapist is paid for an appointment on the day it was DONE, not the day it was
+  booked. Col A = lead/booking date, col D = appointment date; payroll keys off D, so always put the real appointment date in D
+  (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
+- Beth Sanders' Luminous Facial Lift on 12/22 was done by Lalita (GHL therapist is right; sheet said Marty).
 - Membership setup fee is $50, charged with the first membership visit. It is NOT a tip (Lalita, Dec 21, 2026).
 - Membership visits (90 min Deep Recovery) count as $165 service on payroll; the membership itself is billed
   separately as a subscription. Extra money paid at the visit is a tip.
