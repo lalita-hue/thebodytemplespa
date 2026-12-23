@@ -115,6 +115,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   (massage/lymphatic/post-op = body; body contouring = "How has your body been feeling and looking since then?" (Lalita, Dec 22; B1/voicemail/F2 keep "your body contouring", no "session"; body contouring cycle fully reviewed Dec 22); facials = "How is your skin doing since then?" (not "face"); waxing = "…since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"; lash & brow = lashes and brows; PMU = brows and lips).
   NO GHL snippets (Lalita, Dec 22): Georgina will talk to Claude per scenario to get the right text, and the follow-up texts
   will be automated later. Don't create snippets.
+  ONE LINK FOR GEORGINA (Lalita, Dec 22): "BTS team guide" https://claude.ai/artifact/WPzZpLBxxbzVVM5qFEYuqw (slug
+  ee0edc3a-0b86-4e39-a484-4465344993ce), source `operations/team-guide/` = a tab bar (Call Guide | Scripts by service) over the two
+  pages. After changing either page: run `operations/team-guide/build.sh`, then republish index.html, call-guide.html, scripts.html.
   Review page "Scripts by service" (full cycle + coming-back text per service): https://claude.ai/artifact/7CvN4SQcPigMv82ZhjTexg,
   built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).
   Lash and Brow are SEPARATE services (Lalita, Dec 22). All per-service wording lives in `operations/services.py`
@@ -150,7 +153,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Massage). Dec 22 moves (approved): Laura Crews → Massage Therapy Pipeline / Responded (she wants massage for daily lower back pain,
   came in on the lymphatic ad); Crystal Scott → Lymphatic Clients / Responded (asked for phone Dec 10, never called back);
   Mitsy Smith → Lymphatic Clients / New Booking (facial client); Roshani Pettway → Lymphatic lead form meta ads / Responded (said she'd
-  check her schedule; check back around Friday Dec 25/26, contact note added).
+  check her schedule; check back Saturday Dec 26, Lalita OK; GHL task for Georgina created, due Dec 26 10 AM ET).
   The 6 lymphatic "replies" (Melissa Barnett, Dan Matthews, Alisha Walters, Jami Smith, Jamia Johnson, Charlotte Appling) were only the
   Facebook form auto-message: call with Opener 2, Day 2 text if no answer (not sent yet; plan not approved yet).
   daily_lead_list.py fix (Dec 22): Facebook form messages ("Hello! I filled out your form…") don't count as replies; personal
