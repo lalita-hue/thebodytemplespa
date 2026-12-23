@@ -8,7 +8,7 @@
 2. 3 treatment plan pipelines + workflows. When built: add cards for ~90 existing contacts (with Lalita's OK).
 3. The two 12/22 couples payment cases (refund / missing charge). When confirmed: update the tracker rows (see CLAUDE.md).
 4. The membership pause for January.
-5. Today's leads: check whether they need to be worked (email to Georgina, draft pending Lalita's OK).
+5. Today's leads: check whether they need to be worked ("Leads to work today" email sent Dec 22).
 
 ## Dec 23 agenda, not started
 6. Monthly numbers review: leads, bookings, revenue, ad spend / ROI per offer; the Dec 8 160% booking-rate oddity.
