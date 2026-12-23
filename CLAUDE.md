@@ -120,6 +120,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   pages. After changing either page: run `operations/team-guide/build.sh`, then republish index.html, call-guide.html, scripts.html.
   Single-file version for GHL (Lalita hosts it in GHL and sends it to Georgina): `operations/team-guide/BTS-Team-Guide.html`
   (both pages embedded, ~135 KB; build.sh rebuilds it via single.py). Re-send it to her after any script change.
+  It covers the whole screen (fixed overlay), which is how Lalita wants it in GHL (page thebodytemplespas.com/sales-scripts-bts-costumer-service-page,
+  confirmed working Dec 22). Call Guide: the objection answer box sits ABOVE the objection buttons (Lalita, Dec 22).
   Review page "Scripts by service" (full cycle + coming-back text per service): https://claude.ai/artifact/7CvN4SQcPigMv82ZhjTexg,
   built by `operations/scripts-by-service/build.py` (edit SVC + steps there, run it, republish).
   Lash and Brow are SEPARATE services (Lalita, Dec 22). All per-service wording lives in `operations/services.py`
