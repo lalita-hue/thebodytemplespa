@@ -244,6 +244,10 @@ business facts in this file.
   people who said what they wanted get the service in G. Overpayments with no clear reason are NOT tips until Lalita checks.
   A deposit that may be refunded is left off col M until it's settled (Lalita, Dec 22). ClassPass rows use the Price List
   "CP Price" column (e.g. 60 Min Myofascial Release CP = $78).
+- Treatment plan forms had NO pipeline (Dec 22, 2026), so those leads were never seen. Email sent to Georgina Dec 22 asking for
+  3 pipelines (8 standard stages) + one workflow per form (form submitted → opportunity at New Lead + welcome text + call task):
+  Women's Reproductive Health, Anxiety & Depression, Chronic Pain Treatment Plan. Insomnia & Poor Sleep (1 contact) and Nerve
+  Entrapment (4) left out for now (Lalita). When Georgina confirms: add cards for the ~90 existing contacts (with Lalita's OK).
 - PAYROLL TIMING RULE (Lalita, Dec 22, 2026): a therapist is paid for an appointment on the day it was DONE, not the day it was
   booked. Col A = lead/booking date, col D = appointment date; payroll keys off D, so always put the real appointment date in D
   (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
