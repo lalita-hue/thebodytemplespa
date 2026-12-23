@@ -129,7 +129,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Wording in `operations/services.py` (pmu back / photo / refresh). PMU B1 says "your [brows/lips] appointment"; the final
   voicemail and F2 say "your permanent makeup appointment" (Lalita OK, Dec 22). PMU cycle fully reviewed Dec 22.
   Per-service "What to recommend" menu (problem → service + price) from the Price List tab (Lalita asked, Dec 22).
-  "I need to think about it" draft approved as is (Dec 22). "I need to check with my partner" still a draft awaiting her OK.
+  "I need to think about it" draft approved as is (Dec 22). "I need to check with my partner" approved as is (Dec 22).
   Objections show the TONE next to them (Lalita, Dec 22). "That's expensive" (approved Dec 22): "Expensive? May I know what you mean
   by expensive?" (tone: confused) → "May I ask… what made you want to do this in the first place? Just because we do things a little bit differently here, just so I can understand."
   "I don't have time" (Lalita, Dec 22): only 2 lines kept: "Can I ask you… when you say time, is it more that your schedule is just
@@ -144,8 +144,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   website / Google], since that's the only way we could have your information. May I know if you're still wanting something for [problem]?"
   (problem per service = services.py field wf).
   Reviewed so far: price, gets defensive, specific-service price, expensive, time, card (+ later inside it), call me later, forgot, insurance (kept), therapist not available (kept), time doesn't work (kept), celebration (kept + follow-ups: birthday "Oh, happy birthday! How old are you turning?", anniversary
-  "Oh, congratulations! How many years are you celebrating?"), think about it (approved).
-  NEXT (Lalita, Dec 22, stepped away for a client): review EACH objection in the Call Guide with her, one by one (all 14, not just the 2 drafts).
+  "Oh, congratulations! How many years are you celebrating?"), think about it (approved), check with partner (approved). ALL objections reviewed Dec 22.
   Plan: the process doc stays short with links; no snippets (Georgina asks Claude per scenario; automation later); phone wording lives in the Call Guide.
 - Refund rule (Lalita, Dec 22, 2026): if we couldn't see a client at their booked time and had to refund them, their card
   goes to "No Response – Nurture" (emails take over), not a manual rebooking text. Example: Rebeca Garcia Testa (wax).
