@@ -272,6 +272,8 @@ business facts in this file.
   Consultation for Body Sculpting = $20 unless Georgina says otherwise (Lalita). Both added to the Price List tab.
 - No-show that was still paid (e.g. ClassPass pays for a no-show): E = "No-show", M = amount collected, therapist (N) left
   blank, so it counts as revenue but nobody is paid for it (Lalita, Dec 23, 2026).
+- ClassPass prices: when the Price List CP column is blank, use the GHL product named "<service> - CP" (Lalita, Dec 23, 2026).
+  CP is usually 60% of the regular price. Reiki CP added Dec 23: 30 min $39, 60 min $81, 90 min $99, Ancestral Healing $333.
 - Beth Sanders' Luminous Facial Lift on 12/22 was done by Lalita (GHL therapist is right; sheet said Marty).
 - Membership setup fee is $50, charged with the first membership visit. It is NOT a tip (Lalita, Dec 21, 2026).
 - Membership visits (90 min Deep Recovery) count as $165 service on payroll; the membership itself is billed
