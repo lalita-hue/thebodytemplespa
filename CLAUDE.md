@@ -276,6 +276,9 @@ business facts in this file.
   and anxiety a while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking to
   feel more calm and more at ease?" Clients coming back need 2 versions: those who bought a plan/package vs those who only did a
   single session (no package).
+  Price answer for the plan (Lalita's words, Dec 23): "It really depends on what you need. You can always do one session at a time,
+  but normally people do a treatment plan. But I suggest to start with a consultation. It's only $10 and it goes toward the service
+  if you end up doing it, so the therapist can actually see what you need. Will that be helpful for you?"
   Finished-plan coming-back text (approved Dec 23): "It's been a little while since you finished your treatment plan with [therapist].
   How have you been feeling since then? Have you been able to keep that calm and ease?" (ends there: a check-in to start a
   conversation, no booking offer).
