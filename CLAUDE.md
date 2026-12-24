@@ -270,6 +270,8 @@ business facts in this file.
   collected and T says how much is account credit (Lalita, Dec 23, 2026).
 - GHL internal prices (Dec 23, 2026): 60 min Lymphatic Complete Detox = $155 (not on the website; CP $84); 90 min = $190.
   Consultation for Body Sculpting = $20 unless Georgina says otherwise (Lalita). Both added to the Price List tab.
+- No-show that was still paid (e.g. ClassPass pays for a no-show): E = "No-show", M = amount collected, therapist (N) left
+  blank, so it counts as revenue but nobody is paid for it (Lalita, Dec 23, 2026).
 - Beth Sanders' Luminous Facial Lift on 12/22 was done by Lalita (GHL therapist is right; sheet said Marty).
 - Membership setup fee is $50, charged with the first membership visit. It is NOT a tip (Lalita, Dec 21, 2026).
 - Membership visits (90 min Deep Recovery) count as $165 service on payroll; the membership itself is billed
