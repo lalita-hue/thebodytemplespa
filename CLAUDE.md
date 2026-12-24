@@ -257,7 +257,14 @@ business facts in this file.
   page_url). Fix to suggest: each page gets its own form (by hand in GHL). 265 tagged contacts found: 87 booked (left out),
   16 recent never/barely contacted (cards added Dec 24 with Lalita's OK: 6 couples/Swedish + Barbara Brenner → Massage pipeline,
   Lori Parsons → Women's, 8 Nov leads → Anxiety; never contacted = New Lead, contacted once no reply = 1 Week Follow Up),
-  159 older than 2 months not booked (revive plan pending). Lalita wants a REVIVE step for old leads before Nurture.
+  159 older than 2 months not booked (revive plan pending).
+- REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
+  "No Response – Nurture" (month cycle). One revive text, sent in small daily batches (~15/day) so Georgina can answer replies the
+  same day; tag "revive" on cards waiting for it. Reply → Responded but Needs Follow Up; no reply in 7 days → stays in Nurture
+  (emails). Works for every pipeline. Old leads already past a month (e.g. the 159) are due now. Skip DND/opt-outs; texts 9 AM–8 PM.
+  Revive text (proposed): "Hi [Name], this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us
+  about [service]. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to
+  [problem]?" Unknown service: "…reached out to us through our website… are you still looking for some help to feel better in your body?"
   NEXT (Lalita, Dec 22): add these 3 treatment plans (anxiety & depression first) to the BTS team guide (services.py + Call Guide +
   Scripts by service + GHL single file). DONE Dec 24: all 3 plans added (services.py keys anx/pain/womb, Call Guide, Scripts by service, team
   guide, GHL single file) and to the Price List tab (rows 148–156, category "Treatment Plans").
