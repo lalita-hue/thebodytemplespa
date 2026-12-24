@@ -251,8 +251,8 @@ business facts in this file.
   Women's Reproductive Health, Anxiety & Depression, Chronic Pain Treatment Plan. Insomnia & Poor Sleep (1 contact) and Nerve
   Entrapment (4) left out for now (Lalita). When Georgina confirms: add cards for the ~90 existing contacts (with Lalita's OK).
   NEXT (Lalita, Dec 22): add these 3 treatment plans (anxiety & depression first) to the BTS team guide (services.py + Call Guide +
-  Scripts by service + GHL single file). Waiting on Lalita: what each plan includes + price, the "problem" words, and whether
-  texts may say "anxiety"/"depression" to new leads.
+  Scripts by service + GHL single file). DONE Dec 24: all 3 plans added (services.py keys anx/pain/womb, Call Guide, Scripts by service, team
+  guide, GHL single file) and to the Price List tab (rows 148–156, category "Treatment Plans").
 - Treatment plans on the website (thebodytemplespas.com/wellness-center-athens-ga, read Dec 23, 2026; NO prices shown there):
   all are 7-week plans that start with a consultation/health assessment (~20 min talk).
   Anxiety & Depression: massage + somatic work + energy healing + mindfulness, 60–90 min sessions; Swedish + deep tissue +
