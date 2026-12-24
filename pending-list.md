@@ -5,7 +5,7 @@ Last updated: Dec 24, 2026. Client names are shortened to first name + initial
 
 ## Waiting on Lalita
 
-1. **Treatment plans for the BTS team guide.** Anxiety & depression first, then women's
+1. **Treatment plans for the BTS team guide** (draft: `content/treatment-plans.md`). Anxiety & depression first, then women's
    reproductive health and chronic pain. Needed: what each plan includes, its price, the
    problem words, and whether texts can say "anxiety" or "depression".
 2. **Imana A.** (ClassPass, 12/23 10:30 Reiki): not in the GHL calendar, so her tracker row has
