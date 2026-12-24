@@ -282,6 +282,10 @@ business facts in this file.
   Finished-plan coming-back text (approved Dec 23): "It's been a little while since you finished your treatment plan with [therapist].
   How have you been feeling since then? Have you been able to keep that calm and ease?" (ends there: a check-in to start a
   conversation, no booking offer).
+- Treatment plan FRAMEWORK (Lalita, Dec 23, 2026): Chronic Pain and Women's Reproductive Health use the same script framework as
+  Anxiety & Depression (name the plan by its condition, no plan prices on the phone, $10 consultation that goes toward the service,
+  2 coming-back versions: finished plan = check-in only / single session). Women's Reproductive is a different plan: Lalita is
+  sending its link.
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
