@@ -51,6 +51,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
   Sheets and Gmail access. Her daily workflow: `operations/georgina-daily-workflow.md`.
+  Google Drive copy (Dec 24): Google Doc "Georgina's Daily Workflow with Claude" (ID 1CP35UaGltwmsTP5_2lm4iizpcyrP64OjIfc1SNDU5lA)
+  in Drive folder Sales & Communication Scripts > BTS Costumer Care - Scripts. Update it when the workflow changes.
 
 - **Lead tracking** is now done by Lalita with Claude, not Georgina. Georgina only fills the "why didn't they book"
   column (col L) at the end of each day, WITH Claude (Lalita, Dec 24: she doesn't fill it by herself; Claude reads the
