@@ -52,6 +52,12 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Logo: a dragonfly over "THE BODY TEMPLE SPA" on a peach/orange glow.
 - Footers: "© <year> The Body Temple Spa. All rights reserved."
 
+## Pending list ("the list")
+
+When Lalita says "the list" or "my pending list", she means `pending-list.md`
+(her working list across scripts, payroll, leads, numbers and Kit), not only the GHL tasks.
+Keep it updated as items get done or added.
+
 ## Saving information
 
 Lalita wants everything she tells Claude saved. Record standing preferences and
