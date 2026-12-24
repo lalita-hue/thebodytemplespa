@@ -6,7 +6,7 @@
 
 ## Waiting on Georgina
 2. 3 treatment plan pipelines + workflows. When built: add cards for ~90 existing contacts (with Lalita's OK).
-3. The two 12/22 couples payment cases (refund / missing charge). When confirmed: update the tracker rows (see CLAUDE.md).
+3. The 12/22 couples refund case (the missing-charge case was resolved Dec 23). When confirmed: update the tracker rows (see CLAUDE.md).
 4. The membership pause for January.
 5. Today's leads: check whether they need to be worked ("Leads to work today" email sent Dec 22).
 

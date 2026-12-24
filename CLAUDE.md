@@ -260,6 +260,7 @@ business facts in this file.
 - Mother & daughter couples 12/22 (tracker rows 417–418): $50 of the visit payment is the tip ($25 each, Lalita), so the service
   looks $50 short of $250 (therapist charged one service at checkout). Combined email "Refund and tip: two separate cases" sent to
   Georgina Dec 22: check, call the client, then charge the $50 to the card on file.
+  RESOLVED Dec 23 (Lalita): the $50 couldn't be charged, so the 2 services count as $200 ($100 each) + $50 tip ($25 each).
 - PAYROLL TIMING RULE (Lalita, Dec 22, 2026): a therapist is paid for an appointment on the day it was DONE, not the day it was
   booked. Col A = lead/booking date, col D = appointment date; payroll keys off D, so always put the real appointment date in D
   (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
