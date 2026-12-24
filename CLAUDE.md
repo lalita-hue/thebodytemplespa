@@ -303,6 +303,8 @@ business facts in this file.
   check-in coming-back texts). GHL: "Womb healing - Vaginal steaming" $65 (CP products exist).
   90-min session (Lalita, Dec 23): steam 20 min + abdominal massage ~25 min + somatic/nervous system regulation ~45 min.
   Internal prices (approved Dec 23): single session $215; every 2 weeks (4 sessions) $645; weekly (7 sessions) $1,095.
+- Lalita (Dec 23, 2026): the 7-week plan price on the wellness center page is $1,750 (not in the page text Claude could read;
+  probably in an image). Which plans it applies to, and whether it replaces the internal prices above: to confirm.
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
