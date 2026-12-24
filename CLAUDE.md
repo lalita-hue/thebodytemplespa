@@ -308,6 +308,9 @@ business facts in this file.
   prices (weekly $1,195 for 90 min). Women's plan is ONLY 7 weeks (no every-2-weeks option, nothing shorter). Lalita's idea:
   FINAL (Lalita, Dec 23): single session $295 (90 min); 7-week plan = 7 sessions $1,750 (no extra steams). The $295 covers the
   functional health recommendations too (they aren't priced separately anywhere).
+  Value line (approved Dec 23): after the consultation the team may say every session includes functional health recommendations,
+  and a Functional Health Coaching session alone is $185 in GHL (first time $92.50). Women's plan session = vaginal steam + warm
+  abdominal ("womb") massage + nervous system regulation + functional health recommendations, all included (Lalita likes it).
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
