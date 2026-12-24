@@ -269,8 +269,8 @@ business facts in this file.
   Internal plan prices (shared only AFTER the consultation): every 2 weeks (4 sessions) $595 for 60 min / $695 for 90 min;
   weekly (7 sessions) $995 / $1,195; payment plans. Single session: 60 min $200, 90 min $230 (Reiki massage + sound healing).
   Phone rule: don't quote plan prices; if they ask, "it depends on what you need; you can do one session at a time, but
-  normally people do a treatment plan, so we start with a consultation." Consultation is FREE but has a $10 confirmation
-  fee that goes toward their appointment if they do the service (Lalita).
+  normally people do a treatment plan, so we start with a consultation." Consultation is NOT free: it costs $10, and the $10
+  goes toward their service if they do it ("just so we can actually see what you need"; Lalita, Dec 23). Never call it free.
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
