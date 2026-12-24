@@ -274,6 +274,11 @@ business facts in this file.
   I close your file now?" (ends differently from F2, which already uses "How would you like to go from here?"). "Close it" → Lost.
   No reply to Revive 2 within 24 hours → move to Lost & Can't Contact (Lalita, Dec 24).
   Revive 1 text approved as proposed (Dec 24).
+- PIPELINE CLEANUP PENDING (Dec 24, 2026; Lalita: continue tomorrow, nothing moved yet): daily_lead_list found 179 backlog cards
+  (still in New Lead / Didn't Respond / Responded / 1 Week but quiet 2+ weeks; Georgina did follow up, cards were never moved) →
+  proposed: move to No Response – Nurture (no texts), revives pick them up later. 30 contacts replied STOP (GHL sets SMS DND per
+  channel, contact dnd stays false) → proposed: Lost & Can't Contact. Michelle Gordon (facial, microchanneling) said she'll revisit
+  in January → check in early January. Script fixed: per-channel SMS DND, bare "stop", tapback reactions ("Liked …") aren't replies.
 - REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
   "No Response – Nurture" (month cycle). One revive text, sent in small daily batches (~15/day) so Georgina can answer replies the
   same day; tag "revive" on cards waiting for it. Reply → Responded but Needs Follow Up; no reply in 7 days → stays in Nurture
