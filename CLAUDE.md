@@ -263,6 +263,11 @@ business facts in this file.
 - PAYROLL TIMING RULE (Lalita, Dec 22, 2026): a therapist is paid for an appointment on the day it was DONE, not the day it was
   booked. Col A = lead/booking date, col D = appointment date; payroll keys off D, so always put the real appointment date in D
   (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
+- Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
+- A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
+  left blank, so it isn't on payroll until it's done/charged (Lalita, Dec 23, 2026).
+- If a client is charged twice by mistake and the extra is kept as credit on their account, M shows the full amount
+  collected and T says how much is account credit (Lalita, Dec 23, 2026).
 - Beth Sanders' Luminous Facial Lift on 12/22 was done by Lalita (GHL therapist is right; sheet said Marty).
 - Membership setup fee is $50, charged with the first membership visit. It is NOT a tip (Lalita, Dec 21, 2026).
 - Membership visits (90 min Deep Recovery) count as $165 service on payroll; the membership itself is billed
