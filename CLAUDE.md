@@ -264,6 +264,7 @@ business facts in this file.
   Revive 2 text (Lalita's words, Dec 24): "Hi [Name], this is [your name] from The Body Temple Spa here in Athens. I know we haven't
   been able to connect. You reached out to us for [service], and we haven't heard back from you. Are you still wanting help, or should
   I close your file now?" (ends differently from F2, which already uses "How would you like to go from here?"). "Close it" → Lost.
+  No reply to Revive 2 within 24 hours → move to Lost & Can't Contact (Lalita, Dec 24).
 - REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
   "No Response – Nurture" (month cycle). One revive text, sent in small daily batches (~15/day) so Georgina can answer replies the
   same day; tag "revive" on cards waiting for it. Reply → Responded but Needs Follow Up; no reply in 7 days → stays in Nurture
