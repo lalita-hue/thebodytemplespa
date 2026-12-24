@@ -282,6 +282,8 @@ business facts in this file.
   Finished-plan coming-back text (approved Dec 23): "It's been a little while since you finished your treatment plan with [therapist].
   How have you been feeling since then? Have you been able to keep that calm and ease?" (ends there: a check-in to start a
   conversation, no booking offer).
+  Single-session coming-back text (approved Dec 23, check-in only, same for all treatment plans): "It's been a little while since
+  your session with [therapist]. How have you been feeling since then?" (Chronic Pain: "How has your body been feeling since then?")
 - Treatment plan FRAMEWORK (Lalita, Dec 23, 2026): Chronic Pain and Women's Reproductive Health use the same script framework as
   Anxiety & Depression (name the plan by its condition, no plan prices on the phone, $10 consultation that goes toward the service,
   2 coming-back versions: finished plan = check-in only / single session). Women's Reproductive is a different plan: Lalita is
