@@ -286,6 +286,12 @@ business facts in this file.
   Anxiety & Depression (name the plan by its condition, no plan prices on the phone, $10 consultation that goes toward the service,
   2 coming-back versions: finished plan = check-in only / single session). Women's Reproductive is a different plan: Lalita is
   sending its link.
+- Treatment plan "What we offer" (Lalita, Dec 23, 2026): ALWAYS ends with the $10 consultation + "Would that be helpful for you?"
+  Anxiety & Depression (her words): "Every session brings together nervous system regulation with massage, and we also add sound
+  healing, and functional health recommendations like simple food, sleep, and supplements, because it's normally not just one thing.
+  But we could start just with a consultation. It's $10, it goes toward your service, and then we can see exactly what you need.
+  Would that be helpful for you?" Chronic Pain = the SAME plan (massage with nervous system regulation + sound healing + functional
+  health recommendations), same ending; only the condition wording changes.
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
