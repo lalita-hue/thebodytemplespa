@@ -19,7 +19,8 @@ CLAUDE.md ("Working the pipeline" and the REVIVE notes). They win over anything 
 - Before suggesting an answer to a reply, read that person's GHL conversation. Use the BTS team guide wording
   (`operations/services.py`, Call Guide objections). Never quote treatment-plan prices; offer the $10 consultation.
 - Never send a text or email yourself. The team sends texts from GHL.
-- Move a card, add a tag or write on the tracker only after the person working says yes to that exact change.
+- Move a card, add a tag or write col L only after the person working (Georgina or Lalita) says yes to that exact change.
+  Georgina may approve those herself (Lalita, Dec 24). Other tracker columns, emails, Kit and prices still need Lalita.
 - "Fill column L for today": read each lead from today's tracker rows that didn't book, propose the reason from the
   conversation, and write col L only after it is confirmed.
 - Skip DND contacts and Lalita's test contact. Texts 9 AM – 8 PM, max 1 a day per person.
