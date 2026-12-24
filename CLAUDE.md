@@ -293,6 +293,7 @@ business facts in this file.
   Would that be helpful for you?" Chronic Pain = the SAME plan (massage with nervous system regulation + sound healing + functional
   health recommendations), same ending. Chronic Pain "What we offer" uses the EXACT anxiety text, with no intro line
   (Lalita removed "Chronic pain is usually a pattern your body has learned over time…", Dec 23).
+  Chronic Pain uses the SAME internal prices and 60 or 90 min sessions as the Anxiety plan (Lalita, Dec 23).
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
