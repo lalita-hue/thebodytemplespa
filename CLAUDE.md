@@ -297,6 +297,10 @@ business facts in this file.
   (Lalita removed "Chronic pain is usually a pattern your body has learned over time…", Dec 23).
   Consultation phrase everywhere (Lalita, Dec 23): "so the therapist can see you and know exactly what you need."
   Chronic Pain uses the SAME internal prices and 60 or 90 min sessions as the Anxiety plan (Lalita, Dec 23).
+- WOMEN'S REPRODUCTIVE HEALTH PLAN (Lalita, Dec 23, 2026): DIFFERENT from the anxiety/chronic pain plans, less massage. Each
+  session = 30 min abdominal massage + somatic session (nervous system regulation healing) + custom vaginal steam (20 min, herbs
+  picked for their needs) + food/supplement recommendations. Same script framework ($10 consultation, no plan prices on the phone,
+  check-in coming-back texts). GHL: "Womb healing - Vaginal steaming" $65 (CP products exist). Plan prices not set yet.
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
