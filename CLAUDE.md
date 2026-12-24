@@ -271,6 +271,11 @@ business facts in this file.
   Phone rule: don't quote plan prices; if they ask, "it depends on what you need; you can do one session at a time, but
   normally people do a treatment plan, so we start with a consultation." Consultation is NOT free: it costs $10, and the $10
   goes toward their service if they do it ("just so we can actually see what you need"; Lalita, Dec 23). Never call it free.
+- Anxiety plan wording (Lalita, Dec 23, 2026): always say "a massage treatment plan for depression and anxiety", NOT "for stress"
+  (stress is part of it, but it's not the same). Check-back (her words): "I saw you wanted a massage treatment plan for depression
+  and anxiety a while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking to
+  feel more calm and more at ease?" Clients coming back need 2 versions: those who bought a plan/package vs those who only did a
+  single session (no package).
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
