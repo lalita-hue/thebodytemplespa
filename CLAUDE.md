@@ -50,7 +50,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 ## Team roles (Dec 21, 2026)
 
 - **Lead tracking** is now done by Lalita with Claude, not Georgina. Georgina only fills the "why didn't they book"
-  column (col L) at the end of each day, and focuses on working leads (Lalita will train her to use Claude for this).
+  column (col L) at the end of each day, WITH Claude (Lalita, Dec 24: she doesn't fill it by herself; Claude reads the
+  conversations, proposes the reason, Georgina confirms), and focuses on working leads (Lalita will train her to use Claude for this).
 - **Hind** (new, works 1 day a week) takes over Google Business Profile posts, SEO pages and articles.
   Georgina may review Hind's work but doesn't do it herself.
 - **Door code**: the daily door-code task is being replaced. Lalita plans to automate it and switch from codes to
