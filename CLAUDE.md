@@ -278,7 +278,7 @@ business facts in this file.
   single session (no package).
   Price answer for the plan (Lalita's words, Dec 23): "It really depends on what you need. You can always do one session at a time,
   but normally people do a treatment plan. But I suggest to start with a consultation. It's only $10 and it goes toward the service
-  if you end up doing it, so the therapist can actually see what you need. Will that be helpful for you?"
+  if you end up doing it, so the therapist can see you and know exactly what you need. Will that be helpful for you?"
   Finished-plan coming-back text (approved Dec 23): "It's been a little while since you finished your treatment plan with [therapist].
   How have you been feeling since then? Have you been able to keep that calm and ease?" (ends there: a check-in to start a
   conversation, no booking offer).
@@ -289,10 +289,11 @@ business facts in this file.
 - Treatment plan "What we offer" (Lalita, Dec 23, 2026): ALWAYS ends with the $10 consultation + "Would that be helpful for you?"
   Anxiety & Depression (her words): "Every session brings together nervous system regulation with massage, and we also add sound
   healing, and functional health recommendations like simple food, sleep, and supplements, because it's normally not just one thing.
-  But we could start just with a consultation. It's $10, it goes toward your service, and then we can see exactly what you need.
-  Would that be helpful for you?" Chronic Pain = the SAME plan (massage with nervous system regulation + sound healing + functional
+  But we could start just with a consultation. It's $10, it goes toward your service, so the therapist can see you and know exactly what
+  you need. Would that be helpful for you?" Chronic Pain = the SAME plan (massage with nervous system regulation + sound healing + functional
   health recommendations), same ending. Chronic Pain "What we offer" uses the EXACT anxiety text, with no intro line
   (Lalita removed "Chronic pain is usually a pattern your body has learned over time…", Dec 23).
+  Consultation phrase everywhere (Lalita, Dec 23): "so the therapist can see you and know exactly what you need."
   Chronic Pain uses the SAME internal prices and 60 or 90 min sessions as the Anxiety plan (Lalita, Dec 23).
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
