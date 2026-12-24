@@ -253,6 +253,17 @@ business facts in this file.
   NEXT (Lalita, Dec 22): add these 3 treatment plans (anxiety & depression first) to the BTS team guide (services.py + Call Guide +
   Scripts by service + GHL single file). Waiting on Lalita: what each plan includes + price, the "problem" words, and whether
   texts may say "anxiety"/"depression" to new leads.
+- Treatment plans on the website (thebodytemplespas.com/wellness-center-athens-ga, read Dec 23, 2026; NO prices shown there):
+  all are 7-week plans that start with a consultation/health assessment (~20 min talk).
+  Anxiety & Depression: massage + somatic work + energy healing + mindfulness, 60–90 min sessions; Swedish + deep tissue +
+  aromatherapy; biweekly for moderate, weekly for severe; most feel a change after 3–4 sessions. Weeks 1–2 emotional safety +
+  map the body's stress language; 3–4 nervous system downregulation + restore rhythm; 5–6 deepen resilience, let emotion/grief
+  flow safely; 7 integrate tools, review progress, build a new normal. Page: /anxientyanddepressionmassagetreatmentplan.
+  Chronic Pain: myofascial release, trigger points, joint work, movement teaching, 75 min sessions (/chronicpaingtreatmentplan).
+  Sciatica & Nerve Entrapment: deep tissue, nerve gliding, posture, home exercises, 60 min (/nerveentrapmentmassagetreatmenplan).
+  Women's Reproductive Health: abdominal massage, supplement recommendation, custom herbal steams, nutrition guidance, 60–90 min
+  (/womensreproductivehealthvaginalsteamingtreatmentplan). Insomnia: relaxation massage, craniosacral, nervous system work,
+  sleep education, 60 min. Payment plans available. The anxiety plan's lead form also sits on the home and couples pages.
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
