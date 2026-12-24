@@ -35,7 +35,7 @@ def texts(key, name, generic=False):
         r1 = f"Hi {n}, this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us through our website. I don't want to assume anything… are you still looking for some help to feel better in your body?"
         r2 = f"Hi {n}, this is [your name] from The Body Temple Spa here in Athens. I know we haven't been able to connect. You reached out to us through our website, and we haven't heard back from you. Are you still wanting help, or should I close your file now?"
     else:
-        r1 = f"Hi {n}, this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us about {d['svc']}. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {d['problem']}?"
+        r1 = f"Hi {n}, this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us about {d['svc']}. I don't want to assume anything… have you found what you were looking for, or are you still looking for help with {d['wf']}?"
         r2 = f"Hi {n}, this is [your name] from The Body Temple Spa here in Athens. I know we haven't been able to connect. You reached out to us for {d['svc']}, and we haven't heard back from you. Are you still wanting help, or should I close your file now?"
     return {"A2": f"Hi {n}, good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted to {d['problem']}. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or {d.get('a2end','are you still needing to care for yourself')}?",
             "A3": f"Hi {n}, just making sure that we are able to help best. {d['a3']}",
@@ -86,8 +86,8 @@ for pname, stage, key, o in rows:
     name = c.get("name") or o["name"]; svc = SERVICE[pname]; TX = texts(SKEY[pname], name)
     if "test" in name.lower() or name.lower().startswith("russel cabudbud") or cid in TEAM_CONTACTS: continue  # team tests
     entered = ts(((o.get("stageTime") or {}).get("currentStage") or {}).get("enteredAt")) or ts(o.get("lastStageChangeAt"))
-    created = ts(o["createdAt"])
     con = get(f"/contacts/{cid}").get("contact", {})
+    created = min(filter(None, [ts(o["createdAt"]), ts(con.get("dateAdded"))]))  # a card added later keeps the lead's real date
     if con.get("dnd"): out["dnd"].append((name, pname, stage, "Opted out (DND) → move to Lost & Can't Contact")); continue
     appts = get(f"/contacts/{cid}/appointments", "2021-04-15").get("events", [])
     future = [a for a in appts if a.get("appointmentStatus") not in ("cancelled", "noshow", "invalid")
@@ -165,7 +165,7 @@ for pname, stage, key, o in nrows:
     cid = o["contactId"]; c = o.get("contact") or {}; name = c.get("name") or o["name"]
     if "test" in name.lower() or cid in TEAM_CONTACTS: continue
     con = get(f"/contacts/{cid}").get("contact", {})
-    if con.get("dnd"): continue
+    if con.get("dnd") or not (c.get("phone") or con.get("phone")): continue  # can't text without a phone
     convs = get(f"/conversations/search?locationId={L}&contactId={cid}", "2021-04-15").get("conversations", [])
     last_text = last_in = r1 = r2 = None
     for cv in convs[:2]:
