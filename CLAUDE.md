@@ -250,6 +250,14 @@ business facts in this file.
   3 pipelines (8 standard stages) + one workflow per form (form submitted → opportunity at New Lead + welcome text + call task):
   Women's Reproductive Health, Anxiety & Depression, Chronic Pain Treatment Plan. Insomnia & Poor Sleep (1 contact) and Nerve
   Entrapment (4) left out for now (Lalita). When Georgina confirms: add cards for the ~90 existing contacts (with Lalita's OK).
+  Pipelines created by Georgina (seen Dec 24): ANXIETY & DEPRESSION TREATMENT PLAN xXW8ETcRLpP3CmyAHl2S, CHRONIC PAIN TREATMENT PLAN
+  5arJMLYKzU9GPMbVxygH, WOMEN'S REPRODUCTIVE HEALTH TREATMENT PLAN 4M8EJ4CSzg48ONj9ADzr (8 standard stages each).
+  FINDING (Dec 24): the "Lead Inquiry - Treatment Plan - Anxiety & Depresion" form also sits on the couples, Swedish, lymphatic
+  complete detox and services pages, so those leads get the anxiety tag. Route by the page they filled it on (form submission
+  page_url). Fix to suggest: each page gets its own form (by hand in GHL). 265 tagged contacts found: 87 booked (left out),
+  16 recent never/barely contacted (cards added Dec 24 with Lalita's OK: 6 couples/Swedish + Barbara Brenner → Massage pipeline,
+  Lori Parsons → Women's, 8 Nov leads → Anxiety; never contacted = New Lead, contacted once no reply = 1 Week Follow Up),
+  159 older than 2 months not booked (revive plan pending). Lalita wants a REVIVE step for old leads before Nurture.
   NEXT (Lalita, Dec 22): add these 3 treatment plans (anxiety & depression first) to the BTS team guide (services.py + Call Guide +
   Scripts by service + GHL single file). DONE Dec 24: all 3 plans added (services.py keys anx/pain/womb, Call Guide, Scripts by service, team
   guide, GHL single file) and to the Price List tab (rows 148–156, category "Treatment Plans").
