@@ -3,6 +3,7 @@ sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
 from services import S
 import html
 SVC=[(k,v) for k,v in S.items()]
+PLANPRICE="It really depends on what you need. You can always do one session at a time, but normally people do a treatment plan. But I suggest to start with a consultation. It's only $10 and it goes toward the service if you end up doing it, so the therapist can see you and know exactly what you need. Will that be helpful for you?"
 def steps(s):
     k,d=s;label=d["label"];svc=d["svc"];svc2=d["short"];prob=d["problem"]
     T=lambda t:"<b>"+html.escape(t)+"</b>"
@@ -22,7 +23,7 @@ def steps(s):
   ("Then","No answer → move to No Reply – 1 Week Follow Up.",None)]),
  ("Stage 3 · Responded but Needs Follow Up","Answer the same day",[
   ("\"How much is it?\"",None,(T(d["price"]) if d.get("price") else f"Yes, absolutely, I can share prices! We have a lot of different options, so just so I can help best… {T(d['pq'])}")),
-  ("After they tell you","Share the options that fit (see the Call Guide menu), then always end with:","May I know which one will work better for you?"),
+  *([("If they still ask the price","Don't quote plan prices. Say:",PLANPRICE),("What we offer · after they tell you",None,T(d["offer"]))] if d.get("plan") else [("After they tell you","Share the options that fit (see the Call Guide menu), then always end with:","May I know which one will work better for you?")]),
   ("They ask the price of a one-price service (like dermaplaning)","Give the price right away, then ask (a service with different lengths or options, like lymphatic, uses the answer above):","It's [price]. And just so I can make sure it's the right one for you… may I know what's going on that made you want [service]?"),
   ("Booking",None,"Yes, of course! Let me check… We are a little booked, but I can definitely find a time for you. What would be the best day and time for you, just to see if we can match it with our availability?"),
   ("Confirm",None,"Perfect, your therapist will be [therapist] for [day] at [time]. To finalize your confirmation and reserve your therapist's time and room, we need to put a card on file or do a prepay link. May I know which one would be better for you?"),
@@ -41,7 +42,8 @@ def steps(s):
   ("Day 12–14 · F2 text",None,f"Hi [Name], I tried to reach you a few times about your {T(svc2)} but didn't hear back from you… How would you like to go from here? 💛"),
   ("Then","No answer → move to No Response – Nurture. The emails take over.",None)]),
  ("Clients coming back","Been here before, haven't rebooked",[
-  ("Text · 6 weeks after the first session (healing check)" if "photo" in d else "Text",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['back'])}"),
+  ("Text · 6 weeks after the first session (healing check)" if "photo" in d else ("Text · did one session, no plan" if d.get("plan") else "Text"),None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['back'])}"),
+ ]+([("Text · finished the treatment plan","A check-in only, to start a conversation. No booking offer.",f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['backplan'])}")] if d.get("plan") else [])+[
  ]+([("When they send the picture","The [therapist] looks at it first, then reply:",T(d["photo"])),
      ("About a year and a half after the perfecting session · color refresh check",None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['refresh'])}"),
      ("When they send the picture","The [therapist] looks at it first, then reply:",T(d["refreshphoto"]))] if "photo" in d else [])+[
