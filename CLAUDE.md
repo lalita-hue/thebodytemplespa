@@ -264,6 +264,13 @@ business facts in this file.
   Women's Reproductive Health: abdominal massage, supplement recommendation, custom herbal steams, nutrition guidance, 60–90 min
   (/womensreproductivehealthvaginalsteamingtreatmentplan). Insomnia: relaxation massage, craniosacral, nervous system work,
   sleep education, 60 min. Payment plans available. The anxiety plan's lead form also sits on the home and couples pages.
+- ANXIETY & DEPRESSION PLAN (designed with Lalita, Dec 23, 2026): 7 weeks; EVERY session = Reiki massage + nervous system
+  regulation with sound healing + functional health recommendations (food/sleep/supplement tips), 60 or 90 min.
+  Internal plan prices (shared only AFTER the consultation): every 2 weeks (4 sessions) $595 for 60 min / $695 for 90 min;
+  weekly (7 sessions) $995 / $1,195; payment plans. Single session: 60 min $200, 90 min $230 (Reiki massage + sound healing).
+  Phone rule: don't quote plan prices; if they ask, "it depends on what you need; you can do one session at a time, but
+  normally people do a treatment plan, so we start with a consultation." Consultation is FREE but has a $10 confirmation
+  fee that goes toward their appointment if they do the service (Lalita).
 - Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
