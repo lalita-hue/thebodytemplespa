@@ -5,7 +5,8 @@ import json, subprocess, sys, time, datetime as dt
 from zoneinfo import ZoneInfo
 L = "oz27FgTyetnlFEnG2O11"; H = "https://services.leadconnectorhq.com"; ET = ZoneInfo("America/New_York")
 PIPES = ["Massage Therapy Pipeline", "Facial services pipeline", "Wax Services", "Lash Services", "Permanent Make Up",
-         "Lymphatic Clients Pipeline", "Lymphatic lead form meta ads", "Body Contouring services"]
+         "Lymphatic Clients Pipeline", "Lymphatic lead form meta ads", "Body Contouring services",
+         "ANXIETY & DEPRESSION TREATMENT PLAN", "CHRONIC PAIN TREATMENT PLAN", "WOMEN'S REPRODUCTIVE HEALTH TREATMENT PLAN"]
 # old stage names -> new 8-stage key
 STAGE = {"new lead": "new", "didn't respond (day 0-2)": "d02", "didn't respond": "d02", "contacted first time": "d02",
          "contacted": "d02", "responded but needs follow up": "resp", "responded but need follow up": "resp",
@@ -15,7 +16,34 @@ STAGE = {"new lead": "new", "didn't respond (day 0-2)": "d02", "didn't respond":
          "lost & can't contact": "lost", "lost & cant contact": "lost"}
 SERVICE = {"Massage Therapy Pipeline": "massage", "Facial services pipeline": "facial", "Wax Services": "waxing",
            "Lash Services": "lash & brow", "Permanent Make Up": "permanent makeup", "Lymphatic Clients Pipeline": "lymphatic",
-           "Lymphatic lead form meta ads": "lymphatic", "Body Contouring services": "body contouring"}
+           "Lymphatic lead form meta ads": "lymphatic", "Body Contouring services": "body contouring",
+           "ANXIETY & DEPRESSION TREATMENT PLAN": "anxiety & depression plan", "CHRONIC PAIN TREATMENT PLAN": "chronic pain plan",
+           "WOMEN'S REPRODUCTIVE HEALTH TREATMENT PLAN": "women's reproductive plan"}
+# services.py key per pipeline, for the pre-filled texts
+SKEY = {"Massage Therapy Pipeline": "massage", "Facial services pipeline": "facial", "Wax Services": "wax", "Lash Services": "lash",
+        "Permanent Make Up": "pmu", "Lymphatic Clients Pipeline": "lymph", "Lymphatic lead form meta ads": "lymph",
+        "Body Contouring services": "body", "ANXIETY & DEPRESSION TREATMENT PLAN": "anx", "CHRONIC PAIN TREATMENT PLAN": "pain",
+        "WOMEN'S REPRODUCTIVE HEALTH TREATMENT PLAN": "womb"}
+import os as _os
+sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), ".."))
+from services import S as SV
+REVIVE_PER_DAY = 15
+def first(n): return (n or "").split(" ")[0].title() or "[Name]"
+def texts(key, name, generic=False):
+    d = SV.get(key, SV["massage"]); n = first(name)
+    if generic:
+        r1 = f"Hi {n}, this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us through our website. I don't want to assume anything… are you still looking for some help to feel better in your body?"
+        r2 = f"Hi {n}, this is [your name] from The Body Temple Spa here in Athens. I know we haven't been able to connect. You reached out to us through our website, and we haven't heard back from you. Are you still wanting help, or should I close your file now?"
+    else:
+        r1 = f"Hi {n}, this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us about {d['svc']}. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {d['problem']}?"
+        r2 = f"Hi {n}, this is [your name] from The Body Temple Spa here in Athens. I know we haven't been able to connect. You reached out to us for {d['svc']}, and we haven't heard back from you. Are you still wanting help, or should I close your file now?"
+    return {"A2": f"Hi {n}, good morning! This is just [your name] from The Body Temple, here in Athens. I know you really wanted to {d['problem']}. I'm sorry we couldn't connect. May I know if you were able to get that taken care of, or {d.get('a2end','are you still needing to care for yourself')}?",
+            "A3": f"Hi {n}, just making sure that we are able to help best. {d['a3']}",
+            "F2": f"Hi {n}, I tried to reach you a few times about your {d['short']} but didn't hear back from you… How would you like to go from here? 💛",
+            "O1": f"Opener 1: \"Hi {n}, this is just [your name] from The Body Temple Spa. I saw you put your information to possibly receive {d['svc']}. May I know how I can help make your day better today? {d['oq']}\"",
+            "O3": f"Opener 3: \"{n}? This is just [your name] from The Body Temple here in Athens. I saw you wanted {d['svc']} a little while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {d['problem']}?\"",
+            "R1": r1, "R2": r2}
+def say(t): return f"\n    > {t}"
 
 def get(path, v="2021-07-28"):
     for _ in range(4):
@@ -34,7 +62,7 @@ def ago(t):
     return f"{h:.0f} h" if h < 48 else f"{h/24:.0f} days"
 
 pipes = [p for p in get(f"/opportunities/pipelines?locationId={L}")["pipelines"] if p["name"] in PIPES]
-rows = []
+rows = []; nrows = []
 for p in pipes:
     sname = {s["id"]: s["name"] for s in p["stages"]}
     after = ""
@@ -42,19 +70,20 @@ for p in pipes:
         d = get(f"/opportunities/search?location_id={L}&pipeline_id={p['id']}&status=open&limit=100{after}")
         for o in d.get("opportunities", []):
             key = STAGE.get(sname.get(o["pipelineStageId"], "").lower().replace("–", "-"), "?")
-            if key in ("nurture", "lost", "booked"): continue
+            if key == "nurture": nrows.append((p["name"], sname.get(o["pipelineStageId"]), key, o)); continue
+            if key in ("lost", "booked"): continue
             rows.append((p["name"], sname.get(o["pipelineStageId"]), key, o))
         m = d.get("meta", {})
         if not m.get("nextPage"): break
         after = f"&startAfter={m['startAfter']}&startAfterId={m['startAfterId']}"
 
-out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog"]}
+out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog", "rev", "revlost"]}
 OPTOUT = ["remove me", "stop texting", "unsubscribe", "take me off", "stop messaging", "do not contact", "don't contact"]
 TEAM_CONTACTS = {"W8A9dHjwVHorYDOFnnKB"}  # "Adriana Sanchez Loyer" = Lalita's own test contact
 OLD = 14  # days: anything quiet longer than this is backlog, not today's work
 for pname, stage, key, o in rows:
     cid = o["contactId"]; c = o.get("contact") or {}
-    name = c.get("name") or o["name"]; svc = SERVICE[pname]
+    name = c.get("name") or o["name"]; svc = SERVICE[pname]; TX = texts(SKEY[pname], name)
     if "test" in name.lower() or name.lower().startswith("russel cabudbud") or cid in TEAM_CONTACTS: continue  # team tests
     entered = ts(((o.get("stageTime") or {}).get("currentStage") or {}).get("enteredAt")) or ts(o.get("lastStageChangeAt"))
     created = ts(o["createdAt"])
@@ -101,12 +130,12 @@ for pname, stage, key, o in rows:
     if key == "new" and last_out and age > 48:
         out["w1"].append((name, pname, stage, f"{info} · contacted before but card never moved → call (Opener 3), move to No Reply – 2 Weeks Follow Up"))
     elif key == "new":
-        out["new"].append((name, pname, stage, f"{info} · came in {ago(created)} ago → call now (Opener 1, or 2 if it's been hours), move to Didn't Respond (Day 0–2)"))
+        out["new"].append((name, pname, stage, f"{info} · came in {ago(created)} ago → call now (Opener 1, or 2 if it's been hours), move to Didn't Respond (Day 0–2)" + say(TX["O3"] if age > 24 * 7 else TX["O1"])))
     elif key == "d02":
         if age < 6: out["wait"].append((name, pname, stage, f"{info} · 6–8 h call later today"))
         elif age < 24: out["d02"].append((name, pname, stage, f"{info} · Day 0 → call again (no text)"))
-        elif age < 48: out["d02"].append((name, pname, stage, f"{info} · Day 1 → text A2, then call"))
-        elif age < 72: out["d02"].append((name, pname, stage, f"{info} · Day 2 → text A3, move to No Reply – 1 Week Follow Up"))
+        elif age < 48: out["d02"].append((name, pname, stage, f"{info} · Day 1 → text A2, then call" + say(TX["A2"])))
+        elif age < 72: out["d02"].append((name, pname, stage, f"{info} · Day 2 → text A3, move to No Reply – 1 Week Follow Up" + say(TX["A3"])))
         else: out["w1"].append((name, pname, stage, f"{info} · past day 2 → call (Opener 3, 1-week follow-up), move to No Reply – 2 Weeks Follow Up"))
     elif key == "resp":
         if last_out and (now - last_out).days >= 2:
@@ -117,24 +146,57 @@ for pname, stage, key, o in rows:
     elif key == "w1":
         since = (now - (entered or created)).days
         if last_out and entered and last_out > entered: out["wait"].append((name, pname, stage, f"{info} · 1-week follow-up already sent → 2-week one next"))
-        elif since >= 0: out["w1"].append((name, pname, stage, f"{info} · call (Opener 3), move to No Reply – 2 Weeks Follow Up"))
+        elif since >= 0: out["w1"].append((name, pname, stage, f"{info} · call (Opener 3), move to No Reply – 2 Weeks Follow Up" + say(TX["O3"])))
     elif key == "w2":
         since = (now - (entered or created)).days
         if last_out and entered and last_out > entered and since >= 7:
             out["w2"].append((name, pname, stage, f"{info} · 2-week message sent, no answer → move to No Response – Nurture"))
         elif not (last_out and entered and last_out > entered):
-            out["w2"].append((name, pname, stage, f"{info} · send V1 tip (day 8–10) or F2 final voicemail + text (day 12–14)"))
+            out["w2"].append((name, pname, stage, f"{info} · send V1 tip (day 8–10) or F2 final voicemail + text (day 12–14)" + say(TX["F2"])))
         else: out["wait"].append((name, pname, stage, f"{info} · final message sent, wait"))
     else:
         out["wait"].append((name, pname, stage, f"{info} · unknown stage"))
 
+# Revives (No Response – Nurture): R1 = 1 month after our last text, R2 = 3 months after R1, no reply to R2 in 24 h → Lost.
+# Detected from our own message text, so nothing extra to tag. Oldest first, max REVIVE_PER_DAY a day.
+nrows.sort(key=lambda r: r[3].get("lastStageChangeAt") or r[3]["createdAt"])
+for pname, stage, key, o in nrows:
+    if len(out["rev"]) >= REVIVE_PER_DAY: break
+    cid = o["contactId"]; c = o.get("contact") or {}; name = c.get("name") or o["name"]
+    if "test" in name.lower() or cid in TEAM_CONTACTS: continue
+    con = get(f"/contacts/{cid}").get("contact", {})
+    if con.get("dnd"): continue
+    convs = get(f"/conversations/search?locationId={L}&contactId={cid}", "2021-04-15").get("conversations", [])
+    last_text = last_in = r1 = r2 = None
+    for cv in convs[:2]:
+        for msg in get(f"/conversations/{cv['id']}/messages?limit=40", "2021-04-15").get("messages", {}).get("messages", []):
+            mt = msg.get("messageType") or ""; t = ts(msg["dateAdded"]); body = (msg.get("body") or "").lower()
+            if msg.get("direction") == "inbound" and "CALL" not in mt and "ACTIVITY" not in mt: last_in = max(filter(None, [last_in, t]))
+            if msg.get("direction") == "outbound" and mt in ("TYPE_SMS", "TYPE_FACEBOOK", "TYPE_INSTAGRAM", "TYPE_WHATSAPP"):
+                last_text = max(filter(None, [last_text, t]))
+                if "a while ago you reached out to us" in body: r1 = max(filter(None, [r1, t]))
+                if "should i close your file" in body: r2 = max(filter(None, [r2, t]))
+    if last_in and last_text and last_in > last_text:
+        out["resp"].append((name, pname, stage, f"{name} · {pname} · in Nurture · **replied {ago(last_in)} ago** → answer today, move to Responded but Needs Follow Up")); continue
+    generic = (o.get("source") or "").startswith("Revive batch")
+    TX = texts(SKEY[pname], name, generic)
+    info = f"{name} ({c.get('phone') or con.get('phone') or ''}) · {pname} · in Nurture"
+    since = (now - (last_text or ts(o.get("lastStageChangeAt")) or ts(o["createdAt"]))).days
+    if r2:
+        if (now - r2).total_seconds() > 24 * 3600: out["revlost"].append((name, pname, stage, f"{info} · no reply to Revive 2 → move to Lost & Can't Contact"))
+        continue
+    if len(out["rev"]) >= REVIVE_PER_DAY: continue
+    if r1 and (now - r1).days >= 90: out["rev"].append((name, pname, stage, f"{info} · Revive 1 sent {ago(r1)} ago → send Revive 2" + say(TX["R2"])))
+    elif not r1 and since >= 30: out["rev"].append((name, pname, stage, f"{info} · last text {ago(last_text) if last_text else 'never'} → send Revive 1" + say(TX["R1"])))
+
 T = {"book": "✅ Already booked: move to New Booking", "dnd": "⛔ Opted out: move to Lost & Can't Contact",
      "resp": "1. They replied: answer today", "new": "2. New leads: call now", "d02": "3. Day 0–2 follow-ups due today",
      "w1": "4. 1-week follow-ups due", "w2": "5. 2-week follow-ups / move to Nurture", "wait": "Waiting (nothing due today)",
-     "oldreply": "6. Old replies never answered (one-time cleanup)", "backlog": "7. Backlog: quiet over 2 weeks → move to No Response – Nurture (one-time cleanup)"}
+     "oldreply": "6. Old replies never answered (one-time cleanup)", "backlog": "7. Backlog: quiet over 2 weeks → move to No Response – Nurture (one-time cleanup)",
+     "rev": f"8. Revive batch (max {REVIVE_PER_DAY} a day): stay in Nurture unless they reply", "revlost": "9. No reply to Revive 2 → move to Lost & Can't Contact"}
 today = now.astimezone(ET).strftime("%A, %b %d, %Y %I:%M %p ET")
 lines = [f"# Daily lead list – {today}", "", "Texts and scripts: see the follow-up process (section 4). Texts 9 AM – 8 PM, max 1 a day.", ""]
-for k in ["resp", "new", "d02", "w1", "w2", "book", "dnd", "oldreply", "backlog", "wait"]:
+for k in ["resp", "new", "d02", "w1", "w2", "book", "dnd", "oldreply", "backlog", "rev", "revlost", "wait"]:
     lines.append(f"## {T[k]} ({len(out[k])})")
     for r in out[k]:
         lines.append(f"- {r[3] if k not in ('book','dnd') else f'{r[0]} · {r[1]} · in “{r[2]}” · {r[3]}'}")
