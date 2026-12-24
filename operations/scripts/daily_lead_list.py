@@ -43,6 +43,8 @@ def texts(key, name, generic=False):
             "O1": f"Opener 1: \"Hi {n}, this is just [your name] from The Body Temple Spa. I saw you put your information to possibly receive {d['svc']}. May I know how I can help make your day better today? {d['oq']}\"",
             "O3": f"Opener 3: \"{n}? This is just [your name] from The Body Temple here in Athens. I saw you wanted {d['svc']} a little while ago. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {d['problem']}?\"",
             "R1": r1, "R2": r2}
+def no_texts(con):  # whole-contact DND, or SMS opted out by a STOP reply (GHL keeps that per channel, dnd stays False)
+    return bool(con.get("dnd")) or ((con.get("dndSettings") or {}).get("SMS") or {}).get("status") in ("active", "permanent")
 def say(t): return f"\n    > {t}"
 
 def get(path, v="2021-07-28"):
@@ -88,7 +90,7 @@ for pname, stage, key, o in rows:
     entered = ts(((o.get("stageTime") or {}).get("currentStage") or {}).get("enteredAt")) or ts(o.get("lastStageChangeAt"))
     con = get(f"/contacts/{cid}").get("contact", {})
     created = min(filter(None, [ts(o["createdAt"]), ts(con.get("dateAdded"))]))  # a card added later keeps the lead's real date
-    if con.get("dnd"): out["dnd"].append((name, pname, stage, "Opted out (DND) → move to Lost & Can't Contact")); continue
+    if no_texts(con): out["dnd"].append((name, pname, stage, "Opted out (DND) → move to Lost & Can't Contact")); continue
     appts = get(f"/contacts/{cid}/appointments", "2021-04-15").get("events", [])
     future = [a for a in appts if a.get("appointmentStatus") not in ("cancelled", "noshow", "invalid")
               and ts(a["startTime"].replace(" ", "T") + ("" if "+" in a["startTime"] or "Z" in a["startTime"] else "-05:00")) > now]
@@ -104,8 +106,9 @@ for pname, stage, key, o in rows:
             if "ACTIVITY" in mt: continue
             t = ts(msg["dateAdded"])
             body = (msg.get("body") or "").lower()
-            if msg.get("direction") == "inbound" and any(w in body for w in OPTOUT): opted = True
-            if msg.get("direction") == "inbound" and body.startswith("hello! i filled out your form"): continue  # FB lead-form auto message, not a reply
+            if msg.get("direction") == "inbound" and (any(w in body for w in OPTOUT) or body.strip(" .!") == "stop"): opted = True
+            if msg.get("direction") == "inbound" and body.startswith("hello! i filled out your form"): continue
+            if msg.get("direction") == "inbound" and body.startswith(("liked “", "loved “", "liked \"", "loved \"", "emphasized “", "laughed at “")): continue  # tapback reaction, not a reply  # FB lead-form auto message, not a reply
             if msg.get("direction") == "inbound": last_in = max(filter(None, [last_in, t]))
             elif msg.get("direction") == "outbound" and ("FACEBOOK" in mt or "INSTAGRAM" in mt) \
                     and "our team will contact you" not in body:  # personal Messenger/IG replies (sent from Meta, no GHL user)
@@ -165,7 +168,7 @@ for pname, stage, key, o in nrows:
     cid = o["contactId"]; c = o.get("contact") or {}; name = c.get("name") or o["name"]
     if "test" in name.lower() or cid in TEAM_CONTACTS: continue
     con = get(f"/contacts/{cid}").get("contact", {})
-    if con.get("dnd") or not (c.get("phone") or con.get("phone")): continue  # can't text without a phone
+    if no_texts(con) or not (c.get("phone") or con.get("phone")): continue  # can't text without a phone
     convs = get(f"/conversations/search?locationId={L}&contactId={cid}", "2021-04-15").get("conversations", [])
     last_text = last_in = r1 = r2 = None
     for cv in convs[:2]:
