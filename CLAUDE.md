@@ -347,7 +347,8 @@ business facts in this file.
   Value line (approved Dec 23): after the consultation the team may say every session includes functional health recommendations,
   and a Functional Health Coaching session alone is $185 in GHL (first time $92.50). Women's plan session = vaginal steam + warm
   abdominal ("womb") massage + nervous system regulation + functional health recommendations, all included (Lalita likes it).
-- Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15. Email sent to Georgina
+- Membership pause (Dec 22, 2026): a member asked to pause all of January; Georgina paused it until Jan 15.
+  UPDATE Dec 24: the member asked to pause all of January; Georgina extended the pause through Jan 31 and will check in near the end of January. Email sent to Georgina
   Dec 22 to tell the client, ask if Jan 15 works, and offer to extend the pause (e.g. the whole month).
 - Couples booking 12/22 (tracker row 438): the $75 deposit was charged on top of the full price. Email sent to Georgina Dec 22 to
   double-check, refund the $75 and call/email the client (DND on texts). Once refunded, note it in col T (M stays $290).
@@ -359,6 +360,8 @@ business facts in this file.
 - PAYROLL TIMING RULE (Lalita, Dec 22, 2026): a therapist is paid for an appointment on the day it was DONE, not the day it was
   booked. Col A = lead/booking date, col D = appointment date; payroll keys off D, so always put the real appointment date in D
   (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
+- Future bookings with NO deposit (not charged yet) also keep N blank until done, e.g. ClassPass reservations and repeat
+  bookings (applied Dec 24). Deposit bookings keep the therapist in N.
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
   left blank, so it isn't on payroll until it's done/charged (Lalita, Dec 23, 2026).
