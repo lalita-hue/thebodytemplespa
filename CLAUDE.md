@@ -279,6 +279,9 @@ business facts in this file.
   proposed: move to No Response – Nurture (no texts), revives pick them up later. 30 contacts replied STOP (GHL sets SMS DND per
   channel, contact dnd stays false) → proposed: Lost & Can't Contact. Michelle Gordon (facial, microchanneling) said she'll revisit
   in January → check in early January. Script fixed: per-channel SMS DND, bare "stop", tapback reactions ("Liked …") aren't replies.
+  DONE Dec 26 (Lalita OK): the 30 STOP contacts moved to Lost & Can't Contact. The 179 (182 on Dec 26) DO enter the revive cycle
+  (Lalita asked): Nurture + "revive" tag, then Revive 1 / Revive 2 in Georgina's daily batches (pending her OK to move them).
+  daily_lead_list.py now also writes a .json next to the .md with each entry's opportunity/pipeline/contact ids.
 - REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
   "No Response – Nurture" (month cycle). One revive text, sent in small daily batches (~15/day) so Georgina can answer replies the
   same day; tag "revive" on cards waiting for it. Reply → Responded but Needs Follow Up; no reply in 7 days → stays in Nurture

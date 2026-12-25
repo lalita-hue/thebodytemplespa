@@ -79,11 +79,15 @@ for p in pipes:
         if not m.get("nextPage"): break
         after = f"&startAfter={m['startAfter']}&startAfterId={m['startAfterId']}"
 
-out = {k: [] for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog", "rev", "revlost"]}
+CUR = {}
+class Bucket(list):  # remembers which card each entry is about, for the JSON dump
+    def append(self, item): super().append(tuple(item) + (CUR.get("id"), CUR.get("pid"), CUR.get("cid")))
+out = {k: Bucket() for k in ["book", "new", "resp", "d02", "w1", "w2", "dnd", "wait", "oldreply", "backlog", "rev", "revlost"]}
 OPTOUT = ["remove me", "stop texting", "unsubscribe", "take me off", "stop messaging", "do not contact", "don't contact"]
 TEAM_CONTACTS = {"W8A9dHjwVHorYDOFnnKB"}  # "Adriana Sanchez Loyer" = Lalita's own test contact
 OLD = 14  # days: anything quiet longer than this is backlog, not today's work
 for pname, stage, key, o in rows:
+    CUR.update(id=o["id"], pid=o["pipelineId"], cid=o["contactId"])
     cid = o["contactId"]; c = o.get("contact") or {}
     name = c.get("name") or o["name"]; svc = SERVICE[pname]; TX = texts(SKEY[pname], name)
     if "test" in name.lower() or name.lower().startswith("russel cabudbud") or cid in TEAM_CONTACTS: continue  # team tests
@@ -164,6 +168,7 @@ for pname, stage, key, o in rows:
 # Detected from our own message text, so nothing extra to tag. Oldest first, max REVIVE_PER_DAY a day.
 nrows.sort(key=lambda r: r[3].get("lastStageChangeAt") or r[3]["createdAt"])
 for pname, stage, key, o in nrows:
+    CUR.update(id=o["id"], pid=o["pipelineId"], cid=o["contactId"])
     if len(out["rev"]) >= REVIVE_PER_DAY: break
     cid = o["contactId"]; c = o.get("contact") or {}; name = c.get("name") or o["name"]
     if "test" in name.lower() or cid in TEAM_CONTACTS: continue
@@ -205,5 +210,8 @@ for k in ["resp", "new", "d02", "w1", "w2", "book", "dnd", "oldreply", "backlog"
         lines.append(f"- {r[3] if k not in ('book','dnd') else f'{r[0]} · {r[1]} · in “{r[2]}” · {r[3]}'}")
     lines.append("")
 text = "\n".join(lines)
+import json as _json
+_json.dump({k: [list(r) for r in v] for k, v in out.items()},
+           open((sys.argv[1] if len(sys.argv) > 1 else "daily_lead_list.md").rsplit(".", 1)[0] + ".json", "w"))
 open(sys.argv[1] if len(sys.argv) > 1 else "daily_lead_list.md", "w").write(text)
 print({k: len(v) for k, v in out.items()}, "cards:", len(rows))
