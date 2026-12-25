@@ -30,7 +30,7 @@ S={
  oq="Are you wanting shaping, lamination, or a tint?",a3="Are you still looking for brow services?",
  pq="is there something specific you're looking for? Shaping, lamination, or tint?",
  back="It's been a little while since your last brow appointment, so they're probably starting to lose their shape. Would it be helpful if I save you a spot this week or next, to keep them defined and beautiful?"),
-"pmu":dict(wf="defined brows and/or lips",dq="May I know if you're wanting brows, lips, or both?",label="Permanent makeup",svc="permanent makeup",short="permanent makeup appointment",b1="[brows/lips] appointment",problem="enhance your natural beauty with defined brows and/or lips",
+"pmu":dict(fa="a lash lift",wf="defined brows and/or lips",dq="May I know if you're wanting brows, lips, or both?",label="Permanent makeup",svc="permanent makeup",short="permanent makeup appointment",b1="[brows/lips] appointment",problem="enhance your natural beauty with defined brows and/or lips",
  oq="Are you wanting brows, lips, or both?",a3="Are you still looking for permanent makeup?",
  pq="is there something specific you're looking for? Brows, lips, or both?",
  back="It's been about 6 weeks since your [brows/lips] with [therapist], and I want to make sure your healing is going well. Could you send me a picture, just so we can see where you're at? 💛",

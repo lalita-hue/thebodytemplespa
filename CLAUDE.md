@@ -284,7 +284,7 @@ business facts in this file.
   massage = hot stones, hand or foot hydration, or LED mask; lymphatic = infrared sauna blanket, anti-inflammatory oil, or hand/foot
   hydration; post-op = anti-inflammatory oil or hand/foot hydration (NO infrared sauna); facials = LED mask; waxing = brow wax or brow tint;
   lash = brow tint; brow = brow tint (lash tint if already getting the brow tint); body contouring = infrared sauna blanket or LED mask;
-  permanent makeup and treatment plans = NO offer.
+  permanent makeup = a lash lift (Lalita changed it, Dec 25); treatment plans = NO offer. Post-op no-sauna rule confirmed by Lalita (Dec 25).
   TEAM GUIDE UPDATED Dec 25 (Lalita asked to save these responses in the HTML): Scripts by service has a new stage "Stage 7 · No Response –
   Nurture · Revives" (Revive 1, "couldn't fit you" revive, Revive 2, then the moves); Stage 3 starts with "read the whole conversation first"
   + "They ask a direct question about the service" (one-line answer, then the desire question, services.py field dz; lash dz = Lalita's
