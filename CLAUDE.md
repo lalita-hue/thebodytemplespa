@@ -280,7 +280,11 @@ business facts in this file.
   spots): "Hi [Name], this is [your name] from The Body Temple Spa here in Athens. I know you wanted [service], and we couldn't fit you
   in on the day you wanted. I'm sorry about that! This week we're offering 10% off plus a free add-on with your [service] if you'd like
   to try us out. You can use it if you schedule this week, even if your appointment is for another day. Would you like to give us a try?"
-  (10% off, NOT 3%; which add-on per service still to decide.)
+  (10% off, NOT 3%.) FREE ADD-ON PER SERVICE (Lalita, Dec 25; fixed per service, the text lists the options in brackets; services.py field fa):
+  massage = hot stones, hand or foot hydration, or LED mask; lymphatic = infrared sauna blanket, anti-inflammatory oil, or hand/foot
+  hydration; post-op = anti-inflammatory oil or hand/foot hydration (NO infrared sauna); facials = LED mask; waxing = brow wax or brow tint;
+  lash = brow tint; brow = brow tint (lash tint if already getting the brow tint); body contouring = infrared sauna blanket or LED mask;
+  permanent makeup and treatment plans = NO offer.
   TEAM GUIDE UPDATED Dec 25 (Lalita asked to save these responses in the HTML): Scripts by service has a new stage "Stage 7 · No Response –
   Nurture · Revives" (Revive 1, "couldn't fit you" revive, Revive 2, then the moves); Stage 3 starts with "read the whole conversation first"
   + "They ask a direct question about the service" (one-line answer, then the desire question, services.py field dz; lash dz = Lalita's
