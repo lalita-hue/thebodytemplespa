@@ -286,7 +286,10 @@ business facts in this file.
   lash = brow tint; brow = brow tint (lash tint if already getting the brow tint); body contouring = infrared sauna blanket or LED mask;
   "NOT THE RIGHT TIME" REVIVE (Lalita, Dec 25): for leads who said they decided to wait / not now (e.g. Shanice L., Brazilian + underarm
   wax, got prices 9/15 and said "I've decided to wait"): the same 10% off + free add-on this week offer, "if you want to give us a try".
-  Draft text pending Lalita's OK; she is NOT a Lost lead.
+  APPROVED Dec 25: "Hi [Name], this is [your name] from The Body Temple Spa here in Athens. A while ago you reached out to us about [service],
+  and you decided to wait. I totally understand! This week we're offering 10% off plus a free add-on ([add-ons]) with your [service], if you'd
+  like to give us a try. You can use it if you schedule this week, even if your appointment is for another day. Would you like to give us a
+  try?" In the team guide's Revives stage. Not a Lost lead.
   permanent makeup = a lash lift (Lalita changed it, Dec 25); treatment plans = NO offer. Post-op no-sauna rule confirmed by Lalita (Dec 25).
   TEAM GUIDE UPDATED Dec 25 (Lalita asked to save these responses in the HTML): Scripts by service has a new stage "Stage 7 · No Response –
   Nurture · Revives" (Revive 1, "couldn't fit you" revive, Revive 2, then the moves); Stage 3 starts with "read the whole conversation first"
