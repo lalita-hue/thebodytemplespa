@@ -302,6 +302,10 @@ business facts in this file.
   in January → check in early January. Script fixed: per-channel SMS DND, bare "stop", tapback reactions ("Liked …") aren't replies.
   DONE Dec 25 (Lalita OK): the 30 STOP contacts moved to Lost & Can't Contact. The 179 (182 on Dec 25) DO enter the revive cycle
   (Lalita asked): Nurture + "revive" tag, then Revive 1 / Revive 2 in Georgina's daily batches (pending her OK to move them).
+  DONE Dec 25 (Lalita OK): 83 never-replied backlog leads with 2+ personal follow-ups → No Response – Nurture + "revive" tag (Revive 1 in
+  Georgina's batches). The 2 refunded leads (Travis D., Aaliyah R.) → Nurture. STILL TO REVIEW (Lalita, tomorrow): 12 never-replied leads with
+  only 1 personal text (2 from Nov 28 could get F2 first), ~45 replied + followed up 2+ times (check each last question was answered),
+  9 one-follow-up, 4 dropped, 3 couldn't fit, 11 past clients, 2 not-interested → Lost (not yet approved), Shanice L. → "not the right time" revive.
   daily_lead_list.py now also writes a .json next to the .md with each entry's opportunity/pipeline/contact ids.
 - REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
   "No Response – Nurture" (month cycle). One revive text, sent in small daily batches (~15/day) so Georgina can answer replies the
