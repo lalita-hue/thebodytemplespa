@@ -190,6 +190,12 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - Suggested GHL automations (built in dashboard): reply → move to "Responded – Needs follow-up"; 14 days no reply →
   Nurture + Kit; new call/text contacts → New Lead card.
 
+## Objections tab (next, Lalita Dec 25, 2026)
+
+- Add an **Objections** tab to the BTS team guide from Alex Hormozi's objection "loops" (training "Building High-Performing
+  Sales Teams"). Transcript + plan: `operations/sales-training/` (`objections-tab-plan.md` has his method and our decisions).
+  Not built yet; Lalita reviews before it goes to Georgina / GHL. Network: app.notta.ai and 4 notta.io hosts were allowed (Dec 25).
+
 ## Sending emails / messages: ALWAYS get approval first
 
 - **Don't send (or offer to send) any email unless Lalita says "send email" (Lalita, Dec 22, 2026).** Don't suggest extra
