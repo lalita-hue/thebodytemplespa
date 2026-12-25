@@ -51,7 +51,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
   Sheets and Gmail access. Her daily workflow: `operations/georgina-daily-workflow.md`.
-  Follow-up lessons (mistakes found + what to do instead, Lalita asked Dec 25): `operations/follow-up-lessons.md` (Drive copy: Google Doc 1n7mkuwD-_mpl-0I2ikbCN53Uc10RxV771kaKtd-r3fg, same folder as the workflow doc). Add to it
+  Follow-up lessons (mistakes found + what to do instead, Lalita asked Dec 25): `operations/follow-up-lessons.md` (Drive copy, current: Google Doc 1w3P-DN8JqDwwrbeljVnzl-xUW4KutntSf33TsRG_U8U "Follow-up Lessons for Georgina (updated Dec 25, 2026)", same folder as the workflow doc; the older copy 1n7mkuwD-_mpl-0I2ikbCN53Uc10RxV771kaKtd-r3fg is out of date). Add to it
   whenever we find a new one. Rule: read the whole conversation before every follow-up and answer what the client last asked.
   Google Drive copy (Dec 24): Google Doc "Georgina's Daily Workflow with Claude" (ID 1CP35UaGltwmsTP5_2lm4iizpcyrP64OjIfc1SNDU5lA)
   in Drive folder Sales & Communication Scripts > BTS Costumer Care - Scripts. Update it when the workflow changes.
