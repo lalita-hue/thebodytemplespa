@@ -281,6 +281,10 @@ business facts in this file.
   in on the day you wanted. I'm sorry about that! This week we're offering 10% off plus a free add-on with your [service] if you'd like
   to try us out. You can use it if you schedule this week, even if your appointment is for another day. Would you like to give us a try?"
   (10% off, NOT 3%; which add-on per service still to decide.)
+  TEAM GUIDE UPDATED Dec 25 (Lalita asked to save these responses in the HTML): Scripts by service has a new stage "Stage 7 · No Response –
+  Nurture · Revives" (Revive 1, "couldn't fit you" revive, Revive 2, then the moves); Stage 3 starts with "read the whole conversation first"
+  + "They ask a direct question about the service" (one-line answer, then the desire question, services.py field dz; lash dz = Lalita's
+  words). Call Guide objection "They ask a direct question about the service". GHL single file rebuilt.
 - PIPELINE CLEANUP PENDING (Dec 24, 2026; Lalita: continue tomorrow, nothing moved yet): daily_lead_list found 179 backlog cards
   (still in New Lead / Didn't Respond / Responded / 1 Week but quiet 2+ weeks; Georgina did follow up, cards were never moved) →
   proposed: move to No Response – Nurture (no texts), revives pick them up later. 30 contacts replied STOP (GHL sets SMS DND per

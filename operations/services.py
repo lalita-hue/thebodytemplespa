@@ -22,7 +22,7 @@ S={
  oq="Are you wanting something for smooth, hair-free skin?",a3="Are you still looking for a wax to help with smooth, hair-free skin?",
  pq="what area of your body are you wanting to get waxed?",
  back="It's been a little while since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?"),
-"lash":dict(wf="lifted, beautiful lashes",dq="May I know if you're wanting just the lash lift, or the lift with a tint?",label="Lash",svc="a lash lift",short="lash lift",problem="have lifted, beautiful lashes and wake up ready",
+"lash":dict(dz="are you looking more to lengthen your lashes, to curl them, to make them darker, or all of it?",wf="lifted, beautiful lashes",dq="May I know if you're wanting just the lash lift, or the lift with a tint?",label="Lash",svc="a lash lift",short="lash lift",problem="have lifted, beautiful lashes and wake up ready",
  oq="Are you wanting a lash lift, a lash tint, or both?",a3="Are you still looking for a lash lift?",
  pq="is there something specific you're looking for? A lash lift, a lash tint, or both?",
  back="It's been about 6 weeks since your last lash lift, so they're probably starting to come down. Would it be helpful if I save you a spot this week or next, to keep them lifted and beautiful?"),

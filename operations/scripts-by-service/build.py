@@ -22,6 +22,8 @@ def steps(s):
   ("Day 2 · text A3",None,f"Hi [Name], just making sure that we are able to help best. {T(d['a3'])}"),
   ("Then","No answer → move to No Reply – 1 Week Follow Up.",None)]),
  ("Stage 3 · Responded but Needs Follow Up","Answer the same day",[
+  ("Before every answer or follow-up","Read the whole conversation first. Answer what they last asked, about the service they want. Did we promise something (pictures, prices, a time)? Do it first.",None),
+  ("They ask a direct question about the service","Answer it in ONE line (don't explain the whole service), then go back to what they want:",f"Yes, [answer their question]! Just to make sure I help you in the best way… {T(d.get('dz') or d['oq'])}"),
   ("\"How much is it?\"",None,(T(d["price"]) if d.get("price") else f"Yes, absolutely, I can share prices! We have a lot of different options, so just so I can help best… {T(d['pq'])}")),
   *([("If they still ask the price","Don't quote plan prices. Say:",PLANPRICE),("What we offer · after they tell you",None,T(d["offer"]))] if d.get("plan") else [("After they tell you","Share the options that fit (see the Call Guide menu), then always end with:","May I know which one will work better for you?")]),
   ("They ask the price of a one-price service (like dermaplaning)","Give the price right away, then ask (a service with different lengths or options, like lymphatic, uses the answer above):","It's [price]. And just so I can make sure it's the right one for you… may I know what's going on that made you want [service]?"),
@@ -41,6 +43,12 @@ def steps(s):
   ("Day 12–14 · final voicemail",None,f"Hi [Name], just [your name] from The Body Temple again. I tried to reach you a few times about your {T(svc2)} and didn't hear back. My question is, how would you like to go from here? I'll be at the front for a little bit today."),
   ("Day 12–14 · F2 text",None,f"Hi [Name], I tried to reach you a few times about your {T(svc2)} but didn't hear back from you… How would you like to go from here? 💛"),
   ("Then","No answer → move to No Response – Nurture. The emails take over.",None)]),
+ ("Stage 7 · No Response – Nurture · Revives","The card stays in Nurture (emails). Two revive texts max, timed from the last text we sent.",[
+  ("Before you text","Read the whole conversation. If they asked something we never answered, answer that instead of the revive text.",None),
+  ("Revive 1 · 1 month after the last text",None,f"Hi [Name], this is just [your name] from The Body Temple here in Athens. A while ago you reached out to us about {T(svc)}. I don't want to assume anything… have you found what you were looking for, or are you still looking for help to {T(prob)}?"),
+  ("Revive 1 · we couldn't fit them on the day they wanted",None,f"Hi [Name], this is [your name] from The Body Temple Spa here in Athens. I know you wanted {T(svc)}, and we couldn't fit you in on the day you wanted. I'm sorry about that! This week we're offering 10% off plus a free add-on with your {T(svc2)} if you'd like to try us out. You can use it if you schedule this week, even if your appointment is for another day. Would you like to give us a try?"),
+  ("Revive 2 · 3 months after Revive 1",None,f"Hi [Name], this is [your name] from The Body Temple Spa here in Athens. I know we haven't been able to connect. You reached out to us for {T(svc)}, and we haven't heard back from you. Are you still wanting help, or should I close your file now?"),
+  ("Then","They reply → move to Responded but Needs Follow Up. They say close it, or no reply to Revive 2 within 24 hours → Lost & Can't Contact. After Revive 2: emails only.",None)]),
  ("Clients coming back","Been here before, haven't rebooked",[
   ("Text · 6 weeks after the first session (healing check)" if "photo" in d else ("Text · did one session, no plan" if d.get("plan") else "Text"),None,f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['back'])}"),
  ]+([("Text · finished the treatment plan","A check-in only, to start a conversation. No booking offer.",f"Hi [Name], good morning! This is just [your name] from The Body Temple, here in Athens. {T(d['backplan'])}")] if d.get("plan") else [])+[
