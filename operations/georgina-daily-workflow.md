@@ -4,6 +4,7 @@ Georgina works in a Claude session on the spa account (same GHL and tracker acce
 Georgina calls, sends the texts from GHL herself, and confirms before Claude changes anything.
 
 Scripts and objections: the BTS team guide (Call Guide + Scripts by service).
+Before EVERY follow-up, read the whole conversation (see the Follow-up lessons doc): answer what they last asked, about the service they want.
 Texts go out 9 AM – 8 PM, max 1 text a day per person.
 
 ---

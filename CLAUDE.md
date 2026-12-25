@@ -51,6 +51,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
   Sheets and Gmail access. Her daily workflow: `operations/georgina-daily-workflow.md`.
+  Follow-up lessons (mistakes found + what to do instead, Lalita asked Dec 25): `operations/follow-up-lessons.md` (Drive copy: Google Doc 1n7mkuwD-_mpl-0I2ikbCN53Uc10RxV771kaKtd-r3fg, same folder as the workflow doc). Add to it
+  whenever we find a new one. Rule: read the whole conversation before every follow-up and answer what the client last asked.
   Google Drive copy (Dec 24): Google Doc "Georgina's Daily Workflow with Claude" (ID 1CP35UaGltwmsTP5_2lm4iizpcyrP64OjIfc1SNDU5lA)
   in Drive folder Sales & Communication Scripts > BTS Costumer Care - Scripts. Update it when the workflow changes.
   GEORGINA MAY APPROVE (Lalita, Dec 24, 2026): in her sessions, Georgina can approve GHL card moves, tags, and column L
@@ -279,7 +281,7 @@ business facts in this file.
   proposed: move to No Response – Nurture (no texts), revives pick them up later. 30 contacts replied STOP (GHL sets SMS DND per
   channel, contact dnd stays false) → proposed: Lost & Can't Contact. Michelle Gordon (facial, microchanneling) said she'll revisit
   in January → check in early January. Script fixed: per-channel SMS DND, bare "stop", tapback reactions ("Liked …") aren't replies.
-  DONE Dec 26 (Lalita OK): the 30 STOP contacts moved to Lost & Can't Contact. The 179 (182 on Dec 26) DO enter the revive cycle
+  DONE Dec 25 (Lalita OK): the 30 STOP contacts moved to Lost & Can't Contact. The 179 (182 on Dec 25) DO enter the revive cycle
   (Lalita asked): Nurture + "revive" tag, then Revive 1 / Revive 2 in Georgina's daily batches (pending her OK to move them).
   daily_lead_list.py now also writes a .json next to the .md with each entry's opportunity/pipeline/contact ids.
 - REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
