@@ -276,6 +276,11 @@ business facts in this file.
   I close your file now?" (ends differently from F2, which already uses "How would you like to go from here?"). "Close it" → Lost.
   No reply to Revive 2 within 24 hours → move to Lost & Can't Contact (Lalita, Dec 24).
   Revive 1 text approved as proposed (Dec 24).
+  "WE COULDN'T FIT YOU" REVIVE (Lalita, Dec 25): for leads we couldn't book on the day they wanted (e.g. fully booked, no weekend
+  spots): "Hi [Name], this is [your name] from The Body Temple Spa here in Athens. I know you wanted [service], and we couldn't fit you
+  in on the day you wanted. I'm sorry about that! This week we're offering 10% off plus a free add-on with your [service] if you'd like
+  to try us out. You can use it if you schedule this week, even if your appointment is for another day. Would you like to give us a try?"
+  (10% off, NOT 3%; which add-on per service still to decide.)
 - PIPELINE CLEANUP PENDING (Dec 24, 2026; Lalita: continue tomorrow, nothing moved yet): daily_lead_list found 179 backlog cards
   (still in New Lead / Didn't Respond / Responded / 1 Week but quiet 2+ weeks; Georgina did follow up, cards were never moved) →
   proposed: move to No Response – Nurture (no texts), revives pick them up later. 30 contacts replied STOP (GHL sets SMS DND per
