@@ -34,7 +34,8 @@ Georgina can ask Claude: **"Read [Name]'s conversation and tell me what to send.
 - **Lexi H. (Korean lash lift):** asked a direct question: *"does the Korean lift include a tint as well in the $125?"* We sent a
   long explanation of the whole service instead of answering it. Then there was no follow-up at all.
 - **Do instead:** answer the question in one line, then ask about their desire or problem to guide them to booking:
-  > "Yes, it does include the tint as well! May I know if you're looking more to lengthen your lashes, or to curl them and make them darker?"
+  > "Yes, it does include the tint as well! Just to make sure I help you in the best way… are you looking more to lengthen your
+  > lashes, to curl them, to make them darker, or all of it?" (Lalita's wording, Dec 25)
   Once they tell you what they want, recommend the service for that and ask for the day and time.
 - If they don't answer: B1 nudge the next day, then follow the cycle (1-week call, 2-week text). Don't drop a lead after one answer.
   Others dropped like this: a microdermabrasion lead who asked "availability today?", a facial lead who asked for "Oct 19 or 20".
