@@ -306,6 +306,8 @@ business facts in this file.
   Georgina's batches). The 2 refunded leads (Travis D., Aaliyah R.) → Nurture. STILL TO REVIEW (Lalita, tomorrow): 12 never-replied leads with
   only 1 personal text (2 from Nov 28 could get F2 first), ~45 replied + followed up 2+ times (check each last question was answered),
   9 one-follow-up, 4 dropped, 3 couldn't fit, 11 past clients, 2 not-interested → Lost (not yet approved), Shanice L. → "not the right time" revive.
+  LEAD LISTS FOR GEORGINA (Lalita, Dec 25): always show each person's FULL name with a link to their GHL contact
+  (https://app.gohighlevel.com/v2/location/oz27FgTyetnlFEnG2O11/contacts/detail/<contactId>); no initials. daily_lead_list.py now adds the link.
   daily_lead_list.py now also writes a .json next to the .md with each entry's opportunity/pipeline/contact ids.
 - REVIVE STEP (Lalita, Dec 24, 2026): comes AFTER the 2-week follow-up, about ONE MONTH after the card was moved to
   "No Response – Nurture" (month cycle). One revive text, sent in small daily batches (~15/day) so Georgina can answer replies the

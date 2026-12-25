@@ -207,7 +207,10 @@ lines = [f"# Daily lead list – {today}", "", "Texts and scripts: see the follo
 for k in ["resp", "new", "d02", "w1", "w2", "book", "dnd", "oldreply", "backlog", "rev", "revlost", "wait"]:
     lines.append(f"## {T[k]} ({len(out[k])})")
     for r in out[k]:
-        lines.append(f"- {r[3] if k not in ('book','dnd') else f'{r[0]} · {r[1]} · in “{r[2]}” · {r[3]}'}")
+        link = f"[open in GHL](https://app.gohighlevel.com/v2/location/oz27FgTyetnlFEnG2O11/contacts/detail/{r[-1]})" if r[-1] else ""
+        body = r[3] if k not in ('book','dnd') else f'{r[0]} · {r[1]} · in “{r[2]}” · {r[3]}'
+        if k not in ('book','dnd') and body.startswith(r[0]): body = f"**{r[0]}**" + body[len(r[0]):]
+        lines.append(f"- {body} · {link}" if "\n" not in body else f"- {body.split(chr(10),1)[0]} · {link}\n{body.split(chr(10),1)[1]}")
     lines.append("")
 text = "\n".join(lines)
 import json as _json
