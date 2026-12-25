@@ -30,11 +30,14 @@ Georgina can ask Claude: **"Read [Name]'s conversation and tell me what to send.
 - **Do instead:** answer the real worry. Send results we're allowed to share (client-approved before/afters, reviews, a short
   video) and say how a peel helps dark spots. Then ask the booking question.
 
-### 3. Don't drop a lead after one answer
-- **Lexi H. (Korean lash lift):** asked about availability next week and whether the tint was included. We answered the same day
-  and asked for a day and time. There was no follow-up after that.
-- **Do instead:** if they don't answer, the next day send the B1 nudge, then follow the cycle (1-week call, 2-week text).
-  Others like this: a microdermabrasion lead who asked "availability today?", a facial lead who asked for "Oct 19 or 20".
+### 3. Answer the exact question, then go back to their desire (Lalita, Dec 25)
+- **Lexi H. (Korean lash lift):** asked a direct question: *"does the Korean lift include a tint as well in the $125?"* We sent a
+  long explanation of the whole service instead of answering it. Then there was no follow-up at all.
+- **Do instead:** answer the question in one line, then ask about their desire or problem to guide them to booking:
+  > "Yes, it does include the tint as well! May I know if you're looking more to lengthen your lashes, or to curl them and make them darker?"
+  Once they tell you what they want, recommend the service for that and ask for the day and time.
+- If they don't answer: B1 nudge the next day, then follow the cycle (1-week call, 2-week text). Don't drop a lead after one answer.
+  Others dropped like this: a microdermabrasion lead who asked "availability today?", a facial lead who asked for "Oct 19 or 20".
 
 ### 4. When we couldn't give them the time they wanted, make it right
 - **Christina P. (Brazilian wax):** wanted the next morning; we were fully booked. We offered other days. The later
