@@ -411,6 +411,9 @@ business facts in this file.
   Deep Recovery Anti-inflammatory price ($117 or $99, row 530 P blank); who the massage intake 12/25 7:15 PM with no appointment belongs to;
   whether the 12/26 9 AM row should carry the intake-form name. STOP replies to the Christmas text: open spa cards go to Lost & Can't Contact
   (Lalita, Dec 25); payment-workflow cards (won) are left as they are.
+- Dec 20–Jan 2 cycle checked against the GHL calendar through Dec 25 (Lalita asked, Dec 25): all done visits match the Payslip.
+  GHL statuses are mostly left "confirmed" (the team rarely marks "showed"). Check the 12/26 calendar against the sheet on the 12/26 run
+  (one therapist differs, and a few bookings aren't on the sheet yet).
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
