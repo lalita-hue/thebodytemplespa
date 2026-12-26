@@ -1,0 +1,245 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.bts{display:grid;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.bts h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.bts .lede{color:var(--color-fg-muted);margin:4px 0 0;font-size:var(--cds-font-size-body)}
+.bts h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.bts .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-sm)}
+.bts .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.bts .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.bts .tile .lab{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.bts .tile .num{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.2;margin-top:4px}
+.bts .tile .note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.bts .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--cds-gap-lg)}
+.bts .chart{position:relative;min-height:260px}
+.bts .chart svg{display:block;width:100%}
+.bts .chart text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.bts .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 10px;font-size:var(--cds-font-size-caption);color:var(--color-fg);white-space:nowrap}
+.bts .legend{display:flex;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-xs)}
+.bts .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.bts .tw{overflow-x:auto}
+.bts table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.bts th,.bts td{padding:6px 8px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.bts th:first-child,.bts td:first-child{text-align:left;white-space:normal}
+.bts th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.bts .bad{color:var(--color-bad)}.bts .ok{color:var(--color-ok)}
+.bts details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+</style>
+
+<div class="bts">
+<header id="top">
+<h1>The Body Temple Spa · December numbers</h1>
+<p class="lede" id="takeaway"><span data-draw="takeaway">—</span></p>
+</header>
+
+<section class="tiles" id="kpi-tiles">
+<div class="card tile" id="tile-leads" data-embeddable><div class="lab">New leads</div><div class="num" data-draw="kLeads" data-source="kpis" data-field="leads" data-row="0" data-fetchpriority="high">—</div><div class="note">December 1 to today</div></div>
+<div class="card tile" id="tile-booked" data-embeddable><div class="lab">Leads who booked</div><div class="num" data-draw="kBooked" data-source="kpis" data-field="booked" data-row="0">—</div><div class="note">Cancelled not counted</div></div>
+<div class="card tile" id="tile-rate" data-embeddable><div class="lab">Booking rate</div><div class="num" data-draw="kRate" data-source="kpis" data-field="rate" data-row="0">—</div><div class="note">Booked ÷ leads</div></div>
+<div class="card tile" id="tile-rev" data-embeddable><div class="lab">Revenue from booked leads</div><div class="num" data-draw="kRev" data-source="kpis" data-field="revenue" data-row="0">—</div><div class="note">Service + add-ons</div></div>
+<div class="card tile" id="tile-spend" data-embeddable><div class="lab">Ad spend</div><div class="num" data-draw="kSpend" data-source="kpis" data-field="spend" data-row="0">—</div><div class="note">From the Marketing ROI tab</div></div>
+<div class="card tile" id="tile-cpl" data-embeddable><div class="lab">Cost per paid lead</div><div class="num" data-draw="kCpl" data-source="kpis" data-field="cpl" data-row="0">—</div><div class="note">Ad spend ÷ Facebook + Google Ads leads</div></div>
+</section>
+
+<section class="card" id="daily" data-embeddable>
+<h2>Leads and bookings each day</h2>
+<p class="sub">By the day the lead came in</p>
+<div class="legend"><span><i style="background:var(--cds-chart-muted)"></i>Leads</span><span><i data-draw="swatch0"></i>Booked</span></div>
+<div class="chart" data-draw="dayChart" data-source="byDay"></div>
+</section>
+
+<div class="grid2">
+<section class="card" id="sources" data-embeddable>
+<h2>Where leads came from</h2>
+<p class="sub">Leads, and how many of them booked</p>
+<div class="legend"><span><i style="background:var(--cds-chart-muted)"></i>Leads</span><span><i data-draw="swatch1"></i>Booked</span></div>
+<div class="chart" data-draw="srcChart" data-source="bySource"></div>
+</section>
+<section class="card" id="services" data-embeddable>
+<h2>Revenue by service</h2>
+<p class="sub">From leads who booked</p>
+<div class="chart" data-draw="catChart" data-source="byCategory"></div>
+</section>
+</div>
+
+<div class="grid2">
+<section class="card" id="reasons" data-embeddable>
+<h2>Why leads didn't book</h2>
+<p class="sub">From the "If not booked – why?" column</p>
+<div class="chart" data-draw="whyChart" data-source="reasons"></div>
+</section>
+<section class="card" id="roi" data-embeddable>
+<h2>Ads: what each channel brought in</h2>
+<p class="sub">From the Marketing ROI tab</p>
+<div class="tw"><table data-source="roi" data-row-key="Channel / Offer">
+<thead><tr><th data-field="Channel / Offer">Channel</th><th data-field="Ad Spend">Spend</th><th data-field="Leads">Leads</th><th data-field="Booked / Bought">Booked</th><th data-field="Cost per Lead">Per lead</th><th data-field="Return on Ad Spend">Return</th></tr></thead>
+<tbody data-draw="roiRows"></tbody></table></div>
+</section>
+</div>
+
+<details id="notes"><summary>How these numbers are counted</summary>
+<p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up". Booked means "Booked?" is Yes and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai.</p>
+</details>
+</div>
+
+<script>
+function sheetRows({answer}){
+  const v=(answer&&answer.values)||[];
+  if(!v.length) throw new Error("The sheet returned no rows.");
+  const cols=v[0].map(c=>String(c).trim());
+  const rows=v.slice(1).filter(r=>r.some(c=>String(c).trim()!=="")).map(r=>Object.fromEntries(cols.map((c,i)=>[c,r[i]??""])));
+  return {columns:cols,rows};
+}
+dash.loader("leads",{description:"Turns the sheet's grid into rows, using the header row (Date, Client Type, …) as column names.",fn:sheetRows});
+dash.loader("roi",{description:"Turns the Marketing ROI grid into rows, using its header row as column names.",fn:sheetRows});
+
+window.btsMoney=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
+window.btsLead=r=>String(r["Date"]).trim()!==""&&String(r["Client Type"]).trim()!=="Repeat Sign-up";
+window.btsBooked=r=>String(r["Booked?"]).trim()==="Yes"&&String(r["Status (only if NOT done)"]).trim()!=="Cancelled";
+window.btsRev=r=>(btsMoney(r["Service Cost (auto)"])||btsMoney(r["Amount Collected"]))+btsMoney(r["Add-on $"]);
+
+dash.calc("kpis",{inputs:["leads","roi"],title:"Headline numbers",description:"Leads, bookings, booking rate and revenue from the December tab; ad spend from the Marketing ROI TOTAL row.",
+ fn:(leads,roi)=>{
+  const money=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
+  const L=leads.filter(r=>String(r["Date"]).trim()!==""&&String(r["Client Type"]).trim()!=="Repeat Sign-up");
+  const B=L.filter(r=>String(r["Booked?"]).trim()==="Yes"&&String(r["Status (only if NOT done)"]).trim()!=="Cancelled");
+  const rev=B.reduce((s,r)=>s+(money(r["Service Cost (auto)"])||money(r["Amount Collected"]))+money(r["Add-on $"]),0);
+  const tot=roi.find(r=>String(r["Channel / Offer"]).trim()==="TOTAL")||{};
+  const spend=money(tot["Ad Spend"]);
+  const paid=L.filter(r=>["Facebook","Google Ads"].includes(String(r["Source"]).trim())).length;
+  return [{leads:L.length,booked:B.length,rate:L.length?B.length/L.length:0,revenue:Math.round(rev*100)/100,spend,cpl:paid?Math.round(spend/paid*100)/100:0}];
+ }});
+
+dash.calc("byDay",{inputs:["leads"],title:"Leads and bookings per day",description:"Counts December leads and booked leads by lead date.",
+ fn:(leads)=>{
+  const m=new Map();
+  for(const r of leads){
+   const d=String(r["Date"]).trim(); if(!d||String(r["Client Type"]).trim()==="Repeat Sign-up") continue;
+   const p=d.split("/"); if(p.length<3) continue; const key=`${p[2]}-${p[0].padStart(2,"0")}-${p[1].padStart(2,"0")}`;
+   const o=m.get(key)||{day:key,leads:0,booked:0}; o.leads++;
+   if(String(r["Booked?"]).trim()==="Yes"&&String(r["Status (only if NOT done)"]).trim()!=="Cancelled") o.booked++;
+   m.set(key,o);
+  }
+  return [...m.values()].sort((a,b)=>a.day<b.day?-1:1);
+ }});
+
+dash.calc("bySource",{inputs:["leads"],title:"Leads by source",description:"December leads, bookings and booking rate grouped by Source (column F).",
+ fn:(leads)=>{
+  const m=new Map();
+  for(const r of leads){
+   if(String(r["Date"]).trim()===""||String(r["Client Type"]).trim()==="Repeat Sign-up") continue;
+   const s=String(r["Source"]).trim()||"No source";
+   const o=m.get(s)||{source:s,leads:0,booked:0}; o.leads++;
+   if(String(r["Booked?"]).trim()==="Yes"&&String(r["Status (only if NOT done)"]).trim()!=="Cancelled") o.booked++;
+   m.set(s,o);
+  }
+  return [...m.values()].map(o=>({...o,rate:o.leads?o.booked/o.leads:0})).sort((a,b)=>b.leads-a.leads);
+ }});
+
+dash.calc("byCategory",{inputs:["leads"],title:"Revenue by service",description:"Revenue (service cost or amount collected, plus add-ons) of booked December leads, grouped by Category (column H).",
+ fn:(leads)=>{
+  const money=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
+  const m=new Map();
+  for(const r of leads){
+   if(String(r["Date"]).trim()===""||String(r["Client Type"]).trim()==="Repeat Sign-up") continue;
+   if(!(String(r["Booked?"]).trim()==="Yes"&&String(r["Status (only if NOT done)"]).trim()!=="Cancelled")) continue;
+   const c=String(r["Category"]).trim()||"Not set";
+   const o=m.get(c)||{category:c,booked:0,revenue:0}; o.booked++;
+   o.revenue+= (money(r["Service Cost (auto)"])||money(r["Amount Collected"]))+money(r["Add-on $"]);
+   m.set(c,o);
+  }
+  return [...m.values()].map(o=>({...o,revenue:Math.round(o.revenue*100)/100})).filter(o=>o.revenue>0).sort((a,b)=>b.revenue-a.revenue);
+ }});
+
+dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:"Counts of the 'If Not Booked — Why?' column (L) for December leads who didn't book.",
+ fn:(leads)=>{
+  const m=new Map();
+  for(const r of leads){
+   if(String(r["Date"]).trim()===""||String(r["Client Type"]).trim()==="Repeat Sign-up") continue;
+   if(String(r["Booked?"]).trim()==="Yes") continue;
+   const w=String(r["If Not Booked — Why?"]).trim()||"Not filled in yet";
+   m.set(w,(m.get(w)||0)+1);
+  }
+  return [...m.entries()].map(([reason,count])=>({reason,count})).sort((a,b)=>b.count-a.count).slice(0,8);
+ }});
+</script>
+
+<script>
+const fmtN=d3.format(","), fmtPct=d3.format(".0%");
+const fmtUsd=v=>v>=10000?"$"+d3.format(".3~s")(v).replace("k","K"):"$"+d3.format(",.0f")(v);
+const kp=()=>{const k=dash.data("kpis");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
+const tile=(name,f)=>dash.draw(name,el=>{const k=kp();el.classList.toggle("dash-skeleton",dash.data("kpis").status==="loading");el.textContent=k?f(k):"—"});
+tile("kLeads",k=>fmtN(k.leads));tile("kBooked",k=>fmtN(k.booked));tile("kRate",k=>fmtPct(k.rate));
+tile("kRev",k=>fmtUsd(k.revenue));tile("kSpend",k=>fmtUsd(k.spend));tile("kCpl",k=>"$"+d3.format(",.2f")(k.cpl));
+dash.draw("swatch0",el=>{el.style.background=dash.colors[0]});
+dash.draw("swatch1",el=>{el.style.background=dash.colors[0]});
+
+dash.draw("takeaway",el=>{
+ const k=kp(),s=dash.data("bySource");
+ if(!k||s.status!=="ok"||!s.data.length){el.textContent="—";return}
+ const top=s.data[0];
+ const best=s.data.filter(r=>r.leads>=10).sort((a,b)=>b.rate-a.rate)[0];
+ el.textContent=`So far in December, ${fmtN(k.leads)} leads came in and ${fmtN(k.booked)} booked (${fmtPct(k.rate)}). Most leads came from ${top.source} (${fmtN(top.leads)})`+(best?`, and ${best.source} leads booked best (${fmtPct(best.rate)}).`:".");
+});
+
+function tipBox(el){let t=el.querySelector(".tip");if(!t){t=document.createElement("div");t.className="tip";t.hidden=true;el.appendChild(t)}return t}
+function placeTip(el,t,ev,html){t.hidden=false;t.textContent="";html.forEach((line,i)=>{const d=document.createElement("div");d.textContent=line;if(i===0)d.style.fontWeight="600";t.appendChild(d)});
+ const r=el.getBoundingClientRect();let x=ev.clientX-r.left+12,y=ev.clientY-r.top-10;if(x+t.offsetWidth>r.width)x=Math.max(0,x-t.offsetWidth-24);t.style.left=x+"px";t.style.top=y+"px"}
+function failMsg(el,st,what){el.textContent=st==="error"?`${what} didn't load.`:"—"}
+
+dash.draw("dayChart",el=>{
+ const d=dash.data("byDay");el.classList.toggle("dash-skeleton",d.status==="loading");
+ if(d.status!=="ok"||!d.data.length){failMsg(el,d.status,"This chart");return}
+ const rows=d.data.map(r=>({...r,date:new Date(r.day+"T12:00:00Z")}));
+ const W=el.clientWidth||600,H=260,m={t:10,r:8,b:28,l:30};
+ el.querySelector("svg")?.remove();
+ const svg=d3.select(el).insert("svg",":first-child").attr("viewBox",`0 0 ${W} ${H}`).attr("role","img").attr("aria-label","Bar chart of leads and bookings per day in December");
+ const x=d3.scaleBand().domain(rows.map(r=>r.day)).range([m.l,W-m.r]).padding(.2);
+ const y=d3.scaleLinear().domain([0,d3.max(rows,r=>r.leads)||1]).nice().range([H-m.b,m.t]);
+ svg.append("g").selectAll("line").data(y.ticks(4)).join("line").attr("x1",m.l).attr("x2",W-m.r).attr("y1",y).attr("y2",y).style("stroke","var(--cds-chart-grid)");
+ svg.append("g").attr("transform",`translate(${m.l-4},0)`).call(d3.axisLeft(y).ticks(4).tickSize(0)).call(g=>g.select(".domain").remove());
+ const every=Math.ceil(rows.length/(W<480?6:12));
+ svg.append("g").attr("transform",`translate(0,${H-m.b+4})`).call(d3.axisBottom(x).tickSize(0).tickValues(rows.filter((r,i)=>i%every===0).map(r=>r.day)).tickFormat(v=>d3.utcFormat("%b %-d")(new Date(v+"T12:00:00Z")))).call(g=>g.select(".domain").remove());
+ const g=svg.append("g");
+ g.selectAll(".l").data(rows).join("rect").attr("x",r=>x(r.day)).attr("width",x.bandwidth()).attr("y",r=>y(r.leads)).attr("height",r=>y(0)-y(r.leads)).style("fill","var(--cds-chart-muted)");
+ g.selectAll(".b").data(rows).join("rect").attr("x",r=>x(r.day)+x.bandwidth()*.2).attr("width",x.bandwidth()*.6).attr("y",r=>y(r.booked)).attr("height",r=>y(0)-y(r.booked)).style("fill",dash.colors[0]);
+ const t=tipBox(el);
+ svg.append("g").selectAll("rect").data(rows).join("rect").attr("x",r=>x(r.day)-x.step()*x.paddingInner()/2).attr("width",x.step()).attr("y",m.t).attr("height",H-m.b-m.t).style("fill","transparent")
+  .on("pointermove",(ev,r)=>placeTip(el,t,ev,[d3.utcFormat("%a, %b %-d")(r.date),`${r.leads} leads`,`${r.booked} booked`])).on("pointerleave",()=>{t.hidden=true});
+});
+
+function hbar(el,rows,label,vals,fmt,aria){
+ const W=el.clientWidth||400,rowH=26,m={t:4,r:8,b:4};
+ el.querySelector("svg")?.remove();
+ const svg=d3.select(el).insert("svg",":first-child").attr("role","img").attr("aria-label",aria);
+ const probe=svg.append("g");const lw=Math.min(W*.45,d3.max(rows,r=>{const t=probe.append("text").text(r[label]);const w=t.node().getComputedTextLength();t.remove();return w})+10);
+ const tw=d3.max(rows,r=>{const t=probe.append("text").text(fmt(r));const w=t.node().getComputedTextLength();t.remove();return w})+8;
+ const H=m.t+m.b+rows.length*rowH;svg.attr("viewBox",`0 0 ${W} ${H}`);
+ const x=d3.scaleLinear().domain([0,d3.max(rows,r=>r[vals[0]])||1]).range([lw,W-m.r-tw]);
+ const yb=(i)=>m.t+i*rowH;
+ const g=svg.selectAll("g.r").data(rows).join("g").attr("transform",(r,i)=>`translate(0,${yb(i)})`);
+ g.append("text").attr("x",0).attr("y",rowH/2).attr("dy","0.35em").text(r=>r[label]);
+ g.append("rect").attr("x",lw).attr("y",4).attr("height",rowH-8).attr("width",r=>x(r[vals[0]])-lw).style("fill",vals[1]?"var(--cds-chart-muted)":dash.colors[0]).attr("rx",2);
+ if(vals[1])g.append("rect").attr("x",lw).attr("y",8).attr("height",rowH-16).attr("width",r=>Math.max(0,x(r[vals[1]])-lw)).style("fill",dash.colors[0]).attr("rx",2);
+ g.append("text").attr("x",r=>x(r[vals[0]])+6).attr("y",rowH/2).attr("dy","0.35em").text(fmt);
+}
+dash.draw("srcChart",el=>{const d=dash.data("bySource");el.classList.toggle("dash-skeleton",d.status==="loading");
+ if(d.status!=="ok"||!d.data.length){failMsg(el,d.status,"This chart");return}
+ hbar(el,d.data,"source",["leads","booked"],r=>`${r.leads} · ${r.booked} booked (${fmtPct(r.rate)})`,"Bar chart of December leads and bookings by source")});
+dash.draw("catChart",el=>{const d=dash.data("byCategory");el.classList.toggle("dash-skeleton",d.status==="loading");
+ if(d.status!=="ok"||!d.data.length){failMsg(el,d.status,"This chart");return}
+ hbar(el,d.data,"category",["revenue"],r=>`${fmtUsd(r.revenue)} · ${r.booked} booked`,"Bar chart of revenue by service category")});
+dash.draw("whyChart",el=>{const d=dash.data("reasons");el.classList.toggle("dash-skeleton",d.status==="loading");
+ if(d.status!=="ok"||!d.data.length){failMsg(el,d.status,"This chart");return}
+ hbar(el,d.data,"reason",["count"],r=>fmtN(r.count),"Bar chart of reasons leads didn't book")});
+
+dash.draw("roiRows",tb=>{
+ const d=dash.data("roi");
+ if(d.status!=="ok"){tb.replaceChildren();if(d.status==="error"){const tr=tb.insertRow(),td=tr.insertCell();td.colSpan=6;td.textContent="The Marketing ROI tab didn't load."}return}
+ const rows=d.data.filter(r=>String(r["Channel / Offer"]).trim()&&btsMoney(r["Ad Spend"])>0);
+ tb.replaceChildren(...rows.map(r=>{const tr=document.createElement("tr");
+  ["Channel / Offer","Ad Spend","Leads","Booked / Bought","Cost per Lead","Return on Ad Spend"].forEach(c=>{const td=document.createElement("td");td.textContent=String(r[c]??"");
+   if(c==="Return on Ad Spend"){const v=parseFloat(r[c]);if(isFinite(v))td.className=v>=1?"ok":"bad"}tr.appendChild(td)});return tr}));
+});
+</script>

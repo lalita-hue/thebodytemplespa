@@ -538,6 +538,14 @@ business facts in this file.
 - The Google Sheets connector is connected to thewomenstemplecoaching@gmail.com (same account as
   Drive), reconnected Dec 20, 2026. If it ever says "Spreadsheet not found", it's on the wrong account.
 
+- NUMBERS DASHBOARD (Lalita, Dec 26: wants something visual, the sheet doesn't help her brain): "BTS numbers dashboard"
+  https://claude.ai/artifact/TjtceFLYW8dfTzfM1mwc61 (slug d88aa6ee-98aa-48d7-9211-10955674a13e, Data type; page source
+  `operations/dashboard/index.html`). Reads LIVE from the sheet (December!A37:U2000 + 'Marketing ROI'!A5:K22) through Google Sheets:
+  tiles (leads, booked, booking rate, revenue, ad spend, cost per paid lead), leads/bookings per day, leads by source, revenue by service,
+  why not booked, ads table. Private to Lalita (revenue is owner-only). Next month: change the range to the new tab.
+  She also wants to try NOTION (connect at https://claude.ai/customize/connectors, then a new session).
+  Marketing ROI note: the "Facebook – Gift Cards ad" row matches Source "Gift Card", so it credits ALL gift card sales to the ad (wrong).
+
 ## Email marketing (Kit)
 
 - Kit (email marketing) is connected to Claude (Dec 21, 2026); the mcp__Kit__* tools work in new sessions.
