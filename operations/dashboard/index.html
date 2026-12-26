@@ -35,6 +35,14 @@
 .bts .tabpage{display:grid;gap:var(--cds-gap-lg)}
 .bts .chart.pie.big{min-height:240px}
 @media print{.bts .tabpage[hidden]{display:grid!important;break-before:page}.bts .tabs{display:none}}
+.bts .topgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--cds-gap-md)}
+.bts .topcard{background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.bts .topcard h3{margin:0;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.bts .topcard .best{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-heading);margin:4px 0 2px}
+.bts .topcard .meta{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.bts .topcard ol{margin:8px 0 0;padding-left:18px;font-size:var(--cds-font-size-caption)}
+.bts .topcard li{margin:2px 0}
+.bts .topcard .bar{height:6px;border-radius:3px;margin-top:2px}
 .bts details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 </style>
 
@@ -47,6 +55,7 @@
 <nav class="tabs" role="tablist" aria-label="Dashboard pages">
 <button role="tab" id="tb-leads" aria-controls="tab-leads" aria-selected="true">Leads &amp; ads</button>
 <button role="tab" id="tb-money" aria-controls="tab-money" aria-selected="false">Money &amp; therapist pay</button>
+<button role="tab" id="tb-top" aria-controls="tab-top" aria-selected="false">Top services</button>
 </nav>
 <div id="tab-leads" class="tabpage" role="tabpanel">
 <section class="tiles" id="kpi-tiles">
@@ -74,7 +83,7 @@
 </section>
 <section class="card" id="services" data-embeddable>
 <h2>Revenue by service</h2>
-<p class="sub">From leads who booked</p>
+<p class="sub">All revenue this month, by service group</p>
 <div class="chart" data-draw="catChart" data-source="byCategory"></div>
 </section>
 </div>
@@ -110,7 +119,7 @@
 <div id="tab-money" class="tabpage" role="tabpanel" hidden>
 <p class="lede"><span data-draw="moneyTake">—</span></p>
 <section class="tiles" id="money-tiles">
-<div class="card tile" id="tile-in" data-embeddable><div class="lab">All money that came in</div><div class="num" data-draw="mIn" data-source="money" data-field="collected" data-row="0">—</div><div class="note">Every December row's amount collected: visits, gift cards, deposits, ClassPass</div></div>
+<div class="card tile" id="tile-in" data-embeddable><div class="lab">All money that came in</div><div class="num" data-draw="mIn" data-source="money" data-field="collected" data-row="0">—</div><div class="note">Finished visits at their price + gift cards, deposits and ClassPass collected</div></div>
 <div class="card tile" id="tile-comm" data-embeddable><div class="lab">Paid to therapists</div><div class="num" data-draw="mComm" data-source="money" data-field="commission" data-row="0">—</div><div class="note">Commission on services + add-ons done in December</div></div>
 <div class="card tile" id="tile-ads2" data-embeddable><div class="lab">Ad spend</div><div class="num" data-draw="mAds" data-source="money" data-field="spend" data-row="0">—</div><div class="note">From the Marketing ROI tab</div></div>
 <div class="card tile" id="tile-left" data-embeddable><div class="lab">What's left</div><div class="num" data-draw="mLeft" data-source="money" data-field="left" data-row="0">—</div><div class="note">Money in − therapist pay − ad spend (before rent, products, other costs)</div></div>
@@ -134,8 +143,16 @@
 </div>
 </div>
 
+<div id="tab-top" class="tabpage" role="tabpanel" hidden>
+<section class="card" id="topsvc" data-embeddable>
+<h2>The main service in each group</h2>
+<p class="sub">Which service brought in the most revenue this month, with how many were sold (gift cards not included)</p>
+<div class="topgrid" data-draw="topCards" data-source="topServices"></div>
+</section>
+</div>
+
 <details id="notes"><summary>How these numbers are counted</summary>
-<p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up". Booked or bought means "Booked?" is Yes or money was collected (gift cards), and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai. "All money that came in" adds up column M (amount collected) on every December row, including payroll-only visits; tips are separate. Therapist pay uses the Staff tab commission % on the service price (or amount collected) plus add-ons, for rows with a therapist and an appointment date in December, like the Payslip tab. "What's left" is before rent, products and other costs.</p>
+<p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up". Booked or bought means "Booked?" is Yes or money was collected (gift cards), and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai. "All money that came in" adds up column M (amount collected) on every December row, including payroll-only visits; tips are separate. Therapist pay uses the Staff tab commission % on the service price (or amount collected) plus add-ons, for rows with a therapist and an appointment date in December, like the Payslip tab. Revenue counts finished visits at their service price (or amount collected) plus add-ons, and rows with no therapist (gift cards, deposits, ClassPass) at the amount collected; cancelled rows are left out. Service groups: permanent makeup on its own, anything lymphatic under Lymphatic, body sculpting and contouring in one group, lashes and waxing under Esthetics. "What's left" is before rent, products and other costs.</p>
 </details>
 </div>
 
@@ -198,19 +215,44 @@ dash.calc("bySource",{inputs:["leads"],title:"Leads by source",description:"Dece
   return [...m.values()].map(o=>({...o,rate:o.leads?o.booked/o.leads:0})).sort((a,b)=>b.leads-a.leads);
  }});
 
-dash.calc("byCategory",{inputs:["leads"],title:"Revenue by service",description:"Revenue (service cost or amount collected, plus add-ons) of booked December leads, grouped by Category (column H).",
+dash.calc("sales",{inputs:["leads"],title:"Every sale this month",description:"One row per December tracker row that brought in money: finished visits at their service price (or amount collected) plus add-ons, and gift cards, deposits and ClassPass at the amount collected. Cancelled rows are left out. Category is cleaned up: permanent makeup on its own, anything lymphatic under Lymphatic, body sculpting in one group, lashes and waxing under Esthetics.",
  fn:(leads)=>{
   const money=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
-  const m=new Map();
+  const out=[];
   for(const r of leads){
-   if(!/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(String(r["Date"]).trim())||String(r["Client Type"]).trim()==="Repeat Sign-up") continue;
-   if(!(String(r["Status (only if NOT done)"]).trim()!=="Cancelled"&&(String(r["Booked?"]).trim()==="Yes"||parseFloat(String(r["Amount Collected"]).replace(/[$,\s]/g,""))>0))) continue;
-   const c=String(r["Category"]).trim()||"Not set";
-   const o=m.get(c)||{category:c,booked:0,revenue:0}; o.booked++;
-   o.revenue+= (money(r["Service Cost (auto)"])||money(r["Amount Collected"]))+money(r["Add-on $"]);
-   m.set(c,o);
+   const st=String(r["Status (only if NOT done)"]).trim(); if(st==="Cancelled") continue;
+   const ther=String(r["Therapist"]).trim(), done=String(r["Service Done"]).trim(), want=String(r["Service Interested In — Select"]).trim();
+   const value = ther ? (money(r["Service Cost (auto)"])||money(r["Amount Collected"]))+money(r["Add-on $"]) : money(r["Amount Collected"]);
+   if(!(value>0)) continue;
+   const txt=(done+" "+want).toLowerCase(), h=String(r["Category"]).trim();
+   let cat;
+   if(/permanent|ombr|powder brow|microblad|microshad|perfecting session|lip blush|lip color|color refresh|pmu/.test(txt)) cat="Permanent Makeup";
+   else if(!ther&&(/gift card/.test(txt)||String(r["Source"]).trim()==="Gift Card")) cat="Gift Cards";
+   else if(/lymph|detox|post-op|post operation|drainage/.test(txt)) cat="Lymphatic Manual Drainage";
+   else if(/sculpt|contour|jawline|lipo|cellulite|hourglass|silhouette|summer legs/.test(txt)||/^Body (Contouring|Sculpting)/.test(h)) cat="Body Sculpting & Contouring";
+   else if(/^(Lashes|Waxing|Esthetics)$/.test(h)||/facial|lash|brow|wax|peel|dermaplan|microchannel/.test(txt)) cat="Esthetics";
+   else if(/reiki/.test(txt)||h==="Reiki Therapy") cat="Reiki Therapy";
+   else if(/massage|deep recovery|swedish|sport|myofascial|sciatica|prenatal|membership|foot royalty/.test(txt)||h==="Massage Therapy") cat="Massage Therapy";
+   else if(h==="Adds on") cat="Add-ons";
+   else cat=h||"Not set";
+   const service=(done||want||cat).replace(/\s+/g," ").trim();
+   out.push({category:cat,service,value:Math.round(value*100)/100,done:ther?"Yes":"No"});
   }
-  return [...m.values()].map(o=>({...o,revenue:Math.round(o.revenue*100)/100})).filter(o=>o.revenue>0).sort((a,b)=>b.revenue-a.revenue);
+  return out;
+ }});
+
+dash.calc("byCategory",{inputs:["sales"],title:"Revenue by service group",description:"All revenue this month (see 'Every sale this month'), grouped by service.",
+ fn:(sales)=>{
+  const m=new Map();
+  for(const r of sales){const o=m.get(r.category)||{category:r.category,booked:0,revenue:0};o.booked++;o.revenue+=r.value;m.set(r.category,o)}
+  return [...m.values()].map(o=>({...o,revenue:Math.round(o.revenue*100)/100})).sort((a,b)=>b.revenue-a.revenue);
+ }});
+
+dash.calc("topServices",{inputs:["sales"],title:"Top services in each group",description:"Within each service group, each service's number of sales and revenue, best first.",
+ fn:(sales)=>{
+  const m=new Map();
+  for(const r of sales){if(r.category==="Gift Cards")continue;const k=r.category+"|"+r.service;const o=m.get(k)||{category:r.category,service:r.service,count:0,revenue:0};o.count++;o.revenue+=r.value;m.set(k,o)}
+  return [...m.values()].map(o=>({...o,revenue:Math.round(o.revenue*100)/100})).sort((a,b)=>a.category===b.category?b.revenue-a.revenue:(a.category<b.category?-1:1));
  }});
 
 dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:"Counts of the 'If Not Booked — Why?' column (L) for December leads who didn't book.",
@@ -224,19 +266,19 @@ dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:
   }
   return [...m.entries()].map(([reason,count])=>({reason,count})).sort((a,b)=>b.count-a.count).slice(0,8);
  }});
-dash.calc("money",{inputs:["leads","roi","staff"],title:"Money in, therapist pay and what's left",description:"All amount collected (col M) on the December tab, therapist commission at the Staff tab %, tips, ad spend from Marketing ROI, and what's left.",
- fn:(leads,roi,staff)=>{
+dash.calc("money",{inputs:["leads","roi","staff","sales"],title:"Money in, therapist pay and what's left",description:"All revenue this month (see 'Every sale this month'), therapist commission at the Staff tab %, tips, ad spend from Marketing ROI, and what's left.",
+ fn:(leads,roi,staff,sales)=>{
   const money=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
   const pct=new Map(staff.map(r=>[String(r["Therapist"]).trim(),money(r["Commission %"])/100]));
   let collected=0,commission=0,tips=0;
   for(const r of leads){
-   collected+=money(r["Amount Collected"]);
    const t=String(r["Therapist"]).trim(),d=String(r["Appointment Date"]).trim(),st=String(r["Status (only if NOT done)"]).trim();
    if(!t||!/^12\/\d{1,2}\/2026$/.test(d)||["Cancelled","No-show","Rescheduled"].includes(st)) continue;
    const p=pct.get(t)||0;
    commission+=p*((money(r["Service Cost (auto)"])||money(r["Amount Collected"]))+money(r["Add-on $"]));
    tips+=money(r["Tip"]);
   }
+  collected=sales.reduce((a,r)=>a+r.value,0);
   const tot=roi.find(r=>String(r["Channel / Offer"]).trim()==="TOTAL")||{};
   const spend=money(tot["Ad Spend"]);
   const r2=x=>Math.round(x*100)/100;
@@ -325,7 +367,7 @@ dash.draw("srcChart",el=>{const d=dash.data("bySource");el.classList.toggle("das
  hbar(el,d.data,"source",["leads","booked"],r=>`${r.leads} · ${r.booked} booked (${fmtPct(r.rate)})`,"Bar chart of December leads and bookings by source")});
 dash.draw("catChart",el=>{const d=dash.data("byCategory");el.classList.toggle("dash-skeleton",d.status==="loading");
  if(d.status!=="ok"||!d.data.length){failMsg(el,d.status,"This chart");return}
- hbar(el,d.data,"category",["revenue"],r=>`${fmtUsd(r.revenue)} · ${r.booked} booked`,"Bar chart of revenue by service category")});
+ hbar(el,d.data,"category",["revenue"],r=>`${fmtUsd(r.revenue)} · ${r.booked} sales`,"Bar chart of revenue by service category")});
 dash.draw("whyChart",el=>{const d=dash.data("reasons");el.classList.toggle("dash-skeleton",d.status==="loading");
  if(d.status!=="ok"||!d.data.length){failMsg(el,d.status,"This chart");return}
  hbar(el,d.data,"reason",["count"],r=>fmtN(r.count),"Bar chart of reasons leads didn't book")});
@@ -360,6 +402,7 @@ document.querySelectorAll(".bts .tabs button").forEach(b=>b.addEventListener("cl
  dash.setLink(b.getAttribute("aria-controls"));
 }));
 if(location.hash==="#tab-money")document.getElementById("tb-money")?.click();
+if(location.hash==="#tab-top")document.getElementById("tb-top")?.click();
 const mk=()=>{const k=dash.data("money");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
 const mt=(name,f)=>dash.draw(name,el=>{el.classList.toggle("dash-skeleton",dash.data("money").status==="loading");const k=mk();el.textContent=k?f(k):"—"});
 const usd0=v=>(v<0?"−":"")+"$"+d3.format(",.0f")(Math.abs(v));
@@ -385,6 +428,20 @@ dash.draw("payRows",tb=>{
  const f2=v=>"$"+d3.format(",.2f")(v);
  tb.replaceChildren(...d.data.map(r=>{const tr=document.createElement("tr");
   [r.therapist,String(r.appointments),f2(r.sales),f2(r.commission),f2(r.tips),f2(r.pay)].forEach(v=>{const td=document.createElement("td");td.textContent=v;tr.appendChild(td)});return tr}));
+});
+
+dash.draw("topCards",el=>{
+ const d=dash.data("topServices");el.classList.toggle("dash-skeleton",d.status==="loading");
+ if(d.status!=="ok"){el.textContent=d.status==="error"?"Top services didn't load.":"—";return}
+ const groups=d3.groups(d.data,r=>r.category).map(([c,rows])=>({c,rows,total:d3.sum(rows,r=>r.revenue)})).sort((a,b)=>b.total-a.total);
+ el.replaceChildren(...groups.map((g,gi)=>{
+  const card=document.createElement("div");card.className="topcard";
+  const h=document.createElement("h3");h.textContent=g.c+" · "+fmtUsd(g.total);
+  const best=document.createElement("div");best.className="best";best.textContent=g.rows[0].service;
+  const meta=document.createElement("div");meta.className="meta";meta.textContent=`${fmtUsd(g.rows[0].revenue)} from ${g.rows[0].count} sold · ${fmtPct(g.rows[0].revenue/(g.total||1))} of the group`;
+  const ol=document.createElement("ol");const mx=g.rows[0].revenue||1;
+  g.rows.slice(0,5).forEach(r=>{const li=document.createElement("li");li.textContent=`${r.service} · ${fmtUsd(r.revenue)} (${r.count})`;const bar=document.createElement("div");bar.className="bar";bar.style.width=Math.max(2,100*r.revenue/mx)+"%";bar.style.background=dash.colors[gi%dash.colors.length];li.appendChild(bar);ol.appendChild(li)});
+  card.append(h,best,meta,ol);return card}));
 });
 
 dash.draw("roiRows",tb=>{

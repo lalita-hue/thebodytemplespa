@@ -547,6 +547,11 @@ business facts in this file.
   2 tabs (Dec 26): "Leads & ads" (gift cards count as bought; pies of ad spend / leads / revenue per ad channel) and "Money & therapist pay"
   (all money in = col M on every row; therapist commission at Staff tab %, for rows with N + a December appointment date, like the Payslip;
   tips separate; what's left = money in − commission − ad spend, before other costs). Staff!A1:B30 is a 3rd live source.
+  3rd tab "Top services" (Lalita, Dec 26): the main service per group by revenue. Service GROUPS (Lalita, Dec 26): Permanent Makeup on its
+  own; anything lymphatic (incl. Lymphatic Drainage Sculpting, Luminous Facial Lift) = Lymphatic Manual Drainage; "Body Contouring" and
+  "Body Sculpting & Contouring" = ONE group (body sculpting services only); lashes + waxing under Esthetics. Revenue = finished visits at
+  service price (P, else M) + add-ons, plus gift cards / deposits / ClassPass at M (col M is often blank on done visits). TIPS are neither
+  revenue nor spa cost: shown separately; "Paid to therapists" = commission only, the pay table adds tips for total pay.
   Marketing ROI note: the "Facebook – Gift Cards ad" row matches Source "Gift Card", so it credits ALL gift card sales to the ad (wrong).
 
 ## Email marketing (Kit)
