@@ -31,6 +31,8 @@ anything below.
   deposit or full prepayment. Fill D, K, M, O, P and note "Booked with <therapist>" in T. On the appointment day, once the visit
   is done (GHL shows it showed/paid), put the therapist in N; that is the only way it reaches payroll. Cancelled / no-show: N stays blank.
 - Every daily run: check rows whose D = that day and N is blank, and propose filling N for the visits that were done.
+  "Done" = the appointment is still on the GHL calendar as confirmed (or showed) after its time: the team DELETES no-shows and
+  cancellations from the calendar (Lalita, Dec 25). Booked on the sheet but gone from the calendar = ask Lalita (likely cancelled/no-show).
 - Tips come from the GHL order tip, invoice "Tip" lines, or separate ClassPass tip invoices. An overpayment with no clear
   reason is NOT a tip until Lalita confirms; note it in col T.
 - Couples: one row per person with their own therapist; tips split evenly.

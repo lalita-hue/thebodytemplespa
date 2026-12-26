@@ -407,13 +407,16 @@ business facts in this file.
   This holds even with a deposit or full prepayment: the therapist hasn't done the work yet. Done Dec 25: N cleared on the 31 future rows,
   T says "Booked with <therapist>; therapist goes in N once the service is done." The daily tracker fills N for that day's completed visits.
   STOP replies: GHL sets SMS/RCS DND "permanent / STOP_KEYWORD" per channel (contact dnd field stays empty); email still allowed.
-- Dec 25 tracker written (Lalita OK, Dec 25): rows 526–540 + Lori's 12/24 row updated. OPEN QUESTIONS (Lalita will answer): ClassPass 90 min
-  Deep Recovery Anti-inflammatory price ($117 or $99, row 530 P blank); who the massage intake 12/25 7:15 PM with no appointment belongs to;
+- Dec 25 tracker written (Lalita OK, Dec 25): rows 526–540 + Lori's 12/24 row updated. OPEN QUESTIONS (2 answered Dec 25, see below): who the massage intake 12/25 7:15 PM with no appointment belongs to;
   whether the 12/26 9 AM row should carry the intake-form name. STOP replies to the Christmas text: open spa cards go to Lost & Can't Contact
   (Lalita, Dec 25); payment-workflow cards (won) are left as they are.
 - Dec 20–Jan 2 cycle checked against the GHL calendar through Dec 25 (Lalita asked, Dec 25): all done visits match the Payslip.
-  GHL statuses are mostly left "confirmed" (the team rarely marks "showed"). Check the 12/26 calendar against the sheet on the 12/26 run
+  GHL CALENDAR RULE (Lalita, Dec 25): every "confirmed" appointment whose time has passed = the client SHOWED. No-shows and cancellations
+  are DELETED from the GHL calendar, so a past confirmed appointment counts as done (fill N), and a booking missing from the calendar
+  was not done. Check the 12/26 calendar against the sheet on the 12/26 run
   (one therapist differs, and a few bookings aren't on the sheet yet).
+  Answered Dec 25: ClassPass 90 min Deep Recovery Anti-inflammatory = $117 (row 530). The 12/26 9 AM booking came in under one name, but the
+  client is the person on the intake form (row renamed). Still open: the 12/25 7:15 PM massage intake with no appointment.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
