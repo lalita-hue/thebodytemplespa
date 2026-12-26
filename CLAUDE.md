@@ -416,7 +416,9 @@ business facts in this file.
   was not done. Check the 12/26 calendar against the sheet on the 12/26 run
   (one therapist differs, and a few bookings aren't on the sheet yet).
   Answered Dec 25: ClassPass 90 min Deep Recovery Anti-inflammatory = $117 (row 530). The 12/26 9 AM booking came in under one name, but the
-  client is the person on the intake form (row renamed). Still open: the 12/25 7:15 PM massage intake with no appointment.
+  client is the person on the intake form (row renamed). The 12/25 7:15 PM massage intake (no appointment): Lalita thinks it's someone coming Monday 12/28 for the body sculpting
+  consultation; the form says she's coming with her mom for her mom's birthday, so most likely the guest on the 12/28–12/29 two-person
+  booking (rows 508/510/512). Rename those rows only once Lalita confirms.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
