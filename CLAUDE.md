@@ -544,6 +544,9 @@ business facts in this file.
   tiles (leads, booked, booking rate, revenue, ad spend, cost per paid lead), leads/bookings per day, leads by source, revenue by service,
   why not booked, ads table. Private to Lalita (revenue is owner-only). Next month: change the range to the new tab.
   She also wants to try NOTION (connect at https://claude.ai/customize/connectors, then a new session).
+  2 tabs (Dec 26): "Leads & ads" (gift cards count as bought; pies of ad spend / leads / revenue per ad channel) and "Money & therapist pay"
+  (all money in = col M on every row; therapist commission at Staff tab %, for rows with N + a December appointment date, like the Payslip;
+  tips separate; what's left = money in − commission − ad spend, before other costs). Staff!A1:B30 is a 3rd live source.
   Marketing ROI note: the "Facebook – Gift Cards ad" row matches Source "Gift Card", so it credits ALL gift card sales to the ad (wrong).
 
 ## Email marketing (Kit)
