@@ -119,19 +119,19 @@
 <div id="tab-money" class="tabpage" role="tabpanel" hidden>
 <p class="lede"><span data-draw="moneyTake">—</span></p>
 <section class="tiles" id="money-tiles">
-<div class="card tile" id="tile-in" data-embeddable><div class="lab">All money that came in</div><div class="num" data-draw="mIn" data-source="money" data-field="collected" data-row="0">—</div><div class="note">Finished visits at their price + gift cards, deposits and ClassPass collected</div></div>
-<div class="card tile" id="tile-comm" data-embeddable><div class="lab">Paid to therapists</div><div class="num" data-draw="mComm" data-source="money" data-field="commission" data-row="0">—</div><div class="note">Commission on services + add-ons done in December</div></div>
+<div class="card tile" id="tile-in" data-embeddable><div class="lab">All money in</div><div class="num" data-draw="mIn" data-source="money" data-field="allIn" data-row="0">—</div><div class="note">Services, gift cards, deposits, ClassPass + tips: compare with the bank (before card fees)</div></div>
+<div class="card tile" id="tile-tips" data-embeddable><div class="lab">Tips → therapists</div><div class="num" data-draw="mTips" data-source="money" data-field="tips" data-row="0">—</div><div class="note">Passes straight through to them</div></div>
+<div class="card tile" id="tile-comm" data-embeddable><div class="lab">Commission → therapists</div><div class="num" data-draw="mComm" data-source="money" data-field="commission" data-row="0">—</div><div class="note">Their share of services + add-ons done in December</div></div>
 <div class="card tile" id="tile-ads2" data-embeddable><div class="lab">Ad spend</div><div class="num" data-draw="mAds" data-source="money" data-field="spend" data-row="0">—</div><div class="note">From the Marketing ROI tab</div></div>
-<div class="card tile" id="tile-left" data-embeddable><div class="lab">What's left</div><div class="num" data-draw="mLeft" data-source="money" data-field="left" data-row="0">—</div><div class="note">Money in − therapist pay − ad spend (before rent, products, other costs)</div></div>
-<div class="card tile" id="tile-tips" data-embeddable><div class="lab">Tips (go to therapists)</div><div class="num" data-draw="mTips" data-source="money" data-field="tips" data-row="0">—</div><div class="note">Not counted as spa money</div></div>
+<div class="card tile" id="tile-left" data-embeddable><div class="lab">What's left for the spa</div><div class="num" data-draw="mLeft" data-source="money" data-field="left" data-row="0">—</div><div class="note">Money in − tips − commission − ads (before rent, products, card fees, other costs)</div></div>
 </section>
 
 <div class="grid2">
 <section class="card" id="split" data-embeddable>
 <h2>Where the money went</h2>
-<p class="sub">Out of all the money that came in this month</p>
+<p class="sub">Out of all the money that came in this month, tips included</p>
 <div class="chart pie big" data-draw="splitPie" data-source="money"></div>
-<div class="legend wrap"><span><i data-draw="sw0"></i>Therapist pay</span><span><i data-draw="sw1"></i>Ad spend</span><span><i data-draw="sw2"></i>What's left</span></div>
+<div class="legend wrap"><span><i data-draw="sw0"></i>Tips → therapists</span><span><i data-draw="sw1"></i>Commission → therapists</span><span><i data-draw="sw2"></i>Ad spend</span><span><i data-draw="sw3"></i>What's left for the spa</span></div>
 </section>
 <section class="card" id="pay" data-embeddable>
 <h2>Therapist pay this month</h2>
@@ -152,7 +152,7 @@
 </div>
 
 <details id="notes"><summary>How these numbers are counted</summary>
-<p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up". Booked or bought means "Booked?" is Yes or money was collected (gift cards), and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai. "All money that came in" adds up column M (amount collected) on every December row, including payroll-only visits; tips are separate. Therapist pay uses the Staff tab commission % on the service price (or amount collected) plus add-ons, for rows with a therapist and an appointment date in December, like the Payslip tab. Revenue counts finished visits at their service price (or amount collected) plus add-ons, and rows with no therapist (gift cards, deposits, ClassPass) at the amount collected; cancelled rows are left out. Service groups: permanent makeup on its own, anything lymphatic under Lymphatic, body sculpting and contouring in one group, lashes and waxing under Esthetics. "What's left" is before rent, products and other costs.</p>
+<p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up". Booked or bought means "Booked?" is Yes or money was collected (gift cards), and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai. "All money in" is all revenue plus tips, so it can be compared with bank deposits (the bank gets a little less because of card fees, and ClassPass pays later in one lump sum). Tips pass straight through to the therapists and are not spa revenue. Therapist pay uses the Staff tab commission % on the service price (or amount collected) plus add-ons, for rows with a therapist and an appointment date in December, like the Payslip tab. Revenue counts finished visits at their service price (or amount collected) plus add-ons, and rows with no therapist (gift cards, deposits, ClassPass) at the amount collected; cancelled rows are left out. Service groups: permanent makeup on its own, anything lymphatic under Lymphatic, body sculpting and contouring in one group, lashes and waxing under Esthetics. "What's left" is before rent, products and other costs.</p>
 </details>
 </div>
 
@@ -266,7 +266,7 @@ dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:
   }
   return [...m.entries()].map(([reason,count])=>({reason,count})).sort((a,b)=>b.count-a.count).slice(0,8);
  }});
-dash.calc("money",{inputs:["leads","roi","staff","sales"],title:"Money in, therapist pay and what's left",description:"All revenue this month (see 'Every sale this month'), therapist commission at the Staff tab %, tips, ad spend from Marketing ROI, and what's left.",
+dash.calc("money",{inputs:["leads","roi","staff","sales"],title:"Money in, therapist pay and what's left",description:"All money in = revenue this month (see 'Every sale this month') + tips, so it can be compared with bank deposits. Then where it goes: tips and commission (Staff tab %) to therapists, ad spend from Marketing ROI, and what's left for the spa.",
  fn:(leads,roi,staff,sales)=>{
   const money=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
   const pct=new Map(staff.map(r=>[String(r["Therapist"]).trim(),money(r["Commission %"])/100]));
@@ -282,7 +282,8 @@ dash.calc("money",{inputs:["leads","roi","staff","sales"],title:"Money in, thera
   const tot=roi.find(r=>String(r["Channel / Offer"]).trim()==="TOTAL")||{};
   const spend=money(tot["Ad Spend"]);
   const r2=x=>Math.round(x*100)/100;
-  return [{collected:r2(collected),commission:r2(commission),tips:r2(tips),spend:r2(spend),left:r2(collected-commission-spend)}];
+  const allIn=collected+tips;
+  return [{allIn:r2(allIn),revenue:r2(collected),commission:r2(commission),tips:r2(tips),spend:r2(spend),left:r2(allIn-tips-commission-spend)}];
  }});
 
 dash.calc("payByTherapist",{inputs:["leads","staff"],title:"Therapist pay this month",description:"Per therapist: December visits done, service + add-on price, commission at the Staff tab %, tips and total pay.",
@@ -406,21 +407,21 @@ if(location.hash==="#tab-top")document.getElementById("tb-top")?.click();
 const mk=()=>{const k=dash.data("money");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
 const mt=(name,f)=>dash.draw(name,el=>{el.classList.toggle("dash-skeleton",dash.data("money").status==="loading");const k=mk();el.textContent=k?f(k):"—"});
 const usd0=v=>(v<0?"−":"")+"$"+d3.format(",.0f")(Math.abs(v));
-mt("mIn",k=>usd0(k.collected));mt("mComm",k=>usd0(k.commission));mt("mAds",k=>usd0(k.spend));mt("mLeft",k=>usd0(k.left));mt("mTips",k=>usd0(k.tips));
+mt("mIn",k=>usd0(k.allIn));mt("mComm",k=>usd0(k.commission));mt("mAds",k=>usd0(k.spend));mt("mLeft",k=>usd0(k.left));mt("mTips",k=>usd0(k.tips));
 dash.draw("moneyTake",el=>{const k=mk();if(!k){el.textContent="—";return}
- el.textContent=`So far in December, ${usd0(k.collected)} came in. Therapists earned ${usd0(k.commission)} in commission, ads cost ${usd0(k.spend)}, and ${usd0(k.left)} is left (${k.collected?fmtPct(k.left/k.collected):"0%"}) before other costs.`});
-["sw0","sw1","sw2"].forEach((n,i)=>dash.draw(n,el=>{el.style.background=dash.colors[i]}));
+ el.textContent=`So far in December, ${usd0(k.allIn)} came in. ${usd0(k.tips+k.commission)} goes to the therapists (${usd0(k.tips)} tips + ${usd0(k.commission)} commission), ads cost ${usd0(k.spend)}, and ${usd0(k.left)} is left for the spa (${k.allIn?fmtPct(k.left/k.allIn):"0%"}) before other costs.`});
+["sw0","sw1","sw2","sw3"].forEach((n,i)=>dash.draw(n,el=>{el.style.background=dash.colors[i]}));
 dash.draw("splitPie",el=>{
  const d=dash.data("money");el.classList.toggle("dash-skeleton",d.status==="loading");const k=mk();
  el.querySelector("svg")?.remove();[...el.childNodes].forEach(n=>{if(n.nodeType===3)n.remove()});
  if(!k){failMsg(el,d.status,"This chart");return}
- const vals=[{name:"Therapist pay",v:k.commission,i:0},{name:"Ad spend",v:k.spend,i:1},{name:"What's left",v:Math.max(0,k.left),i:2}].filter(o=>o.v>0);
+ const vals=[{name:"Tips → therapists",v:k.tips,i:0},{name:"Commission → therapists",v:k.commission,i:1},{name:"Ad spend",v:k.spend,i:2},{name:"What's left for the spa",v:Math.max(0,k.left),i:3}].filter(o=>o.v>0);
  const S=Math.min(el.clientWidth||240,240),R=S/2,total=d3.sum(vals,o=>o.v);
- const svg=d3.select(el).insert("svg",":first-child").attr("viewBox",`${-R} ${-R} ${S} ${S}`).style("max-width",S+"px").style("margin","0 auto").attr("role","img").attr("aria-label","Donut chart of December money split into therapist pay, ad spend and what's left");
+ const svg=d3.select(el).insert("svg",":first-child").attr("viewBox",`${-R} ${-R} ${S} ${S}`).style("max-width",S+"px").style("margin","0 auto").attr("role","img").attr("aria-label","Donut chart of all December money in, split into tips, therapist commission, ad spend and what's left");
  const arc=d3.arc().innerRadius(R*.55).outerRadius(R-2),t=tipBox(el);
  svg.selectAll("path").data(d3.pie().sort(null).value(o=>o.v)(vals)).join("path").attr("d",arc).style("fill",a=>dash.colors[a.data.i]).style("stroke","var(--color-panel)").style("stroke-width",2)
   .on("pointermove",(ev,a)=>placeTip(el,t,ev,[a.data.name,`${usd0(a.data.v)} · ${fmtPct(a.data.v/total)}`])).on("pointerleave",()=>{t.hidden=true});
- svg.append("text").attr("text-anchor","middle").attr("dy","0.35em").style("font-size","var(--cds-font-size-body)").style("fill","var(--color-fg)").text(usd0(k.collected));
+ svg.append("text").attr("text-anchor","middle").attr("dy","0.35em").style("font-size","var(--cds-font-size-body)").style("fill","var(--color-fg)").text(usd0(k.allIn));
 });
 dash.draw("payRows",tb=>{
  const d=dash.data("payByTherapist");
