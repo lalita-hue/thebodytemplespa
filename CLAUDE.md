@@ -554,6 +554,10 @@ business facts in this file.
   revenue nor spa cost: shown separately; "Paid to therapists" = commission only, the pay table adds tips for total pay.
   MONEY TAB = MATCHES THE BANK (Lalita, Dec 26): "All money in" = revenue + tips (compare with bank deposits; card fees and ClassPass
   lump-sum payouts make it differ a little). 4 tiles (Lalita, Dec 26): All money in | Paid to therapists (commission + tips in ONE card) | Ad spend | What's left for the spa.
+  ADS AUDIT Dec 26 (Lalita: check GHL, not only the sheet): `operations/ads-audit-2026-12.md` = per-ad lead counts from GHL, 14 rows to
+  re-source and 31 missing ad leads to add (WAITING for her OK), Dec 1–26 spend from Windsor (ROI tab not updated yet). Done: body
+  contouring rows 137/151 → Google Ads, rows 545–546 added. The "Google Ad's - Massage Jun 2026" form sits on the home page with no click
+  id: it does NOT prove a Google ad (stays Website).
   Marketing ROI note: the "Facebook – Gift Cards ad" row matches Source "Gift Card", so it credits ALL gift card sales to the ad (wrong).
 
 ## Email marketing (Kit)
