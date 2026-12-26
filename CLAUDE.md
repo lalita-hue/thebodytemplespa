@@ -402,6 +402,10 @@ business facts in this file.
 - Future bookings with NO deposit (not charged yet) are NOT added ahead of time (Lalita, Dec 24): add them on the day of the
   appointment, e.g. repeat/payroll-only bookings (Rick Obray + guest 12/26 rows removed). A NEW lead who books with no deposit
   still gets their lead row on the lead date (therapist blank until done). Deposit bookings keep the therapist in N.
+- Dec 25 tracker written (Lalita OK, Dec 25): rows 526–540 + Lori's 12/24 row updated. OPEN QUESTIONS (Lalita will answer): ClassPass 90 min
+  Deep Recovery Anti-inflammatory price ($117 or $99, row 530 P blank); who the massage intake 12/25 7:15 PM with no appointment belongs to;
+  whether the 12/26 9 AM row should carry the intake-form name. STOP replies to the Christmas text: open spa cards go to Lost & Can't Contact
+  (Lalita, Dec 25); payment-workflow cards (won) are left as they are.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
