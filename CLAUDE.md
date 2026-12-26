@@ -401,9 +401,11 @@ business facts in this file.
   (future bookings show in the cycle that holds D). Deposits collected at booking go in M but don't move the therapist's pay date.
 - Future bookings with NO deposit (not charged yet) are NOT added ahead of time (Lalita, Dec 24): add them on the day of the
   appointment, e.g. repeat/payroll-only bookings (Rick Obray + guest 12/26 rows removed). A NEW lead who books with no deposit
-  still gets their lead row on the lead date (therapist blank until done). PAYROLL = DONE ONLY (Lalita, Dec 25, replaces "deposit
+  still gets their lead row on the lead date (therapist blank until done). ABSOLUTE RULE, NEVER CHANGE IT (Lalita, Dec 25). PAYROLL = DONE ONLY (Lalita, Dec 25, replaces "deposit
   bookings keep the therapist in N"): a booked service shows on the lead side only (D, K, M deposit, O, P) with N (therapist) BLANK;
   fill N on the day the service is actually done, so it only reaches payroll then. Note the booked therapist in T.
+  This holds even with a deposit or full prepayment: the therapist hasn't done the work yet. Done Dec 25: N cleared on the 31 future rows,
+  T says "Booked with <therapist>; therapist goes in N once the service is done." The daily tracker fills N for that day's completed visits.
   STOP replies: GHL sets SMS/RCS DND "permanent / STOP_KEYWORD" per channel (contact dnd field stays empty); email still allowed.
 - Dec 25 tracker written (Lalita OK, Dec 25): rows 526–540 + Lori's 12/24 row updated. OPEN QUESTIONS (Lalita will answer): ClassPass 90 min
   Deep Recovery Anti-inflammatory price ($117 or $99, row 530 P blank); who the massage intake 12/25 7:15 PM with no appointment belongs to;
