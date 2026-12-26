@@ -30,6 +30,8 @@ anything below.
 - ABSOLUTE RULE (Lalita, Dec 25, 2026; never change it): a booking that isn't done yet NEVER gets a therapist in N, even with a
   deposit or full prepayment. Fill D, K, M, O, P and note "Booked with <therapist>" in T. On the appointment day, once the visit
   is done (GHL shows it showed/paid), put the therapist in N; that is the only way it reaches payroll. Cancelled / no-show: N stays blank.
+- LATE SALES: the scheduled run is at 8 PM ET, so payments/leads after 8 PM are missed. Every run ALSO pulls the previous day
+  (`daily_tracker.py <yesterday>`) and adds anything from after 8 PM that isn't on the sheet yet (gift cards especially; 4 were missed in Dec).
 - Every daily run: check rows whose D = that day and N is blank, and propose filling N for the visits that were done.
   "Done" = the appointment is still on the GHL calendar as confirmed (or showed) after its time: the team DELETES no-shows and
   cancellations from the calendar (Lalita, Dec 25). Booked on the sheet but gone from the calendar = ask Lalita (likely cancelled/no-show).
