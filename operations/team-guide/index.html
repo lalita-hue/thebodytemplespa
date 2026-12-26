@@ -27,16 +27,18 @@ html,body{margin:0;overflow:hidden}
   <div class="tabs" role="tablist">
     <button role="tab" id="t-call" aria-controls="f-call" aria-selected="true">Call Guide</button>
     <button role="tab" id="t-scripts" aria-controls="f-scripts" aria-selected="false">Scripts by service</button>
+    <button role="tab" id="t-obj" aria-controls="f-obj" aria-selected="false">Objections</button>
   </div>
 </div>
 <iframe id="f-call" role="tabpanel" aria-labelledby="t-call" src="call-guide.html" title="Call Guide"></iframe>
 <iframe id="f-scripts" role="tabpanel" aria-labelledby="t-scripts" src="scripts.html" title="Scripts by service" hidden></iframe>
+<iframe id="f-obj" role="tabpanel" aria-labelledby="t-obj" src="objections.html" title="Objections" hidden></iframe>
 </div>
 <script>
 (function(){const w=document.getElementById("bts");if(w&&w.parentNode!==document.body)document.body.appendChild(w);document.documentElement.style.overflow="hidden";document.body.style.overflow="hidden"})();
-const tabs={call:document.getElementById("t-call"),scripts:document.getElementById("t-scripts")};
+const tabs={call:document.getElementById("t-call"),scripts:document.getElementById("t-scripts"),obj:document.getElementById("t-obj")};
 function show(k){for(const [n,b] of Object.entries(tabs)){const on=n===k;b.setAttribute("aria-selected",on);document.getElementById("f-"+n).hidden=!on}try{localStorage.setItem("btsTab",k)}catch(e){}}
-tabs.call.onclick=()=>show("call");tabs.scripts.onclick=()=>show("scripts");
+tabs.call.onclick=()=>show("call");tabs.scripts.onclick=()=>show("scripts");tabs.obj.onclick=()=>show("obj");
 let k="call";try{k=localStorage.getItem("btsTab")||"call"}catch(e){}show(tabs[k]?k:"call");
 </script>
 </body>

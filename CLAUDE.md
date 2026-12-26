@@ -194,7 +194,12 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 
 - Add an **Objections** tab to the BTS team guide from Alex Hormozi's objection "loops" (training "Building High-Performing
   Sales Teams"). Transcript + plan: `operations/sales-training/` (`objections-tab-plan.md` has his method and our decisions).
-  Not built yet; Lalita reviews before it goes to Georgina / GHL. Network: app.notta.ai and 4 notta.io hosts were allowed (Dec 25).
+  BUILT Dec 26 (draft, needs Lalita's review): `operations/objections/` (template.html + build.sh, pulls SVC from the Call Guide) =
+  3rd tab "Objections" in the team guide (artifact updated; build.sh + single.py include it; GHL single file rebuilt but NOT re-sent).
+  Layout: 4 rules, "the loop" step by step (confirm value → main concern → 5 universal loops with AAA → next step), "They say…" buttons
+  (time, price, partner, not sure it's for me, think about it, bad past experience): green = her approved Call Guide answer, then
+  new loops marked "New · needs Lalita's OK". Role-play practice mode (random client line, show answer). Spa-only; separate version
+  for high-ticket programs (Feminine Gut, acne) LATER (Lalita, Dec 26). Left out: "I could do it for more". Network: app.notta.ai and 4 notta.io hosts were allowed (Dec 25).
 
 ## Sending emails / messages: ALWAYS get approval first
 

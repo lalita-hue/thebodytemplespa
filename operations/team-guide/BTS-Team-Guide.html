@@ -27,6 +27,7 @@ html,body{margin:0;overflow:hidden}
   <div class="tabs" role="tablist">
     <button role="tab" id="t-call" aria-controls="f-call" aria-selected="true">Call Guide</button>
     <button role="tab" id="t-scripts" aria-controls="f-scripts" aria-selected="false">Scripts by service</button>
+    <button role="tab" id="t-obj" aria-controls="f-obj" aria-selected="false">Objections</button>
   </div>
 </div>
 <iframe id="f-call" role="tabpanel" aria-labelledby="t-call" srcdoc="&lt;!DOCTYPE html&gt;
@@ -252,12 +253,236 @@ bd.scrollTo({left:cols[i].offsetLeft-bd.offsetLeft-16,behavior:&quot;smooth&quot
 const go=()=&gt;show(document.getElementById(location.hash.slice(1))?location.hash.slice(1):&quot;massage&quot;);addEventListener(&quot;hashchange&quot;,go);go()}&lt;/script&gt;
 &lt;/body&gt;&lt;/html&gt;
 " title="Scripts by service" hidden></iframe>
+<iframe id="f-obj" role="tabpanel" aria-labelledby="t-obj" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;BTS objections&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&amp;family=Nunito+Sans:wght@400;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+:root{color-scheme:light dark;
+--bg:light-dark(#fff8f2,#1d1220);--card:light-dark(#ffffff,#2a1b2e);--ink:light-dark(#2b1a24,#f7ece6);--soft:light-dark(#7a5d68,#c9b3bb);
+--peach:light-dark(#ffd9c2,#5a2f2a);--acc:light-dark(#e8582a,#ff8a5c);--plum:light-dark(#4a2140,#f2c1a8);--line:light-dark(#f1ddd0,#41293f);--mint:light-dark(#e6f4ec,#1f3a2c)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 &quot;Nunito Sans&quot;,system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(160deg,#ffb48a,#ff8a5c 55%,#e8582a);color:#2b1a24;padding:18px max(4vw,16px) 22px}
+.top{display:flex;align-items:center;gap:12px;max-width:1150px;margin:auto}
+h1{font:700 clamp(28px,5vw,40px)/1.05 Outfit,sans-serif;margin:0}
+.top p{margin:2px 0 0;font-size:15px}
+.fields{max-width:1150px;margin:14px auto 0;display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+label{font-size:14px;font-weight:700;display:grid;gap:4px;min-width:220px}
+select{font:16px &quot;Nunito Sans&quot;,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:0;background:#fff8f2;color:#2b1a24}
+.mode{display:flex;gap:6px}
+.mode button{border-color:#4a2140;background:#fff8f2;color:#2b1a24}
+.mode button.on{background:#4a2140;color:#fff8f2}
+main{max-width:1150px;margin:auto;padding:18px max(4vw,16px) 40px}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+h2{font:700 22px/1.15 Outfit,sans-serif;margin:0 0 8px}
+h3{font:700 17px/1.2 Outfit,sans-serif;margin:14px 0 4px}
+button{font:700 15px &quot;Nunito Sans&quot;,sans-serif;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.on{background:var(--plum);color:var(--bg);border-color:var(--plum)}
+.card{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--line)}
+.say{font-size:clamp(18px,2.2vw,21px);line-height:1.45;background:var(--peach);border-radius:14px;padding:12px 16px;margin:8px 0}
+.say b{color:var(--acc)}
+.say.ok{background:var(--mint)}
+.tip{color:var(--soft);font-size:15px;margin:6px 0}
+.tone{display:inline-block;font-size:13px;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:1px 10px;margin:2px 0}
+.new{display:inline-block;font-size:12px;background:var(--acc);color:#fff;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.appr{display:inline-block;font-size:12px;background:#2e7d4f;color:#fff;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.path{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.path button{border-radius:12px;font-size:14px;padding:6px 12px}
+.path .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--bg);margin-right:6px;font-size:12px}
+.path button.on .n{background:var(--acc);color:#fff}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.nav button:last-child{background:var(--acc);border-color:var(--acc);color:#fff}
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.obj button{border-radius:12px;text-align:left}
+.aaa{background:var(--bg);border:1px dashed var(--acc);border-radius:14px;padding:10px 14px;margin:12px 0}
+.aaa p{margin:4px 0}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:0 0 18px}
+.rules div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:15px}
+.rules b{display:block;font-family:Outfit,sans-serif;font-size:16px}
+.loopline{border-left:3px solid var(--line);padding-left:12px;margin:10px 0}
+#practice .client{font:700 clamp(20px,2.6vw,24px)/1.35 Outfit,sans-serif;background:var(--plum);color:var(--bg);border-radius:16px;padding:16px 18px;margin:10px 0}
+#practice .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:20px}
+[hidden]{display:none!important}
+@media print{header{background:none;padding:0}.fields,.path,.nav,.obj,#practice,.mode{display:none!important}.cols{display:block}
+.say{background:none;border-left:4px solid #e8582a;padding:4px 10px;font-size:14px}.card{border:0;padding:0}body{font-size:13px;background:#fff;color:#000}
+#printAll{display:block!important}#learn{display:none}}
+#printAll{display:none}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+&lt;div class=&quot;top&quot;&gt;
+&lt;svg width=&quot;54&quot; height=&quot;54&quot; viewBox=&quot;0 0 64 64&quot; aria-hidden=&quot;true&quot;&gt;&lt;g fill=&quot;none&quot; stroke=&quot;#4a2140&quot; stroke-width=&quot;2.4&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M32 14v40&quot;/&gt;&lt;ellipse cx=&quot;20&quot; cy=&quot;22&quot; rx=&quot;13&quot; ry=&quot;5&quot; transform=&quot;rotate(-18 20 22)&quot; fill=&quot;#fff3&quot; /&gt;&lt;ellipse cx=&quot;44&quot; cy=&quot;22&quot; rx=&quot;13&quot; ry=&quot;5&quot; transform=&quot;rotate(18 44 22)&quot; fill=&quot;#fff3&quot;/&gt;&lt;ellipse cx=&quot;21&quot; cy=&quot;32&quot; rx=&quot;11&quot; ry=&quot;4&quot; transform=&quot;rotate(14 21 32)&quot; fill=&quot;#fff3&quot;/&gt;&lt;ellipse cx=&quot;43&quot; cy=&quot;32&quot; rx=&quot;11&quot; ry=&quot;4&quot; transform=&quot;rotate(-14 43 32)&quot; fill=&quot;#fff3&quot;/&gt;&lt;/g&gt;&lt;circle cx=&quot;32&quot; cy=&quot;12&quot; r=&quot;3.5&quot; fill=&quot;#4a2140&quot;/&gt;&lt;/svg&gt;
+&lt;div&gt;&lt;h1&gt;Objections&lt;/h1&gt;&lt;p&gt;The Body Temple Spa · what to say when they say anything but &quot;yes&quot;&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;fields&quot;&gt;
+&lt;label&gt;Service&lt;select id=&quot;fSvc&quot;&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;div class=&quot;mode&quot; role=&quot;group&quot; aria-label=&quot;Mode&quot;&gt;&lt;button id=&quot;mLearn&quot; class=&quot;on&quot;&gt;Use on a call&lt;/button&gt;&lt;button id=&quot;mPrac&quot;&gt;Role-play practice&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+&lt;div id=&quot;learn&quot;&gt;
+&lt;div class=&quot;rules&quot;&gt;
+&lt;div&gt;&lt;b&gt;&quot;No&quot; is the job&lt;/b&gt;Most people say no first. That&#x27;s normal. Each time, use one loop, then ask again.&lt;/div&gt;
+&lt;div&gt;&lt;b&gt;Ask, don&#x27;t tell&lt;/b&gt;Only questions. Never prove them wrong. Let them save face.&lt;/div&gt;
+&lt;div&gt;&lt;b&gt;Acknowledge, Associate, Ask&lt;/b&gt;Between every loop: agree, link them to our best clients, then ask.&lt;/div&gt;
+&lt;div&gt;&lt;b&gt;Always a next step&lt;/b&gt;Never end without a day and time: a booking, a held spot, or a call-back.&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;cols&quot;&gt;
+&lt;div&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;h2&gt;The loop, step by step &lt;span class=&quot;new&quot;&gt;New · needs Lalita&#x27;s OK&lt;/span&gt;&lt;/h2&gt;
+&lt;p class=&quot;tip&quot;&gt;Use it in this order, whatever they say. On a call, loop live. By text, one loop per message (max 1 text a day).&lt;/p&gt;
+&lt;div class=&quot;path&quot; id=&quot;path&quot;&gt;&lt;/div&gt;
+&lt;div id=&quot;stage&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;nav&quot;&gt;&lt;button id=&quot;prev&quot;&gt;← Back&lt;/button&gt;&lt;button id=&quot;next&quot;&gt;Next →&lt;/button&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;aside&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;h2&gt;They say…&lt;/h2&gt;
+&lt;p class=&quot;tip&quot;&gt;Green = already approved by Lalita (Call Guide). Then the loops if they still say no.&lt;/p&gt;
+&lt;div class=&quot;obj&quot; id=&quot;obj&quot;&gt;&lt;/div&gt;
+&lt;div id=&quot;objOut&quot; style=&quot;margin-top:12px&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/aside&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;practice&quot; hidden&gt;
+&lt;div class=&quot;card&quot;&gt;
+&lt;h2&gt;Role-play practice&lt;/h2&gt;
+&lt;p class=&quot;tip&quot;&gt;One person plays the client and reads the line. The other answers out loud, then taps &quot;Show the answer&quot; to compare. Pick a service above to change the scenarios.&lt;/p&gt;
+&lt;div class=&quot;client&quot; id=&quot;pLine&quot;&gt;&lt;/div&gt;
+&lt;p class=&quot;tip&quot; id=&quot;pHint&quot;&gt;&lt;/p&gt;
+&lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;pShow&quot;&gt;Show the answer&lt;/button&gt;&lt;button id=&quot;pNew&quot; class=&quot;on&quot;&gt;Next client →&lt;/button&gt;&lt;/div&gt;
+&lt;div id=&quot;pAns&quot; hidden&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;printAll&quot;&gt;&lt;/div&gt;
+&lt;/main&gt;
+&lt;footer&gt;The Future Is Yours.&lt;br&gt;© 2026 The Body Temple Spa. All rights reserved.&lt;/footer&gt;
+
+&lt;script&gt;
+{
+const SVC={&quot;massage&quot;: {&quot;fa&quot;: &quot;hot stones, hand or foot hydration, or an LED mask&quot;, &quot;wf&quot;: &quot;relaxation or pain relief&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting more like a 60-minute or a 90-minute massage?&quot;, &quot;label&quot;: &quot;Massage&quot;, &quot;svc&quot;: &quot;a massage&quot;, &quot;short&quot;: &quot;massage&quot;, &quot;problem&quot;: &quot;relax or relieve some pain&quot;, &quot;oq&quot;: &quot;Are you wanting something for relaxation or pain relief?&quot;, &quot;a3&quot;: &quot;Are you still looking for a massage to help with relaxation or pain relief?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Relaxation, stress relief, or pain relief?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your massage with [therapist]. How has your body been feeling since then?&quot;}, &quot;lymph&quot;: {&quot;fa&quot;: &quot;an infrared sauna blanket, anti-inflammatory oil, or hand or foot hydration&quot;, &quot;wf&quot;: &quot;fluid retention, bloating, or inflammation&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting more like a 60-minute or a 100-minute session?&quot;, &quot;label&quot;: &quot;Lymphatic&quot;, &quot;svc&quot;: &quot;a lymphatic drainage massage&quot;, &quot;short&quot;: &quot;lymphatic drainage massage&quot;, &quot;problem&quot;: &quot;get help with fluid retention, bloating and inflammation&quot;, &quot;oq&quot;: &quot;Are you wanting something for fluid retention, bloating, or inflammation?&quot;, &quot;a3&quot;: &quot;Are you still looking for a lymphatic drainage massage to help with fluid retention, bloating, or inflammation?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Fluid retention, bloating, or inflammation?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your lymphatic drainage massage with [therapist]. How has your body been feeling since then?&quot;}, &quot;postop&quot;: {&quot;fa&quot;: &quot;anti-inflammatory oil, or hand or foot hydration&quot;, &quot;wf&quot;: &quot;healing and recovery after surgery&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting more like a 60-minute or a 90-minute session?&quot;, &quot;label&quot;: &quot;Post-op lymphatic&quot;, &quot;svc&quot;: &quot;post-op lymphatic drainage&quot;, &quot;short&quot;: &quot;post-op lymphatic drainage&quot;, &quot;problem&quot;: &quot;heal and recover after your surgery, and prevent fibrosis&quot;, &quot;oq&quot;: &quot;Are you wanting something for healing and recovery after surgery?&quot;, &quot;a3&quot;: &quot;Are you still looking for post-op lymphatic drainage to help with healing and recovery after surgery?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Healing, swelling, or preventing fibrosis?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your post-op lymphatic drainage with [therapist]. How has your body been feeling since then?&quot;}, &quot;facial&quot;: {&quot;fa&quot;: &quot;an LED mask&quot;, &quot;wf&quot;: &quot;clearer, glowing skin&quot;, &quot;dq&quot;: &quot;May I know which facial you&#x27;re interested in? If you&#x27;re not sure, I can help you pick the best one for your skin.&quot;, &quot;label&quot;: &quot;Facials&quot;, &quot;svc&quot;: &quot;a facial&quot;, &quot;short&quot;: &quot;facial&quot;, &quot;problem&quot;: &quot;get clear, glowing, rejuvenated skin&quot;, &quot;oq&quot;: &quot;Are you wanting something for clearer, glowing skin?&quot;, &quot;a3&quot;: &quot;Are you still looking for a facial to help with clearer, glowing skin?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Clearer skin, more glow, or rejuvenation?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your facial with [therapist]. How is your skin doing since then?&quot;}, &quot;wax&quot;: {&quot;fa&quot;: &quot;a brow wax or a brow tint&quot;, &quot;wf&quot;: &quot;smooth, hair-free skin&quot;, &quot;dq&quot;: &quot;May I know if it&#x27;s just one area, or a few areas?&quot;, &quot;label&quot;: &quot;Waxing&quot;, &quot;svc&quot;: &quot;a wax&quot;, &quot;short&quot;: &quot;wax&quot;, &quot;problem&quot;: &quot;get smooth, hair-free skin&quot;, &quot;oq&quot;: &quot;Are you wanting something for smooth, hair-free skin?&quot;, &quot;a3&quot;: &quot;Are you still looking for a wax to help with smooth, hair-free skin?&quot;, &quot;pq&quot;: &quot;what area of your body are you wanting to get waxed?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your last wax with [therapist]. I wanted to check in… how is your skin doing? Any ingrown hairs, irritation, or hair that has grown back that we can help with?&quot;}, &quot;lash&quot;: {&quot;fa&quot;: &quot;a brow tint&quot;, &quot;dz&quot;: &quot;are you looking more to lengthen your lashes, to curl them, to make them darker, or all of it?&quot;, &quot;wf&quot;: &quot;lifted, beautiful lashes&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting just the lash lift, or the lift with a tint?&quot;, &quot;label&quot;: &quot;Lash&quot;, &quot;svc&quot;: &quot;a lash lift&quot;, &quot;short&quot;: &quot;lash lift&quot;, &quot;problem&quot;: &quot;have lifted, beautiful lashes and wake up ready&quot;, &quot;oq&quot;: &quot;Are you wanting a lash lift, a lash tint, or both?&quot;, &quot;a3&quot;: &quot;Are you still looking for a lash lift?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re looking for? A lash lift, a lash tint, or both?&quot;, &quot;back&quot;: &quot;It&#x27;s been about 6 weeks since your last lash lift, so they&#x27;re probably starting to come down. Would it be helpful if I save you a spot this week or next, to keep them lifted and beautiful?&quot;}, &quot;brow&quot;: {&quot;fa&quot;: &quot;a brow tint, or a lash tint if you&#x27;re already getting the brow tint&quot;, &quot;wf&quot;: &quot;defined, beautiful brows&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting just shaping, or lamination or a tint as well?&quot;, &quot;label&quot;: &quot;Brow&quot;, &quot;svc&quot;: &quot;brow services&quot;, &quot;short&quot;: &quot;brow appointment&quot;, &quot;problem&quot;: &quot;have defined, beautiful brows that frame your face&quot;, &quot;oq&quot;: &quot;Are you wanting shaping, lamination, or a tint?&quot;, &quot;a3&quot;: &quot;Are you still looking for brow services?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re looking for? Shaping, lamination, or tint?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your last brow appointment, so they&#x27;re probably starting to lose their shape. Would it be helpful if I save you a spot this week or next, to keep them defined and beautiful?&quot;}, &quot;pmu&quot;: {&quot;fa&quot;: &quot;a lash lift&quot;, &quot;wf&quot;: &quot;defined brows and/or lips&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting brows, lips, or both?&quot;, &quot;label&quot;: &quot;Permanent makeup&quot;, &quot;svc&quot;: &quot;permanent makeup&quot;, &quot;short&quot;: &quot;permanent makeup appointment&quot;, &quot;b1&quot;: &quot;[brows/lips] appointment&quot;, &quot;problem&quot;: &quot;enhance your natural beauty with defined brows and/or lips&quot;, &quot;oq&quot;: &quot;Are you wanting brows, lips, or both?&quot;, &quot;a3&quot;: &quot;Are you still looking for permanent makeup?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re looking for? Brows, lips, or both?&quot;, &quot;back&quot;: &quot;It&#x27;s been about 6 weeks since your [brows/lips] with [therapist], and I want to make sure your healing is going well. Could you send me a picture, just so we can see where you&#x27;re at? 💛&quot;, &quot;photo&quot;: &quot;Thank you so much for sending it! They&#x27;re healing in a good progression. There are a few sections where the color needs to be evened out, but in general they&#x27;re looking great! The next step is your perfecting session, just to make sure you get the best results possible and they last the 2–3 years they&#x27;re supposed to. Would it be helpful if I save you a spot this week or next?&quot;, &quot;refresh&quot;: &quot;It&#x27;s been about a year and a half since your [brows/lips] with [therapist]. I wanted to check in… how are you doing? Could you send me a picture, just so we can see how the color is holding up? 💛&quot;, &quot;refreshphoto&quot;: &quot;Thank you so much for sending it! They still look lovely, and around this time the color starts to soften a little. A color refresh brings back that definition, so they keep looking their best. Would it be helpful if I save you a spot this week or next?&quot;}, &quot;body&quot;: {&quot;fa&quot;: &quot;an infrared sauna blanket or an LED mask&quot;, &quot;wf&quot;: &quot;reducing localized fat&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re thinking of one session, or a series of sessions?&quot;, &quot;price&quot;: &quot;Yes, absolutely, I can share prices! It depends on the area and how many sessions. You get 15% off a series of sessions, and each area has its own price. May I know which area of your body you&#x27;re wanting to treat?&quot;, &quot;a2end&quot;: &quot;are you still wanting to reduce some localized fat&quot;, &quot;label&quot;: &quot;Body contouring&quot;, &quot;svc&quot;: &quot;body contouring&quot;, &quot;short&quot;: &quot;body contouring&quot;, &quot;problem&quot;: &quot;reduce localized fat&quot;, &quot;oq&quot;: &quot;Are you wanting something for reducing localized fat?&quot;, &quot;a3&quot;: &quot;Are you still looking for body contouring to help with reducing localized fat?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re looking for? Stomach, arms, or legs?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your body contouring with [therapist]. How has your body been feeling and looking since then?&quot;}, &quot;anx&quot;: {&quot;plan&quot;: 1, &quot;wf&quot;: &quot;depression and anxiety&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting more like 60 or 90 minutes?&quot;, &quot;label&quot;: &quot;Anxiety &amp; Depression plan&quot;, &quot;svc&quot;: &quot;a massage treatment plan for depression and anxiety&quot;, &quot;short&quot;: &quot;consultation&quot;, &quot;problem&quot;: &quot;feel more calm and more at ease&quot;, &quot;oq&quot;: &quot;Are you wanting something more for anxiety, feeling low, or both?&quot;, &quot;a3&quot;: &quot;Are you still looking for a massage treatment plan for depression and anxiety, to help you feel more calm and at ease?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Anxiety, feeling low, or trouble sleeping?&quot;, &quot;offer&quot;: &quot;Every session brings together nervous system regulation with massage, and we also add sound healing, and functional health recommendations like simple food, sleep, and supplements, because it&#x27;s normally not just one thing. But we could start just with a consultation. It&#x27;s $10, it goes toward your service, so the therapist can see you and know exactly what you need. Would that be helpful for you?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your session with [therapist]. How have you been feeling since then?&quot;, &quot;backplan&quot;: &quot;It&#x27;s been a little while since you finished your treatment plan with [therapist]. How have you been feeling since then? Have you been able to keep that calm and ease?&quot;}, &quot;pain&quot;: {&quot;plan&quot;: 1, &quot;wf&quot;: &quot;chronic pain&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re wanting more like 60 or 90 minutes?&quot;, &quot;label&quot;: &quot;Chronic Pain plan&quot;, &quot;svc&quot;: &quot;a massage treatment plan for chronic pain&quot;, &quot;short&quot;: &quot;consultation&quot;, &quot;problem&quot;: &quot;move with less pain&quot;, &quot;oq&quot;: &quot;Where in your body are you feeling the pain the most?&quot;, &quot;a3&quot;: &quot;Are you still looking for a massage treatment plan for chronic pain, to help you move with less pain?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Back or neck pain, joint pain, or tension that keeps coming back?&quot;, &quot;offer&quot;: &quot;Every session brings together nervous system regulation with massage, and we also add sound healing, and functional health recommendations like simple food, sleep, and supplements, because it&#x27;s normally not just one thing. But we could start just with a consultation. It&#x27;s $10, it goes toward your service, so the therapist can see you and know exactly what you need. Would that be helpful for you?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your session with [therapist]. How has your body been feeling since then?&quot;, &quot;backplan&quot;: &quot;It&#x27;s been a little while since you finished your treatment plan with [therapist]. How has your body been feeling since then? Have you been able to keep moving with less pain?&quot;}, &quot;womb&quot;: {&quot;plan&quot;: 1, &quot;wf&quot;: &quot;your cycle, fertility, or menopause&quot;, &quot;dq&quot;: &quot;May I know if you&#x27;re thinking of one session to start, or the 7-week plan?&quot;, &quot;label&quot;: &quot;Women&#x27;s Reproductive plan&quot;, &quot;svc&quot;: &quot;a women&#x27;s reproductive health treatment plan&quot;, &quot;short&quot;: &quot;consultation&quot;, &quot;problem&quot;: &quot;feel balanced and at ease in your body&quot;, &quot;oq&quot;: &quot;Are you wanting something for your cycle, fertility, or menopause?&quot;, &quot;a3&quot;: &quot;Are you still looking for a women&#x27;s reproductive health treatment plan, to help you feel balanced and at ease in your body?&quot;, &quot;pq&quot;: &quot;is there something specific you&#x27;re dealing with? Painful or irregular periods, trying to get pregnant, or menopause symptoms?&quot;, &quot;offer&quot;: &quot;Every session brings together a somatic session for nervous system regulation and healing, a gentle abdominal massage, and a custom vaginal steam with herbs picked just for you. We also add functional health recommendations like simple food and supplements, because it&#x27;s normally not just one thing. But we could start just with a consultation. It&#x27;s $10, it goes toward your service, so the therapist can see you and know exactly what you need. Would that be helpful for you?&quot;, &quot;back&quot;: &quot;It&#x27;s been a little while since your session with [therapist]. How has your body been feeling since then?&quot;, &quot;backplan&quot;: &quot;It&#x27;s been a little while since you finished your treatment plan with [therapist]. How has your body been feeling since then? Have you been able to keep that balance?&quot;}};
+const $=i=&gt;document.getElementById(i);
+const esc=s=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;({&quot;&amp;&quot;:&quot;&amp;amp;&quot;,&quot;&lt;&quot;:&quot;&amp;lt;&quot;,&quot;&gt;&quot;:&quot;&amp;gt;&quot;,&#x27;&quot;&#x27;:&quot;&amp;quot;&quot;,&quot;&#x27;&quot;:&quot;&amp;#39;&quot;}[c]));
+const cur=()=&gt;SVC[$(&quot;fSvc&quot;).value]||SVC.massage;
+const fill=t=&gt;{const s=cur(),v={service:s.svc,problem:s.problem,wf:s.wf,short:s.short,oq:s.oq,dq:s.dq};
+ return esc(t).replace(/\{(\w+)\}/g,(m,k)=&gt;&quot;&lt;b&gt;&quot;+esc(v[k]||m)+&quot;&lt;/b&gt;&quot;)};
+const say=(a,ok)=&gt;a.map(t=&gt;`&lt;div class=&quot;say${ok?&quot; ok&quot;:&quot;&quot;}&quot;&gt;${fill(t)}&lt;/div&gt;`).join(&quot;&quot;);
+const tone=t=&gt;t?`&lt;span class=&quot;tone&quot;&gt;Tone: ${esc(t)}&lt;/span&gt;`:&quot;&quot;;
+const tip=t=&gt;t?`&lt;p class=&quot;tip&quot;&gt;${fill(t)}&lt;/p&gt;`:&quot;&quot;;
+
+const AAA=`&lt;div class=&quot;aaa&quot;&gt;&lt;b&gt;Between every loop: Acknowledge · Associate · Ask&lt;/b&gt;
+&lt;p&gt;1 · &lt;i&gt;&quot;I totally understand, and…&quot;&lt;/i&gt; (agree, never &quot;but&quot;)&lt;/p&gt;
+&lt;p&gt;2 · &lt;i&gt;&quot;…honestly, that&#x27;s exactly what our clients who get the best results ask.&quot;&lt;/i&gt; or &lt;i&gt;&quot;That&#x27;s a really smart question.&quot;&lt;/i&gt;&lt;/p&gt;
+&lt;p&gt;3 · &lt;i&gt;&quot;May I share what I told a client last week who felt the same way?&quot;&lt;/i&gt; → then the next loop.&lt;/p&gt;&lt;/div&gt;`;
+
+/* [title, lines, tip, tone] */
+const STEPS=[
+[&quot;Confirm the value&quot;,[&quot;I completely understand. May I ask you a quick question?&quot;,&quot;Do you feel like {service} could help you {problem}, even a little?&quot;],&quot;Ask this first, whatever they said. \&quot;Even a little\&quot; makes yes easy: you&#x27;re asking if it gets them closer, not if it fixes everything. Then ask for the booking again: many people book right here.&quot;,&quot;warm, curious&quot;],
+[&quot;Find the main concern&quot;,[&quot;That makes sense. Just so I can help best… what&#x27;s your main concern?&quot;,&quot;Is there anything you&#x27;re worried might happen?&quot;],&quot;They&#x27;ll usually say one of these: time, price, partner, \&quot;not sure it&#x27;s for me\&quot;, or \&quot;I need to think about it\&quot;. Tap it on the right for the answer, or keep going with the loops below.&quot;,&quot;soft, caring&quot;],
+[&quot;Loop 1 · Their reason&quot;,[&quot;Can I ask you something? Could it be that [what they just said] is actually the reason you need this the most right now?&quot;],&quot;Turn their reason not to into the reason to. Example (busy): \&quot;Could it be that being so busy is the very reason your body needs this the most?\&quot; Example (stressed about money): \&quot;Could it be that with everything going on, you need something just for you even more?\&quot;&quot;,&quot;gentle, not clever&quot;],
+[&quot;Loop 2 · \&quot;If it weren&#x27;t an issue…\&quot;&quot;,[&quot;Just so I understand… if [their concern] wasn&#x27;t an issue, would you want to book {service}?&quot;,&quot;OK, so it&#x27;s really just [their concern]. Let&#x27;s see if we can solve that one together…&quot;],&quot;If yes, everything else is fine: solve only that one thing. For example a different day or time, a shorter session to start, or one session first instead of a series. Then ask for the booking. If no, ask: \&quot;What else is on your mind?\&quot;&quot;,&quot;calm, helpful&quot;],
+[&quot;Loop 3 · Zoom out&quot;,[&quot;Can I step back for a second? You told me you want to {problem}, and that&#x27;s exactly what {service} is for.&quot;,&quot;What part am I missing?&quot;],&quot;Use it when they&#x27;re stuck on small details. It brings them back to why they called.&quot;,&quot;kind, a little puzzled&quot;],
+[&quot;Loop 4 · Scale 1 to 10&quot;,[&quot;On a scale from 1 to 10, how ready do you feel to book?&quot;,&quot;What would make it a 10?&quot;],&quot;If they name something you can fix, fix it and ask again. If they say any number: \&quot;Honestly, that&#x27;s more than most people! Most people only feel like a 10 after their first session, once they feel the difference. Would it help to start with one and see how you feel?\&quot;&quot;,&quot;light, friendly&quot;],
+[&quot;Loop 5 · Best case, worst case&quot;,[&quot;Can I share how I think about it? Best case, you {problem}, and you finally feel the difference. Worst case, you try it once, you take some time just for yourself, and you know.&quot;,&quot;And if we wait, nothing really changes, right?&quot;],&quot;Waiting is the real risk. Never promise results we can&#x27;t guarantee: say \&quot;closer\&quot;, \&quot;feel the difference\&quot;.&quot;,&quot;honest, caring&quot;],
+[&quot;Next step&quot;,[&quot;So would [day] at [time] work for you, or is another day better?&quot;],&quot;Never end without a next step: a booking, a spot held for them, or a set day and time to call back. If they still say no after the loops, be warm: \&quot;Of course! May I check back with you on [day]?\&quot; and set the follow-up in GHL.&quot;,&quot;confident, warm&quot;]];
+
+/* key: [button, client line for practice, approved lines (Call Guide), approved tone, loops [[label, lines]] , tip] */
+const OB={
+time:[&quot;\&quot;I don&#x27;t have time\&quot;&quot;,&quot;Honestly, I&#x27;m just so busy right now.&quot;,[&quot;Can I ask you… when you say time, is it more that your schedule is just packed, or that you feel like you shouldn&#x27;t take time for yourself right now?&quot;,&quot;In your experience, when you have made time to take care of yourself, do you feel like it helps you show up better in everything else?&quot;],&quot;slow, concerned, not salesy&quot;,
+ [[&quot;It&#x27;s priorities, not time&quot;,[&quot;If taking care of yourself was the most important thing this week, where do you think it would fit?&quot;]],
+  [&quot;\&quot;When things slow down…\&quot;&quot;,[&quot;When do you think things will slow down for you?&quot;,&quot;In my experience there&#x27;s always something… would it help to pick a time now, even if it&#x27;s a little later?&quot;]],
+  [&quot;Start while busy&quot;,[&quot;Would it be better to start taking care of yourself while things are busy, so it actually lasts when life gets busy again?&quot;]]],
+ &quot;It&#x27;s about priorities, not time. Offer a shorter session or an early/late slot if that&#x27;s the real issue.&quot;],
+money:[&quot;\&quot;That&#x27;s expensive\&quot; / price&quot;,&quot;Hmm, that&#x27;s more than I wanted to spend.&quot;,[&quot;Expensive? May I know what you mean by expensive?&quot;,&quot;May I ask… what made you want to do this in the first place? Just because we do things a little bit differently here, just so I can understand.&quot;],&quot;confused on the first line, then curious and caring&quot;,
+ [[&quot;\&quot;If it were free…\&quot;&quot;,[&quot;Can I ask you something? If it was free, would you want it?&quot;,&quot;So it sounds like you really want it, and it&#x27;s more about making sure it&#x27;s worth it for you. What would make it worth it?&quot;]],
+  [&quot;\&quot;If all it did was…\&quot;&quot;,[&quot;If all it did was help you {problem} this week, would that be worth it to you?&quot;]],
+  [&quot;Someone cheaper&quot;,[&quot;I understand. If we were the same price, which one would you choose?&quot;,&quot;May I ask why?&quot;]],
+  [&quot;You&#x27;ll spend it anyway&quot;,[&quot;Can I share how some of our clients see it? The money will go somewhere this month either way… would it feel better to spend it on something that helps you {problem}?&quot;]],
+  [&quot;Really can&#x27;t afford it&quot;,[&quot;Would it help to start with one session, or a shorter one, so it feels easier?&quot;]]],
+ &quot;Money is usually about value. Never discount on the call. Treatment plans: payment plans are available (after the consultation). Left out on purpose: \&quot;I could do it for more\&quot;.&quot;],
+partner:[&quot;\&quot;I need to check with my partner\&quot;&quot;,&quot;Let me check with my husband first.&quot;,[&quot;Of course! That&#x27;s so thoughtful. Would it help if I text you the details so you can share them?&quot;,&quot;And just so I don&#x27;t give the spot away… would [day] at [time] work for both of you?&quot;],&quot;&quot;,
+ [[&quot;\&quot;What if they say no?\&quot;&quot;,[&quot;Of course. And what if they say no?&quot;]],
+  [&quot;What would they disagree with?&quot;,[&quot;What do you think they might not agree with?&quot;]],
+  [&quot;Do they know?&quot;,[&quot;Do they know you&#x27;ve been wanting to {problem}?&quot;]],
+  [&quot;Support, not permission&quot;,[&quot;Do you think they&#x27;d want to support something that helps you feel better?&quot;,&quot;Would it help to book it now, and share it with them as something you&#x27;re doing for yourself?&quot;]]],
+ &quot;Very gentle tone: we&#x27;re never against the partner. If they&#x27;d \&quot;do it anyway\&quot;: book it. The goal is their support, not their permission.&quot;],
+fit:[&quot;\&quot;I&#x27;m not sure it&#x27;s for me\&quot;&quot;,&quot;I don&#x27;t know… I&#x27;m not sure this is the right thing for me.&quot;,[],&quot;&quot;,
+ [[&quot;What doesn&#x27;t feel right?&quot;,[&quot;Of course, I totally understand. May I ask what specifically doesn&#x27;t feel right?&quot;]],
+  [&quot;Trade-offs&quot;,[&quot;I understand. Is [that thing] more important to you than being able to {problem}?&quot;]],
+  [&quot;Try it once&quot;,[&quot;Would you be open to trying it once, just to see how your body feels?&quot;]]],
+ &quot;For a preference they don&#x27;t like (card on file, therapist, length…): name the trade-off kindly, then ask. If it really isn&#x27;t a fit, recommend the right service from the Call Guide menu.&quot;],
+think:[&quot;\&quot;I need to think about it\&quot;&quot;,&quot;Let me think about it and get back to you.&quot;,[&quot;Of course, I totally understand. Just so I can help best… is it more the time, the price, or making sure it&#x27;s the right service for you?&quot;,&quot;That makes sense. Would it help if I hold [day] at [time] for you while you think, and you let me know?&quot;],&quot;&quot;,
+ [[&quot;What&#x27;s missing?&quot;,[&quot;That makes sense, you want to make a good decision. What information do you feel like you&#x27;re missing, so I can help?&quot;]],
+  [&quot;Closer or further?&quot;,[&quot;Do you feel like booking would get you closer or further from being able to {problem}?&quot;]],
+  [&quot;Sooner or later&quot;,[&quot;If you&#x27;re going to do it sooner or later, would it be nice to start feeling better now?&quot;]],
+  [&quot;If nothing changes&quot;,[&quot;Can I ask you… if nothing changes in the next few months, how do you think you&#x27;ll feel?&quot;]]],
+ &quot;Waiting has a cost, but say it softly. Last line only with warmth and a pause. Always offer to hold a spot.&quot;],
+burned:[&quot;\&quot;I had a bad experience before\&quot;&quot;,&quot;I tried this somewhere else and it didn&#x27;t really help.&quot;,[],&quot;&quot;,
+ [[&quot;Listen first&quot;,[&quot;Oh, I&#x27;m so sorry that happened. May I ask what happened?&quot;]],
+  [&quot;Don&#x27;t let it happen twice&quot;,[&quot;That makes so much sense. Would it be fair if that one experience kept you from feeling better?&quot;,&quot;Would you be open to letting us show you how we do things a little differently here?&quot;]]],
+ &quot;New answer (not in the Call Guide yet). Never talk badly about another spa. Listen, then use what they tell you to explain what we&#x27;d do differently.&quot;]};
+
+let st={step:0,obj:&quot;time&quot;,mode:&quot;learn&quot;,p:null};
+function loopsHTML(k){const o=OB[k];
+ return `&lt;h2&gt;${esc(o[0])}&lt;/h2&gt;`+(o[2].length?`&lt;h3&gt;Approved answer &lt;span class=&quot;appr&quot;&gt;Lalita OK&lt;/span&gt;&lt;/h3&gt;${tone(o[3])}${say(o[2],1)}`:&quot;&quot;)+
+ `&lt;h3&gt;If they still say no &lt;span class=&quot;new&quot;&gt;New · needs Lalita&#x27;s OK&lt;/span&gt;&lt;/h3&gt;`+
+ o[4].map(l=&gt;`&lt;div class=&quot;loopline&quot;&gt;&lt;b&gt;${esc(l[0])}&lt;/b&gt;${say(l[1])}&lt;/div&gt;`).join(&quot;&quot;)+tip(o[5])+
+ `&lt;p class=&quot;tip&quot;&gt;Then go back to &lt;b&gt;Next step&lt;/b&gt;: ask for a day and time.&lt;/p&gt;`}
+function render(){
+ $(&quot;path&quot;).innerHTML=STEPS.map((s,i)=&gt;`&lt;button class=&quot;${i===st.step?&quot;on&quot;:&quot;&quot;}&quot; data-i=&quot;${i}&quot;&gt;&lt;span class=&quot;n&quot;&gt;${i+1}&lt;/span&gt;${esc(s[0])}&lt;/button&gt;`).join(&quot;&quot;);
+ const s=STEPS[st.step];
+ $(&quot;stage&quot;).innerHTML=`&lt;h2&gt;${esc(s[0])}&lt;/h2&gt;${tone(s[3])}${say(s[1])}${tip(s[2])}`+(st.step&gt;=2&amp;&amp;st.step&lt;=6?AAA:&quot;&quot;);
+ $(&quot;prev&quot;).disabled=st.step===0;$(&quot;next&quot;).disabled=st.step===STEPS.length-1;
+ $(&quot;obj&quot;).innerHTML=Object.entries(OB).map(([k,o])=&gt;`&lt;button class=&quot;${k===st.obj?&quot;on&quot;:&quot;&quot;}&quot; data-k=&quot;${k}&quot;&gt;${esc(o[0])}&lt;/button&gt;`).join(&quot;&quot;);
+ $(&quot;objOut&quot;).innerHTML=loopsHTML(st.obj);
+ $(&quot;printAll&quot;).innerHTML=`&lt;h2&gt;The loop&lt;/h2&gt;`+STEPS.map(s=&gt;`&lt;section&gt;&lt;h3&gt;${esc(s[0])}&lt;/h3&gt;${say(s[1])}${tip(s[2])}&lt;/section&gt;`).join(&quot;&quot;)+Object.keys(OB).map(loopsHTML).join(&quot;&quot;);
+ if(st.mode===&quot;prac&quot;)prac(false);
+}
+function prac(newOne){
+ const keys=Object.keys(OB);
+ if(newOne||!st.p){let k;do{k=keys[Math.floor(Math.random()*keys.length)]}while(keys.length&gt;1&amp;&amp;k===st.p);st.p=k;$(&quot;pAns&quot;).hidden=true;$(&quot;pShow&quot;).textContent=&quot;Show the answer&quot;}
+ const o=OB[st.p],s=cur();
+ $(&quot;pLine&quot;).textContent=&quot;Client (&quot;+s.label+&quot;): \u201C&quot;+o[1]+&quot;\u201D&quot;;
+ $(&quot;pHint&quot;).textContent=&quot;Your turn: acknowledge, then ask. Try the approved answer first, then one loop.&quot;;
+ $(&quot;pAns&quot;).innerHTML=loopsHTML(st.p);
+}
+$(&quot;path&quot;).onclick=e=&gt;{const b=e.target.closest(&quot;button&quot;);if(b){st.step=+b.dataset.i;render()}};
+$(&quot;obj&quot;).onclick=e=&gt;{const b=e.target.closest(&quot;button&quot;);if(b){st.obj=b.dataset.k;render();$(&quot;objOut&quot;).scrollIntoView({block:&quot;nearest&quot;,behavior:&quot;smooth&quot;})}};
+$(&quot;prev&quot;).onclick=()=&gt;{st.step=Math.max(0,st.step-1);render()};
+$(&quot;next&quot;).onclick=()=&gt;{st.step=Math.min(STEPS.length-1,st.step+1);render()};
+$(&quot;pShow&quot;).onclick=()=&gt;{const h=$(&quot;pAns&quot;).hidden;$(&quot;pAns&quot;).hidden=!h;$(&quot;pShow&quot;).textContent=h?&quot;Hide the answer&quot;:&quot;Show the answer&quot;};
+$(&quot;pNew&quot;).onclick=()=&gt;prac(true);
+function mode(m){st.mode=m;$(&quot;learn&quot;).hidden=m!==&quot;learn&quot;;$(&quot;practice&quot;).hidden=m!==&quot;prac&quot;;$(&quot;mLearn&quot;).classList.toggle(&quot;on&quot;,m===&quot;learn&quot;);$(&quot;mPrac&quot;).classList.toggle(&quot;on&quot;,m===&quot;prac&quot;);if(m===&quot;prac&quot;)prac(true)}
+$(&quot;mLearn&quot;).onclick=()=&gt;mode(&quot;learn&quot;);$(&quot;mPrac&quot;).onclick=()=&gt;mode(&quot;prac&quot;);
+$(&quot;fSvc&quot;).innerHTML=Object.entries(SVC).map(([k,s])=&gt;`&lt;option value=&quot;${k}&quot;&gt;${esc(s.label)}&lt;/option&gt;`).join(&quot;&quot;);
+$(&quot;fSvc&quot;).onchange=render;
+render();
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+" title="Objections" hidden></iframe>
 </div>
 <script>
 (function(){const w=document.getElementById("bts");if(w&&w.parentNode!==document.body)document.body.appendChild(w);document.documentElement.style.overflow="hidden";document.body.style.overflow="hidden"})();
-const tabs={call:document.getElementById("t-call"),scripts:document.getElementById("t-scripts")};
+const tabs={call:document.getElementById("t-call"),scripts:document.getElementById("t-scripts"),obj:document.getElementById("t-obj")};
 function show(k){for(const [n,b] of Object.entries(tabs)){const on=n===k;b.setAttribute("aria-selected",on);document.getElementById("f-"+n).hidden=!on}try{localStorage.setItem("btsTab",k)}catch(e){}}
-tabs.call.onclick=()=>show("call");tabs.scripts.onclick=()=>show("scripts");
+tabs.call.onclick=()=>show("call");tabs.scripts.onclick=()=>show("scripts");tabs.obj.onclick=()=>show("obj");
 let k="call";try{k=localStorage.getItem("btsTab")||"call"}catch(e){}show(tabs[k]?k:"call");
 </script>
 </body>
