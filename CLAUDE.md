@@ -425,6 +425,8 @@ business facts in this file.
   can't be tied to Facebook. FB gift card ad ("Static | a | Gift Cards | Website | 12-14-2026 - Copy") actually spent Dec 19–26: $158.56,
   176 link clicks. Russel (ads; GHL user email russelmedia28@gmail.com) is the person for ad tracking: email "Gift card list for December"
   with the PDF drafted Dec 26, asking him to pass UTM + pixel purchase into GHL (waiting on Lalita's OK to send).
+  SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
+  raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
