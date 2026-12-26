@@ -553,7 +553,7 @@ business facts in this file.
   service price (P, else M) + add-ons, plus gift cards / deposits / ClassPass at M (col M is often blank on done visits). TIPS are neither
   revenue nor spa cost: shown separately; "Paid to therapists" = commission only, the pay table adds tips for total pay.
   MONEY TAB = MATCHES THE BANK (Lalita, Dec 26): "All money in" = revenue + tips (compare with bank deposits; card fees and ClassPass
-  lump-sum payouts make it differ a little). Then: tips → therapists, commission → therapists, ad spend, what's left for the spa.
+  lump-sum payouts make it differ a little). 4 tiles (Lalita, Dec 26): All money in | Paid to therapists (commission + tips in ONE card) | Ad spend | What's left for the spa.
   Marketing ROI note: the "Facebook – Gift Cards ad" row matches Source "Gift Card", so it credits ALL gift card sales to the ad (wrong).
 
 ## Email marketing (Kit)
