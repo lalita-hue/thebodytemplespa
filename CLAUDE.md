@@ -625,6 +625,9 @@ business facts in this file.
   the 2nd visit; 74% of those who return do it within 60 days. Plan: rebook at checkout, membership offer at the first visit, packages
   with money up front, day-21 and day-45 coming-back texts, solo offer for couples guests, add-ons; pause or fix Google Body Contouring
   (0 booked) and look at Facebook Lymphatic follow-up (0 booked); target come-back 19% → 35% in 90 days. NOTHING done yet: waiting on Lalita.
+  HORMOZI NOTES (Lalita shared 2 transcripts Dec 27, "save it, we continue tomorrow"): `operations/sales-training/hormozi-ltv-pricing-notes.md`
+  (LTGP:CAC, 8 ways to raise LTV, CAC front to back, pricing: big head/long tail, monthly vs quarterly vs annual churn, VIP annual).
+  CONTINUE Dec 28: go over the LTV/CAC plan + these notes with Lalita.
 
 ## Email marketing (Kit)
 
