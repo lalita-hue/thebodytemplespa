@@ -436,6 +436,8 @@ business facts in this file.
   "How did you hear about us?" field, website call-tracking number). Shown to Lalita, NOT sent.
   Lalita (Dec 26): drop the "How did you hear about us?" question; keep the call-tracking idea = separate numbers for the website and
   the Google Business Profile, to tell those calls apart.
+  WEBINAR ADS = Joe from Wojo Media (Lalita, Dec 26): the webinar Meta-vs-GHL lead gap (156 vs 124) goes to Joe, not Kayium.
+  Kayium keeps only the lymphatic lead form gap. Email to Joe comes after the Kayium one.
   UTMs: Lalita will add the tracking tags herself (Dec 26, to save the specialist's cost). How-to + ready links: `operations/utm-links.md`.
   Drop the UTM point from Kayium's email.
   Russel manages the spa's Instagram, Facebook, YouTube and TikTok (Lalita, Dec 26): he swaps those links. Google listing is already
