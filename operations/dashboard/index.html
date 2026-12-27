@@ -61,6 +61,7 @@
 <button role="tab" id="tb-money" aria-controls="tab-money" aria-selected="false">Money &amp; therapist pay</button>
 <button role="tab" id="tb-top" aria-controls="tab-top" aria-selected="false">Top services</button>
 <button role="tab" id="tb-rep" aria-controls="tab-rep" aria-selected="false">Repeat clients</button>
+<button role="tab" id="tb-ltv" aria-controls="tab-ltv" aria-selected="false">LTV &amp; CAC</button>
 </nav>
 <div id="tab-leads" class="tabpage" role="tabpanel">
 <section class="tiles" id="kpi-tiles">
@@ -182,6 +183,37 @@
 </section>
 </div>
 
+<div id="tab-ltv" class="tabpage" role="tabpanel" hidden>
+<p class="lede"><span data-draw="ltvTake">—</span></p>
+<section class="tiles" id="ltv-tiles">
+<div class="card tile" id="tile-ltv" data-embeddable><div class="lab">Client value in 12 months (LTV)</div><div class="num" data-draw="uLtv" data-source="unit" data-field="ltv" data-row="0">—</div><div class="note">What a new client pays us in their first year, on average</div></div>
+<div class="card tile" id="tile-gm" data-embeddable><div class="lab">Gross margin</div><div class="num" data-draw="uGm" data-source="unit" data-field="gm" data-row="0">—</div><div class="note">Revenue left after therapist commission (December; products not included)</div></div>
+<div class="card tile" id="tile-ltgp" data-embeddable><div class="lab">Lifetime gross profit per client</div><div class="num" data-draw="uLtgp" data-source="unit" data-field="ltgp" data-row="0">—</div><div class="note">LTV × gross margin: the number Hormozi uses</div></div>
+<div class="card tile" id="tile-cac" data-embeddable><div class="lab">Cost to get a new client from ads (paid CAC)</div><div class="num" data-draw="uCac" data-source="unit" data-field="paidCac" data-row="0">—</div><div class="note" data-draw="uCacNote"></div></div>
+<div class="card tile" id="tile-ratio" data-embeddable><div class="lab">LTGP : paid CAC</div><div class="num" data-draw="uRatio" data-source="unit" data-field="paidRatio" data-row="0">—</div><div class="note">Goal: at least 3 to 1</div><div class="note" data-draw="uRatioNote"></div></div>
+<div class="card tile" id="tile-30" data-embeddable><div class="lab">First 30 days pays back</div><div class="num" data-draw="u30" data-source="unit" data-field="pay30" data-row="0">—</div><div class="note" data-draw="u30Note"></div></div>
+<div class="card tile" id="tile-back2" data-embeddable><div class="lab">New clients who came back</div><div class="num" data-draw="uBack" data-source="unit" data-field="back" data-row="0">—</div><div class="note">Came for a 2nd visit, ever (cohorts at least 2 months old)</div></div>
+</section>
+<section class="card" id="cacads" data-embeddable>
+<h2>Cost to get a new client, per ad</h2>
+<p class="sub">December ad spend ÷ new clients each ad brought in (services booked + gift cards bought), compared with what a client is worth. Green = at least 3 to 1. The webinar is a different offer (acne program), so it's shown on its own and left out of the spa CAC.</p>
+<div class="tw"><table data-source="unit" data-row-key="channel">
+<thead><tr><th>Ad</th><th>Spend</th><th>New clients</th><th>CAC</th><th>LTGP : CAC</th><th>First 30 days gross profit ÷ CAC</th></tr></thead>
+<tbody data-draw="cacRows"></tbody></table></div>
+</section>
+<section class="card" id="cohorts" data-embeddable>
+<h2>What clients pay over time, by the month they first paid</h2>
+<p class="sub">From the Client Value tab: every GHL payment since July 2025. Newer months haven't had time to grow yet, so their numbers look smaller.</p>
+<div class="tw"><table data-source="cohorts" data-row-key="Month first paid">
+<thead><tr><th>First paid</th><th>New clients</th><th>First 30 days</th><th>90 days</th><th>180 days</th><th>12 months</th><th>So far</th><th>Came back</th><th>Visits so far</th></tr></thead>
+<tbody data-draw="cohortRows"></tbody></table></div>
+</section>
+<section class="card" id="hormozi" data-embeddable>
+<h2>How to read these (Alex Hormozi's numbers)</h2>
+<p class="sub"><b>LTV</b> is how much a client pays us over time. <b>Gross margin</b> is how much of each dollar is left after the cost of doing the service (therapist pay). <b>LTGP</b> (lifetime gross profit) = LTV × gross margin: what a client is really worth to the spa. <b>CAC</b> is what we spend on ads to get one new paying client. Paid CAC counts only the clients the ads brought; blended CAC divides by every new client, free channels too. Hormozi's two rules: LTGP should be at least 3 times CAC, and the gross profit from a new client's first 30 days should cover their CAC, so ads pay for themselves within the month. To grow LTV: get more clients to come back (memberships, packages, rebooking before they leave). To lower CAC: put spend on the ads that bring clients and fix the ones that don't.</p>
+</section>
+</div>
+
 <details id="notes"><summary>How these numbers are counted</summary>
 <p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up"; gift card leads are counted as leads and shown apart; a gift card counts as bought when its amount is in Amount Collected or Service Cost. Each lead sits in one channel: each ad on its own (from Source, Offer / Campaign and Category), free channels (Google Business Profile, Website, Phone, ClassPass, Instagram), and the gift card payment link on its own because it has no tracking yet. Gift cards bought by phone or on the website count under that channel. Booked or bought means "Booked?" is Yes or money was collected (gift cards), and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai. "All money in" is all revenue plus tips, so it can be compared with bank deposits (the bank gets a little less because of card fees, and ClassPass pays later in one lump sum). Tips pass straight through to the therapists and are not spa revenue. Therapist pay uses the Staff tab commission % on the service price (or amount collected) plus add-ons, for rows with a therapist and an appointment date in December, like the Payslip tab. Revenue counts finished visits at their service price (or amount collected) plus add-ons, and rows with no therapist (gift cards, deposits, ClassPass) at the amount collected; cancelled rows are left out. Service groups: permanent makeup on its own, facials (incl. Luminous Facial Lift and lymphatic facials) under Esthetics, the rest of lymphatic under Lymphatic, body sculpting and contouring in one group, lashes and waxing under Esthetics. "What's left" is before rent, products and other costs.</p>
 </details>
@@ -191,7 +223,7 @@
 function sheetRows({answer}){
   const v=(answer&&answer.values)||[];
   if(!v.length) throw new Error("The sheet returned no rows.");
-  let h=v.findIndex(r=>["Date","Channel / Offer","Therapist","Client"].includes(String(r[0]??"").trim()));
+  let h=v.findIndex(r=>["Date","Channel / Offer","Therapist","Client","Month first paid"].includes(String(r[0]??"").trim()));
   if(h<0) throw new Error("Couldn't find the header row (Date / Channel / Offer) in the sheet.");
   const cols=v[h].map(c=>String(c).trim());
   let end=v.findIndex((r,i)=>i>h&&/^(THE BODY TEMPLE SPA|MONTH TOTAL|INDIVIDUAL LEAD TRACKER)/.test(String(r[0]??"").trim()));
@@ -202,6 +234,7 @@ function sheetRows({answer}){
 dash.loader("leads",{description:"Turns the sheet's grid into rows, using the header row (Date, Client Type, …) as column names.",fn:sheetRows});
 dash.loader("staff",{description:"Turns the Staff tab grid into rows, using its header row as column names.",fn:sheetRows});
 dash.loader("clients",{description:"Turns the Repeat Clients tab grid into rows, using its header row (Client, Type, …) as column names.",fn:sheetRows});
+dash.loader("cohorts",{description:"Turns the Client Value tab grid into rows, using its header row (Month first paid, …) as column names.",fn:sheetRows});
 dash.loader("roi",{description:"Turns the Marketing ROI grid into rows, using its header row as column names.",fn:sheetRows});
 
 window.btsMoney=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
@@ -343,6 +376,23 @@ dash.calc("repeat",{inputs:["clients","sales"],title:"Repeat clients",descriptio
  fn:(cl,sales)=>{const n=v=>parseFloat(v)||0;const rep=cl.filter(r=>String(r["Type"]).trim()==="Repeat");
   const before=rep.filter(r=>String(r["Came before December?"]).trim()==="Yes").length;
   return [{clients:cl.length,repeat:rep.length,rate:cl.length?rep.length/cl.length:0,before,newBack:rep.length-before,once:cl.length-rep.length,repVisits:d3.sum(rep,r=>n(r["December visits"])),allVisits:d3.sum(cl,r=>n(r["December visits"])),...(()=>{const is=btsNameMatch(rep.map(r=>r["Client"]));const sv=(sales||[]).filter(x=>x.category!=="Gift Cards");const rr=d3.sum(sv.filter(x=>is(x.name)),x=>x.value),all=d3.sum(sv,x=>x.value);return {repRev:Math.round(rr*100)/100,allRev:Math.round(all*100)/100}})()}]}});
+dash.calc("unit",{inputs:["cohorts","roi","channels","money"],title:"LTV and CAC",description:"Client value (LTV) = average paid in the first 12 months by clients whose first payment was at least 13 months ago (Client Value tab, weighted by clients). Gross margin = (revenue − therapist commission) ÷ revenue this month. LTGP = LTV × gross margin. CAC = December spa ad spend (all ads except the acne webinar) ÷ new paying clients this month (Client Value tab, current month). 30-day payback = average gross profit in a new client's first 30 days ÷ CAC. Per ad: spend ÷ new clients it brought (services booked + gift cards bought, from 'What each channel brought in').",
+ fn:(co,roi,ch,money)=>{
+  const n=v=>parseFloat(String(v).replace(/[$,%\s]/g,""))||0;
+  const wavg=(rows,f)=>{const t=d3.sum(rows,r=>n(r["New paying clients"]));return t?d3.sum(rows,r=>n(r["New paying clients"])*n(r[f]))/t:0};
+  const full12=co.filter(r=>String(r["Full 12 months?"]).trim()==="Yes"),full30=co.filter(r=>String(r["Full 30 days?"]).trim()==="Yes");
+  const ltv=wavg(full12,"Avg paid in first 12 months"),v30=wavg(full30,"Avg paid in first 30 days"),back=wavg(full30,"Came back for another visit (%)")/100;
+  const m=money&&money[0]?money[0]:{revenue:0,commission:0};const gm=m.revenue?(m.revenue-m.commission)/m.revenue:0;
+  const cur=co[co.length-1]||{},newC=n(cur["New paying clients"]);
+  const rows=roi.filter(r=>String(r["Channel / Offer"]).trim()!=="TOTAL");
+  const web=d3.sum(rows.filter(r=>/webinar/i.test(r["Channel / Offer"])),r=>btsMoney(r["Ad Spend"]));
+  const spa=d3.sum(rows.filter(r=>!/webinar/i.test(r["Channel / Offer"])),r=>btsMoney(r["Ad Spend"]));
+  const cac=newC?spa/newC:0,ltgp=ltv*gm,gp30=v30*gm;
+  const ads=ch.filter(c=>c.spend>0).map(c=>{const nc=c.services+c.gifts,cc=nc?c.spend/nc:null;return {gift:/Gift cards$/.test(c.channel),channel:c.channel,spend:c.spend,newClients:nc,cac:cc,ratio:cc?ltgp/cc:null,pay30:cc?gp30/cc:null,webinar:/Webinar/.test(c.channel)}});
+  const spaAds=ads.filter(a=>!a.webinar),paidNew=d3.sum(spaAds,a=>a.newClients),paidCac=paidNew?spa/paidNew:0;
+  const r2=x=>Math.round(x*100)/100;
+  return [{paidNew,paidCac:r2(paidCac),paidRatio:paidCac?ltgp/paidCac:0,paidPay30:paidCac?gp30/paidCac:0,ltv:r2(ltv),v30:r2(v30),gm,ltgp:r2(ltgp),gp30:r2(gp30),newClients:newC,month:cur["Month first paid"]||"",spaSpend:r2(spa),webSpend:r2(web),cac:r2(cac),ratio:cac?ltgp/cac:0,pay30:cac?gp30/cac:0,back,ads}];
+ }});
 dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:"Counts of the 'If Not Booked — Why?' column (L) for December leads who didn't book.",
  fn:(leads)=>{
   const m=new Map();
@@ -491,6 +541,7 @@ document.querySelectorAll(".bts .tabs button").forEach(b=>b.addEventListener("cl
  dash.setLink(b.getAttribute("aria-controls"));
 }));
 if(location.hash==="#tab-money")document.getElementById("tb-money")?.click();
+if(location.hash==="#tab-ltv")document.getElementById("tb-ltv")?.click();
 if(location.hash==="#tab-rep")document.getElementById("tb-rep")?.click();
 if(location.hash==="#tab-top")document.getElementById("tb-top")?.click();
 const mk=()=>{const k=dash.data("money");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
@@ -559,6 +610,26 @@ dash.draw("repRows",tb=>{
  if(d.status!=="ok"){tb.replaceChildren();if(d.status==="error"){const tr=tb.insertRow(),td=tr.insertCell();td.colSpan=5;td.textContent="The Repeat Clients tab didn't load."}return}
  tb.replaceChildren(...d.data.filter(r=>String(r["Type"]).trim()==="Repeat").map(r=>{const tr=document.createElement("tr");
   ["Client","Visits ever","December visits","First visit","Last visit"].forEach(c=>{const td=document.createElement("td");td.textContent=String(r[c]??"");tr.appendChild(td)});return tr}));
+});
+const uk=()=>{const k=dash.data("unit");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
+const ut=(name,f)=>dash.draw(name,el=>{el.classList.toggle("dash-skeleton",dash.data("unit").status==="loading");const k=uk();el.textContent=k?f(k):"—"});
+const usd2=v=>"$"+d3.format(",.0f")(v),rx=v=>d3.format(".1f")(v)+" to 1";
+ut("uLtv",k=>usd2(k.ltv));ut("uGm",k=>fmtPct(k.gm));ut("uLtgp",k=>usd2(k.ltgp));ut("uCac",k=>usd2(k.paidCac));
+ut("uCacNote",k=>`${usd2(k.spaSpend)} spa ad spend ÷ ${fmtN(k.paidNew)} new clients the ads brought in (webinar ${usd2(k.webSpend)} left out). Blended: ${usd2(k.cac)} (÷ all ${fmtN(k.newClients)} new paying clients, free channels too)`);
+ut("uRatio",k=>rx(k.paidRatio));ut("uRatioNote",k=>`Blended (all new clients): ${rx(k.ratio)}`);ut("u30",k=>d3.format(".1f")(k.paidPay30)+"x");ut("u30Note",k=>`${usd2(k.gp30)} gross profit in a new client's first 30 days vs ${usd2(k.paidCac)} paid CAC (goal: 1x or more)`);
+ut("uBack",k=>fmtPct(k.back));
+ut("ltvTake",k=>`A new client pays about ${usd2(k.ltv)} in their first year, which leaves ${usd2(k.ltgp)} after therapist pay. Getting one costs about ${usd2(k.cac)} in ads, so each new client is worth ${rx(k.ratio)} overall (goal: 3 to 1). But a client who comes from an ad costs about ${usd2(k.paidCac)}, which is only ${rx(k.paidRatio)}: the ads don't pay for themselves yet. Only ${fmtPct(k.back)} of new clients come back for a 2nd visit: that's the biggest lever to grow LTV.`);
+dash.draw("cacRows",tb=>{const k=uk();if(!k){tb.replaceChildren();return}
+ const f0=v=>"$"+d3.format(",.0f")(v);
+ tb.replaceChildren(...k.ads.map(a=>{const tr=document.createElement("tr");
+  [a.channel+(a.webinar?" (acne program)":""),f0(a.spend),a.gift?"can't track":fmtN(a.newClients),a.gift?"can't track":a.cac!=null?f0(a.cac):"no new clients",a.webinar?"different offer":a.ratio!=null?rx(a.ratio):"–",a.webinar?"–":a.pay30!=null?d3.format(".1f")(a.pay30)+"x":"–"].forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;
+   if(!a.webinar&&!a.gift){if(i===4)td.className=a.ratio!=null&&a.ratio>=3?"ok":"bad";if(i===5&&a.pay30!=null)td.className=a.pay30>=1?"ok":"bad"}tr.appendChild(td)});return tr}));
+});
+dash.draw("cohortRows",tb=>{const d=dash.data("cohorts");
+ if(d.status!=="ok"){tb.replaceChildren();if(d.status==="error"){const tr=tb.insertRow(),td=tr.insertCell();td.colSpan=9;td.textContent="The Client Value tab didn't load."}return}
+ const n=v=>parseFloat(String(v).replace(/[$,%\s]/g,""))||0,f0=v=>"$"+d3.format(",.0f")(n(v));
+ tb.replaceChildren(...d.data.slice().reverse().map(r=>{const tr=document.createElement("tr");
+  [r["Month first paid"],fmtN(n(r["New paying clients"])),f0(r["Avg paid in first 30 days"]),f0(r["Avg paid in first 90 days"]),f0(r["Avg paid in first 180 days"]),String(r["Full 12 months?"]).trim()==="Yes"?f0(r["Avg paid in first 12 months"]):"not a year yet",f0(r["Avg paid so far"]),n(r["Came back for another visit (%)"])+"%",String(r["Avg visits so far"])].forEach(v=>{const td=document.createElement("td");td.textContent=v;tr.appendChild(td)});return tr}));
 });
 dash.draw("srcCards",el=>{
  const d=dash.data("svcSources");el.classList.toggle("dash-skeleton",d.status==="loading");

@@ -610,6 +610,16 @@ business facts in this file.
   no-lead-row visits = "Package & other visits (no lead row)". Repeat tab has a "Revenue from repeat clients" tile (Dec 1–27: ~1/3 of
   service revenue).
   ClassPass stays its own channel in the channel table.
+  MONEY CHECK (Lalita, Dec 27): GHL dashboard "total revenue" $25.59K = Dec successful GHL payments ($25,590.65 Dec 1–27); the dashboard's
+  "All money in" ($25,601) matches it within ~$10. "Revenue from booked leads" ($21.7K) is a different number: only people who came in
+  as leads this month (no repeat/package visits, no tips).
+  LTV & CAC TAB (Lalita, Dec 27, Hormozi's numbers): dashboard 5th tab "LTV & CAC" reads tab "Client Value" (sheetId 764395168), built by
+  `operations/scripts/client_value.py` from ALL GHL payments since Jul 2025 (cohort = month of first payment; avg paid in first
+  30/90/180 days/12 months, % came back, visits). LTV = 12-month value of cohorts 13+ months old (~$202); gross margin = (revenue −
+  commission) ÷ revenue (~77%, products not included); LTGP = LTV × GM (~$156). Paid CAC = spa ad spend (all ads except the acne webinar)
+  ÷ new clients the ads brought (Dec: $3,072 ÷ 14 = ~$219 → LTGP:CAC ~0.7 to 1, goal 3 to 1; first 30 days pays back ~0.5x, goal 1x);
+  blended CAC = ÷ all new paying clients (105 → ~$29, 5.3 to 1). Only ~19% of new clients come back for a 2nd visit. Per-ad CAC table;
+  the webinar is a different offer (acne program) and isn't compared with spa LTV. Refresh the tab monthly (re-run the script).
 
 ## Email marketing (Kit)
 
