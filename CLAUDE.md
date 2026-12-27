@@ -449,8 +449,8 @@ business facts in this file.
   SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
   raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
 - 12/26 tracker WRITTEN (Lalita OK, Dec 26): 7 row updates + new rows 547–569 (last used row 569).
-  The 3 overpayments ARE tips (Lalita, Dec 26): moved to col S, M = service price. Still to confirm: 1 visit has no payment in GHL yet;
-  a 2nd 90 min visit has no payment; the $40 at a membership visit is a tip (Lalita confirmed).
+  The 3 overpayments ARE tips (Lalita, Dec 26): moved to col S, M = service price. The same-day 6:45 PM visit was paid in full at checkout (found Dec 26).
+  The 2nd 90 min visit was a family member (Lalita: charged), but its GHL order shows "partially paid" with no payment: still to check. The $40 at a membership visit is a tip (Lalita confirmed).
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
