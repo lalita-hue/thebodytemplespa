@@ -434,6 +434,8 @@ business facts in this file.
   (UTMs, forms dropping attribution, Meta to GHL lead sync, call tracking) goes to him; Russel = ads. Dec 26: email draft asking him to fix
   the tracking gaps (home page massage form shows "Direct", UTMs on all links, Meta vs GHL lead form gap, gift card source/pixel,
   "How did you hear about us?" field, website call-tracking number). Shown to Lalita, NOT sent.
+  UTMs: Lalita will add the tracking tags herself (Dec 26, to save the specialist's cost). How-to + ready links: `operations/utm-links.md`.
+  Drop the UTM point from Qayyum's email.
   SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
   raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
 - 12/26 daily tracker plan (prepared at the Dec 26 8 PM run): 22 new rows (4 late 12/25 leads, 12/26 leads and bookings, 3 payroll-only)
