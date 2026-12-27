@@ -604,6 +604,11 @@ business facts in this file.
   with the same phone/email. Use the NAME IN THE APPOINTMENT TITLE (a guest can be booked under someone else's contact); leave out
   interviews/meetings (podcast, team meetings, lunches). Cross-check against the tracker's done December visits (therapist in N, not
   Cancelled). Dec 1–27: 99 clients, 37 repeat (33 from before December, 4 new this month who already came back), 62 once.
+  Dashboard v10 (Lalita, Dec 27): the channel table's "Repeat & package clients" family now uses the Repeat Clients tab: line
+  "Repeat clients (came before December)" = every tracker row (lead row or not) whose client is a repeat client who first came before
+  December (name match: first name + another name word), so those visits leave their old channel (e.g. ClassPass regulars). Other
+  no-lead-row visits = "Package & other visits (no lead row)". Repeat tab has a "Revenue from repeat clients" tile (Dec 1–27: ~1/3 of
+  service revenue).
   ClassPass stays its own channel in the channel table.
 
 ## Email marketing (Kit)

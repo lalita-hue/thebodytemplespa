@@ -170,6 +170,7 @@
 <div class="card tile" id="tile-rep" data-embeddable><div class="lab">Repeat clients</div><div class="num" data-draw="rRep" data-source="repeat" data-field="repeat" data-row="0">—</div><div class="note">Came on 2 or more different days, ever</div><div class="note" data-draw="rRepNote"></div></div>
 <div class="card tile" id="tile-back" data-embeddable><div class="lab">Came back from before December</div><div class="num" data-draw="rBack" data-source="repeat" data-field="before" data-row="0">—</div><div class="note">First visit before Dec 1, here again in December</div></div>
 <div class="card tile" id="tile-new2" data-embeddable><div class="lab">New this month and already came back</div><div class="num" data-draw="rNew2" data-source="repeat" data-field="newBack" data-row="0">—</div><div class="note">First visit in December, 2+ visits</div></div>
+<div class="card tile" id="tile-reprev" data-embeddable><div class="lab">Revenue from repeat clients</div><div class="num" data-draw="rRev" data-source="repeat" data-field="repRev" data-row="0">—</div><div class="note" data-draw="rRevNote"></div></div>
 <div class="card tile" id="tile-once" data-embeddable><div class="lab">First-time clients (1 visit)</div><div class="num" data-draw="rOnce" data-source="repeat" data-field="once" data-row="0">—</div><div class="note">Ones to invite back</div></div>
 </section>
 <section class="card" id="replist" data-embeddable>
@@ -228,20 +229,25 @@ window.btsChannel=r=>{
   }
   return ({"Google Business Profile":"Google Business Profile (tagged listing link)","Website":"Website (likely Google listing)","Walk-In":"Walk-in (likely Google listing)","Phone":"Phone calls & texts","IG":"Instagram (free)","ClassPass":"ClassPass","Repeat Client":"Repeat clients (lead row)"})[F]||F||"No source";
  };
+window.btsTok=n=>String(n).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\(.*?\)/g," ").replace(/[^a-z ]/g," ").split(/\s+/).filter(w=>w.length>1&&!["guest","booked","paid","by","and","the"].includes(w));
+window.btsNameMatch=(list)=>{const L=list.map(btsTok).filter(t=>t.length);return n=>{const q=btsTok(n);if(!q.length)return false;return L.some(p=>p[0]===q[0]&&(p.length===1?q.length===1:q.length>1&&p.slice(1).some(w=>q.includes(w))))}};
 const BTS_FAMILIES=["Google Ads","Facebook","Website & Google listing","Phone calls & texts","ClassPass","Repeat & package clients","Instagram","Gift card link","Other"];
-window.btsFamily=c=>/^Google Ads/.test(c)?"Google Ads":/^Facebook/.test(c)?"Facebook":/^(Website|Google Business|Walk-in)/.test(c)?"Website & Google listing":/^Phone/.test(c)?"Phone calls & texts":c==="ClassPass"?"ClassPass":/^Repeat/.test(c)?"Repeat & package clients":/^Instagram/.test(c)?"Instagram":/^Gift card/.test(c)?"Gift card link":"Other";
+window.btsFamily=c=>/^Google Ads/.test(c)?"Google Ads":/^Facebook/.test(c)?"Facebook":/^(Website|Google Business|Walk-in)/.test(c)?"Website & Google listing":/^Phone/.test(c)?"Phone calls & texts":c==="ClassPass"?"ClassPass":/^(Repeat|Package)/.test(c)?"Repeat & package clients":/^Instagram/.test(c)?"Instagram":/^Gift card/.test(c)?"Gift card link":"Other";
 const BTS_SPEND=[[/webinar/i,"Facebook ad – Webinar"],[/facebook.*lymph/i,"Facebook ad – Lymphatic"],[/gift card/i,"Facebook ad – Gift cards"],[/google.*massage/i,"Google Ads – Massage"],[/google.*lymph/i,"Google Ads – Lymphatic"],[/google.*esthetic/i,"Google Ads – Esthetics"],[/google.*body/i,"Google Ads – Body Contouring"]];
-dash.calc("channels",{inputs:["leads","roi","sales"],title:"What each channel brought in",description:"Every December lead (column A date, no Repeat Sign-up) put in one channel from Source (F), Offer / Campaign (U) and Category (H): each ad on its own, free channels, and the gift card payment link on its own because it has no tracking yet. Per channel: leads, services booked, gift cards bought, revenue of those (service price else amount collected, plus add-ons; cancelled left out), ad spend from the Marketing ROI tab, cost per lead and return (revenue ÷ spend). Repeat & package visits with no lead row are added as their own line (visits + revenue, no leads). Each channel has a family (Google Ads, Facebook ads, Website & Google listing incl. Google Business Profile and walk-ins, Phone, ClassPass, Repeat & package clients, Instagram, Gift card link) and rows come grouped by family.",
- fn:(leads,roi,sales)=>{
+dash.calc("channels",{inputs:["leads","roi","sales","clients"],title:"What each channel brought in",description:"Every December lead (column A date, no Repeat Sign-up) put in one channel from Source (F), Offer / Campaign (U) and Category (H): each ad on its own, free channels, and the gift card payment link on its own because it has no tracking yet. Per channel: leads, services booked, gift cards bought, revenue of those (service price else amount collected, plus add-ons; cancelled left out), ad spend from the Marketing ROI tab, cost per lead and return (revenue ÷ spend). Clients the Repeat Clients tab shows as repeat clients who first came BEFORE December go on their own line (Repeat clients, came before December) with their December visits and revenue (matched by name), wherever their tracker row came from. Other visits with no lead row (packages, memberships) are their own line. Each channel has a family (Google Ads, Facebook ads, Website & Google listing incl. Google Business Profile and walk-ins, Phone, ClassPass, Repeat & package clients, Instagram, Gift card link) and rows come grouped by family.",
+ fn:(leads,roi,sales,clients)=>{
   const m=new Map(),get=c=>m.get(c)||(m.set(c,{channel:c,spend:0,leads:0,services:0,gifts:0,revenue:0}),m.get(c));
+  const OLD="Repeat clients (came before December)";
+  const isOld=btsNameMatch((clients||[]).filter(r=>String(r["Type"]).trim()==="Repeat"&&String(r["Came before December?"]).trim()==="Yes").map(r=>r["Client"]));
   for(const r of leads){
    if(!btsLead(r)) continue;
-   const o=get(btsChannel(r)); o.leads++;
+   const old=!btsGift(r)&&isOld(r["Client Name"]);
+   const o=get(old?OLD:btsChannel(r)); o.leads++;
    if(btsBooked(r)){const g=btsGift(r); if(g)o.gifts++; else o.services++; o.revenue+=g?(btsMoney(r["Amount Collected"])||btsMoney(r["Service Cost (auto)"])):btsRev(r)}
   }
   for(const r of roi){const n=String(r["Channel / Offer"]).trim(),sp=btsMoney(r["Ad Spend"]);if(!sp||n==="TOTAL")continue;
    const hit=BTS_SPEND.find(([re])=>re.test(n)); get(hit?hit[1]:n).spend+=sp}
-  for(const r of sales){if(!/^Repeat & package/.test(r.channel)||r.category==="Gift Cards")continue;const o=get("Repeat & package visits (no lead row)");o.services++;o.revenue+=r.value}
+  for(const r of sales){if(!/^Repeat & package/.test(r.channel)||r.category==="Gift Cards")continue;const o=get(isOld(r.name)?OLD:"Package & other visits (no lead row)");o.services++;o.revenue+=r.value}
   const r2=x=>Math.round(x*100)/100,fi=c=>BTS_FAMILIES.indexOf(btsFamily(c));
   return [...m.values()].map(o=>({...o,family:btsFamily(o.channel),revenue:r2(o.revenue),paid:o.spend>0,cpl:o.spend&&o.leads?r2(o.spend/o.leads):null,roas:o.spend?r2(o.revenue/o.spend):null}))
    .sort((a,b)=>fi(a.channel)-fi(b.channel)||b.spend-a.spend||b.revenue-a.revenue);
@@ -314,7 +320,7 @@ dash.calc("sales",{inputs:["leads"],title:"Every sale this month",description:"O
    else if(h==="Adds on") cat="Add-ons";
    else cat=h||"Not set";
    const service=(done||want||cat).replace(/\s+/g," ").trim();
-   out.push({category:cat,service,value:Math.round(value*100)/100,done:ther?"Yes":"No",channel:btsChannel(r)});
+   out.push({category:cat,service,value:Math.round(value*100)/100,done:ther?"Yes":"No",channel:btsChannel(r),name:String(r["Client Name"]??"")});
   }
   return out;
  }});
@@ -333,10 +339,10 @@ dash.calc("topServices",{inputs:["sales"],title:"Top services in each group",des
   return [...m.values()].map(o=>({...o,revenue:Math.round(o.revenue*100)/100})).sort((a,b)=>a.category===b.category?b.revenue-a.revenue:(a.category<b.category?-1:1));
  }});
 
-dash.calc("repeat",{inputs:["clients"],title:"Repeat clients",description:"From the Repeat Clients tab: everyone with a December visit on the GHL calendar. Repeat = 2 or more different visit days ever. Also how many first came before December and how many are new this month but already came back.",
- fn:(cl)=>{const n=v=>parseFloat(v)||0;const rep=cl.filter(r=>String(r["Type"]).trim()==="Repeat");
+dash.calc("repeat",{inputs:["clients","sales"],title:"Repeat clients",description:"From the Repeat Clients tab: everyone with a December visit on the GHL calendar. Repeat = 2 or more different visit days ever. Also how many first came before December and how many are new this month but already came back, and the December revenue from repeat clients (tracker sales matched by name, gift cards left out).",
+ fn:(cl,sales)=>{const n=v=>parseFloat(v)||0;const rep=cl.filter(r=>String(r["Type"]).trim()==="Repeat");
   const before=rep.filter(r=>String(r["Came before December?"]).trim()==="Yes").length;
-  return [{clients:cl.length,repeat:rep.length,rate:cl.length?rep.length/cl.length:0,before,newBack:rep.length-before,once:cl.length-rep.length,repVisits:d3.sum(rep,r=>n(r["December visits"])),allVisits:d3.sum(cl,r=>n(r["December visits"]))}]}});
+  return [{clients:cl.length,repeat:rep.length,rate:cl.length?rep.length/cl.length:0,before,newBack:rep.length-before,once:cl.length-rep.length,repVisits:d3.sum(rep,r=>n(r["December visits"])),allVisits:d3.sum(cl,r=>n(r["December visits"])),...(()=>{const is=btsNameMatch(rep.map(r=>r["Client"]));const sv=(sales||[]).filter(x=>x.category!=="Gift Cards");const rr=d3.sum(sv.filter(x=>is(x.name)),x=>x.value),all=d3.sum(sv,x=>x.value);return {repRev:Math.round(rr*100)/100,allRev:Math.round(all*100)/100}})()}]}});
 dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:"Counts of the 'If Not Booked — Why?' column (L) for December leads who didn't book.",
  fn:(leads)=>{
   const m=new Map();
@@ -546,7 +552,7 @@ dash.draw("roiRows",tb=>{
 });
 const rk=()=>{const k=dash.data("repeat");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
 const rt=(name,f)=>dash.draw(name,el=>{el.classList.toggle("dash-skeleton",dash.data("repeat").status==="loading");const k=rk();el.textContent=k?f(k):"—"});
-rt("rAll",k=>fmtN(k.clients));rt("rRep",k=>fmtN(k.repeat));rt("rRepNote",k=>`${fmtPct(k.rate)} of December clients · ${fmtN(k.repVisits)} of ${fmtN(k.allVisits)} December visits`);rt("rBack",k=>fmtN(k.before));rt("rNew2",k=>fmtN(k.newBack));rt("rOnce",k=>fmtN(k.once));
+rt("rAll",k=>fmtN(k.clients));rt("rRep",k=>fmtN(k.repeat));rt("rRepNote",k=>`${fmtPct(k.rate)} of December clients · ${fmtN(k.repVisits)} of ${fmtN(k.allVisits)} December visits`);rt("rBack",k=>fmtN(k.before));rt("rNew2",k=>fmtN(k.newBack));rt("rOnce",k=>fmtN(k.once));rt("rRev",k=>fmtUsd(k.repRev));rt("rRevNote",k=>`${k.allRev?fmtPct(k.repRev/k.allRev):"0%"} of December service revenue (gift cards not included)`);
 rt("repTake",k=>`${fmtN(k.clients)} clients came in December. ${fmtN(k.repeat)} of them (${fmtPct(k.rate)}) are repeat clients: ${fmtN(k.before)} first came before December and ${fmtN(k.newBack)} are new this month and already came back. ${fmtN(k.once)} came once so far.`);
 dash.draw("repRows",tb=>{
  const d=dash.data("clients");
