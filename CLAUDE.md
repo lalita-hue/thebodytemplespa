@@ -580,6 +580,13 @@ business facts in this file.
   contouring rows 137/151 → Google Ads, rows 545–546 added. The "Google Ad's - Massage Jun 2026" form sits on the home page with no click
   id: it does NOT prove a Google ad (stays Website).
   Marketing ROI note: the "Facebook – Gift Cards ad" row matches Source "Gift Card", so it credits ALL gift card sales to the ad (wrong).
+  DASHBOARD v8 (Lalita asked, Dec 27): leads tile splits service leads vs gift card leads; "Booked or bought" splits services vs gift cards.
+  New "What each channel brought in" table is computed IN the dashboard from the rows (every lead in ONE channel: each FB/Google ad from
+  F + U + H, free channels GBP / Website / Phone / ClassPass / IG, and the gift card payment link on its own since it can't be tracked);
+  spend per ad still comes from the Marketing ROI tab (through 12/20 until she OKs the refresh). The FB gift card ad shows spend only.
+  New "Where each service's clients came from" cards (incl. package/repeat visits with no lead row). Luminous Facial Lift + any
+  facial = Esthetics (Lalita, Dec 27), not Lymphatic. A gift card counts as bought when M or P has its amount.
+  Daniela's arms package was paid 12/1 (3 Sculpted Arms + hair test, see row T): only the session price shows on the tracker.
 
 ## Email marketing (Kit)
 
