@@ -60,6 +60,7 @@
 <button role="tab" id="tb-leads" aria-controls="tab-leads" aria-selected="true">Leads &amp; ads</button>
 <button role="tab" id="tb-money" aria-controls="tab-money" aria-selected="false">Money &amp; therapist pay</button>
 <button role="tab" id="tb-top" aria-controls="tab-top" aria-selected="false">Top services</button>
+<button role="tab" id="tb-rep" aria-controls="tab-rep" aria-selected="false">Repeat clients</button>
 </nav>
 <div id="tab-leads" class="tabpage" role="tabpanel">
 <section class="tiles" id="kpi-tiles">
@@ -162,6 +163,24 @@
 </section>
 </div>
 
+<div id="tab-rep" class="tabpage" role="tabpanel" hidden>
+<p class="lede"><span data-draw="repTake">—</span></p>
+<section class="tiles" id="rep-tiles">
+<div class="card tile" id="tile-cl" data-embeddable><div class="lab">Clients who came in December</div><div class="num" data-draw="rAll" data-source="repeat" data-field="clients" data-row="0">—</div><div class="note">People with a visit on the GHL calendar</div></div>
+<div class="card tile" id="tile-rep" data-embeddable><div class="lab">Repeat clients</div><div class="num" data-draw="rRep" data-source="repeat" data-field="repeat" data-row="0">—</div><div class="note">Came on 2 or more different days, ever</div><div class="note" data-draw="rRepNote"></div></div>
+<div class="card tile" id="tile-back" data-embeddable><div class="lab">Came back from before December</div><div class="num" data-draw="rBack" data-source="repeat" data-field="before" data-row="0">—</div><div class="note">First visit before Dec 1, here again in December</div></div>
+<div class="card tile" id="tile-new2" data-embeddable><div class="lab">New this month and already came back</div><div class="num" data-draw="rNew2" data-source="repeat" data-field="newBack" data-row="0">—</div><div class="note">First visit in December, 2+ visits</div></div>
+<div class="card tile" id="tile-once" data-embeddable><div class="lab">First-time clients (1 visit)</div><div class="num" data-draw="rOnce" data-source="repeat" data-field="once" data-row="0">—</div><div class="note">Ones to invite back</div></div>
+</section>
+<section class="card" id="replist" data-embeddable>
+<h2>Who came back</h2>
+<p class="sub">Every repeat client who came in December, most visits first. From the Repeat Clients tab (GHL calendar history starts Sep 2025; Mabry's lash/esthetics visits aren't in GHL)</p>
+<div class="tw"><table data-source="clients" data-row-key="Client">
+<thead><tr><th data-field="Client">Client</th><th data-field="Visits ever">Visits ever</th><th data-field="December visits">December visits</th><th data-field="First visit">First visit</th><th data-field="Last visit">Last visit</th></tr></thead>
+<tbody data-draw="repRows"></tbody></table></div>
+</section>
+</div>
+
 <details id="notes"><summary>How these numbers are counted</summary>
 <p>Leads are December tracker rows with a lead date (column A), not counting "Repeat Sign-up"; gift card leads are counted as leads and shown apart; a gift card counts as bought when its amount is in Amount Collected or Service Cost. Each lead sits in one channel: each ad on its own (from Source, Offer / Campaign and Category), free channels (Google Business Profile, Website, Phone, ClassPass, Instagram), and the gift card payment link on its own because it has no tracking yet. Gift cards bought by phone or on the website count under that channel. Booked or bought means "Booked?" is Yes or money was collected (gift cards), and the status isn't Cancelled. Revenue is the service cost (or amount collected) plus add-ons of booked rows, the same way the Marketing ROI tab counts it. Payroll-only rows (no lead date) are left out. Ad spend is typed into the Marketing ROI tab from Windsor.ai. "All money in" is all revenue plus tips, so it can be compared with bank deposits (the bank gets a little less because of card fees, and ClassPass pays later in one lump sum). Tips pass straight through to the therapists and are not spa revenue. Therapist pay uses the Staff tab commission % on the service price (or amount collected) plus add-ons, for rows with a therapist and an appointment date in December, like the Payslip tab. Revenue counts finished visits at their service price (or amount collected) plus add-ons, and rows with no therapist (gift cards, deposits, ClassPass) at the amount collected; cancelled rows are left out. Service groups: permanent makeup on its own, facials (incl. Luminous Facial Lift and lymphatic facials) under Esthetics, the rest of lymphatic under Lymphatic, body sculpting and contouring in one group, lashes and waxing under Esthetics. "What's left" is before rent, products and other costs.</p>
 </details>
@@ -171,7 +190,7 @@
 function sheetRows({answer}){
   const v=(answer&&answer.values)||[];
   if(!v.length) throw new Error("The sheet returned no rows.");
-  let h=v.findIndex(r=>["Date","Channel / Offer","Therapist"].includes(String(r[0]??"").trim()));
+  let h=v.findIndex(r=>["Date","Channel / Offer","Therapist","Client"].includes(String(r[0]??"").trim()));
   if(h<0) throw new Error("Couldn't find the header row (Date / Channel / Offer) in the sheet.");
   const cols=v[h].map(c=>String(c).trim());
   let end=v.findIndex((r,i)=>i>h&&/^(THE BODY TEMPLE SPA|MONTH TOTAL|INDIVIDUAL LEAD TRACKER)/.test(String(r[0]??"").trim()));
@@ -181,6 +200,7 @@ function sheetRows({answer}){
 }
 dash.loader("leads",{description:"Turns the sheet's grid into rows, using the header row (Date, Client Type, …) as column names.",fn:sheetRows});
 dash.loader("staff",{description:"Turns the Staff tab grid into rows, using its header row as column names.",fn:sheetRows});
+dash.loader("clients",{description:"Turns the Repeat Clients tab grid into rows, using its header row (Client, Type, …) as column names.",fn:sheetRows});
 dash.loader("roi",{description:"Turns the Marketing ROI grid into rows, using its header row as column names.",fn:sheetRows});
 
 window.btsMoney=s=>{const n=parseFloat(String(s).replace(/[$,\s]/g,""));return isFinite(n)?n:0};
@@ -313,6 +333,10 @@ dash.calc("topServices",{inputs:["sales"],title:"Top services in each group",des
   return [...m.values()].map(o=>({...o,revenue:Math.round(o.revenue*100)/100})).sort((a,b)=>a.category===b.category?b.revenue-a.revenue:(a.category<b.category?-1:1));
  }});
 
+dash.calc("repeat",{inputs:["clients"],title:"Repeat clients",description:"From the Repeat Clients tab: everyone with a December visit on the GHL calendar. Repeat = 2 or more different visit days ever. Also how many first came before December and how many are new this month but already came back.",
+ fn:(cl)=>{const n=v=>parseFloat(v)||0;const rep=cl.filter(r=>String(r["Type"]).trim()==="Repeat");
+  const before=rep.filter(r=>String(r["Came before December?"]).trim()==="Yes").length;
+  return [{clients:cl.length,repeat:rep.length,rate:cl.length?rep.length/cl.length:0,before,newBack:rep.length-before,once:cl.length-rep.length,repVisits:d3.sum(rep,r=>n(r["December visits"])),allVisits:d3.sum(cl,r=>n(r["December visits"]))}]}});
 dash.calc("reasons",{inputs:["leads"],title:"Why leads didn't book",description:"Counts of the 'If Not Booked — Why?' column (L) for December leads who didn't book.",
  fn:(leads)=>{
   const m=new Map();
@@ -461,6 +485,7 @@ document.querySelectorAll(".bts .tabs button").forEach(b=>b.addEventListener("cl
  dash.setLink(b.getAttribute("aria-controls"));
 }));
 if(location.hash==="#tab-money")document.getElementById("tb-money")?.click();
+if(location.hash==="#tab-rep")document.getElementById("tb-rep")?.click();
 if(location.hash==="#tab-top")document.getElementById("tb-top")?.click();
 const mk=()=>{const k=dash.data("money");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
 const mt=(name,f)=>dash.draw(name,el=>{el.classList.toggle("dash-skeleton",dash.data("money").status==="loading");const k=mk();el.textContent=k?f(k):"—"});
@@ -518,6 +543,16 @@ dash.draw("roiRows",tb=>{
    cells.forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i===7&&r.roas!=null&&!gift)td.className=r.roas>=1?"ok":"bad";tr.appendChild(td)});out.push(tr)}
  }
  tb.replaceChildren(...out);
+});
+const rk=()=>{const k=dash.data("repeat");return k.status==="ok"&&k.data&&k.data[0]?k.data[0]:null};
+const rt=(name,f)=>dash.draw(name,el=>{el.classList.toggle("dash-skeleton",dash.data("repeat").status==="loading");const k=rk();el.textContent=k?f(k):"—"});
+rt("rAll",k=>fmtN(k.clients));rt("rRep",k=>fmtN(k.repeat));rt("rRepNote",k=>`${fmtPct(k.rate)} of December clients · ${fmtN(k.repVisits)} of ${fmtN(k.allVisits)} December visits`);rt("rBack",k=>fmtN(k.before));rt("rNew2",k=>fmtN(k.newBack));rt("rOnce",k=>fmtN(k.once));
+rt("repTake",k=>`${fmtN(k.clients)} clients came in December. ${fmtN(k.repeat)} of them (${fmtPct(k.rate)}) are repeat clients: ${fmtN(k.before)} first came before December and ${fmtN(k.newBack)} are new this month and already came back. ${fmtN(k.once)} came once so far.`);
+dash.draw("repRows",tb=>{
+ const d=dash.data("clients");
+ if(d.status!=="ok"){tb.replaceChildren();if(d.status==="error"){const tr=tb.insertRow(),td=tr.insertCell();td.colSpan=5;td.textContent="The Repeat Clients tab didn't load."}return}
+ tb.replaceChildren(...d.data.filter(r=>String(r["Type"]).trim()==="Repeat").map(r=>{const tr=document.createElement("tr");
+  ["Client","Visits ever","December visits","First visit","Last visit"].forEach(c=>{const td=document.createElement("td");td.textContent=String(r[c]??"");tr.appendChild(td)});return tr}));
 });
 dash.draw("srcCards",el=>{
  const d=dash.data("svcSources");el.classList.toggle("dash-skeleton",d.status==="loading");

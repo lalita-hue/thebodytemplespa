@@ -595,6 +595,12 @@ business facts in this file.
   Website & Google listing (Website + Google Business Profile + Walk-in, which she thinks is the Google listing too) | Phone | ClassPass |
   Repeat & package clients (own line: repeat/package visits with no lead row + Repeat Client rows) | Instagram | Gift card link | Other.
   Bold family total line, then each ad/source under it. Google Business Profile = leads through the tagged listing link (utm gmb-listing).
+  REPEAT CLIENTS (Lalita, Dec 27): a repeat client = anyone who came in this month AND has been to the spa more than once overall
+  (2+ different visit days on the GHL calendar, ever; history starts Sep 2025). Tab "Repeat Clients" (sheetId 1898454355) lists every
+  client with a December visit (name, Repeat / New, visits ever, December visits, first + last visit, came before December?), built by
+  `operations/scripts/repeat_clients.py YYYY-MM` (re-run and rewrite the tab to refresh; Lalita herself, staff and tests are skipped).
+  Dashboard 4th tab "Repeat clients" reads it live (tiles + "Who came back" list). Dec 1–27: 98 clients, 33 repeat (28 from before
+  December, 5 new this month who already came back), 65 came once. ClassPass stays its own channel in the channel table.
 
 ## Email marketing (Kit)
 
