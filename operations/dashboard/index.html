@@ -43,6 +43,10 @@
 .bts .topcard ol{margin:8px 0 0;padding-left:18px;font-size:var(--cds-font-size-caption)}
 .bts .topcard li{margin:2px 0}
 .bts .topcard .bar{height:6px;border-radius:3px;margin-top:2px}
+.bts tr.fam td{font-weight:var(--cds-font-weight-medium);background:color-mix(in srgb,var(--fam) 22%,transparent);border-top:2px solid var(--fam)}
+.bts tr.fam td:first-child{border-left:6px solid var(--fam)}
+.bts tr.famrow td{background:color-mix(in srgb,var(--fam) 8%,transparent)}
+.bts tr.famrow td:first-child{border-left:6px solid var(--fam);padding-left:18px}
 .bts details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 </style>
 
@@ -90,7 +94,7 @@
 
 <section class="card" id="roi" data-embeddable>
 <h2>What each channel brought in</h2>
-<p class="sub">Every lead counted once, by the ad or free channel it came through · return = revenue ÷ ad spend</p>
+<p class="sub">Every lead counted once, grouped by channel family (bold line = family total, colored lines under it = each ad or source) · return = revenue ÷ ad spend · Google Business Profile = leads who came through the tagged link on the Google listing; untagged website leads are most likely the Google listing too</p>
 <div class="tw"><table data-source="channels" data-row-key="channel">
 <thead><tr><th data-field="channel">Channel</th><th data-field="spend">Ad spend</th><th data-field="leads">Leads</th><th data-field="services">Services booked</th><th data-field="gifts">Gift cards</th><th data-field="revenue">Revenue</th><th data-field="cpl">Per lead</th><th data-field="roas">Return</th></tr></thead>
 <tbody data-draw="roiRows"></tbody></table></div>
@@ -202,11 +206,13 @@ window.btsChannel=r=>{
    if(/massage|couples|deep recovery|swedish/.test(t)) return "Google Ads – Massage";
    return "Google Ads – other";
   }
-  return ({"Google Business Profile":"Google Business Profile (free)","Website":"Website (likely Google listing)","Phone":"Phone calls & texts","IG":"Instagram (free)","ClassPass":"ClassPass"})[F]||F||"No source";
+  return ({"Google Business Profile":"Google Business Profile (tagged listing link)","Website":"Website (likely Google listing)","Walk-In":"Walk-in (likely Google listing)","Phone":"Phone calls & texts","IG":"Instagram (free)","ClassPass":"ClassPass","Repeat Client":"Repeat clients (lead row)"})[F]||F||"No source";
  };
+const BTS_FAMILIES=["Google Ads","Facebook","Website & Google listing","Phone calls & texts","ClassPass","Repeat & package clients","Instagram","Gift card link","Other"];
+window.btsFamily=c=>/^Google Ads/.test(c)?"Google Ads":/^Facebook/.test(c)?"Facebook":/^(Website|Google Business|Walk-in)/.test(c)?"Website & Google listing":/^Phone/.test(c)?"Phone calls & texts":c==="ClassPass"?"ClassPass":/^Repeat/.test(c)?"Repeat & package clients":/^Instagram/.test(c)?"Instagram":/^Gift card/.test(c)?"Gift card link":"Other";
 const BTS_SPEND=[[/webinar/i,"Facebook ad – Webinar"],[/facebook.*lymph/i,"Facebook ad – Lymphatic"],[/gift card/i,"Facebook ad – Gift cards"],[/google.*massage/i,"Google Ads – Massage"],[/google.*lymph/i,"Google Ads – Lymphatic"],[/google.*esthetic/i,"Google Ads – Esthetics"],[/google.*body/i,"Google Ads – Body Contouring"]];
-dash.calc("channels",{inputs:["leads","roi"],title:"What each channel brought in",description:"Every December lead (column A date, no Repeat Sign-up) put in one channel from Source (F), Offer / Campaign (U) and Category (H): each ad on its own, free channels, and the gift card payment link on its own because it has no tracking yet. Per channel: leads, services booked, gift cards bought, revenue of those (service price else amount collected, plus add-ons; cancelled left out), ad spend from the Marketing ROI tab, cost per lead and return (revenue ÷ spend).",
- fn:(leads,roi)=>{
+dash.calc("channels",{inputs:["leads","roi","sales"],title:"What each channel brought in",description:"Every December lead (column A date, no Repeat Sign-up) put in one channel from Source (F), Offer / Campaign (U) and Category (H): each ad on its own, free channels, and the gift card payment link on its own because it has no tracking yet. Per channel: leads, services booked, gift cards bought, revenue of those (service price else amount collected, plus add-ons; cancelled left out), ad spend from the Marketing ROI tab, cost per lead and return (revenue ÷ spend). Repeat & package visits with no lead row are added as their own line (visits + revenue, no leads). Each channel has a family (Google Ads, Facebook ads, Website & Google listing incl. Google Business Profile and walk-ins, Phone, ClassPass, Repeat & package clients, Instagram, Gift card link) and rows come grouped by family.",
+ fn:(leads,roi,sales)=>{
   const m=new Map(),get=c=>m.get(c)||(m.set(c,{channel:c,spend:0,leads:0,services:0,gifts:0,revenue:0}),m.get(c));
   for(const r of leads){
    if(!btsLead(r)) continue;
@@ -215,9 +221,10 @@ dash.calc("channels",{inputs:["leads","roi"],title:"What each channel brought in
   }
   for(const r of roi){const n=String(r["Channel / Offer"]).trim(),sp=btsMoney(r["Ad Spend"]);if(!sp||n==="TOTAL")continue;
    const hit=BTS_SPEND.find(([re])=>re.test(n)); get(hit?hit[1]:n).spend+=sp}
-  const r2=x=>Math.round(x*100)/100;
-  return [...m.values()].map(o=>({...o,revenue:r2(o.revenue),paid:o.spend>0,cpl:o.spend&&o.leads?r2(o.spend/o.leads):null,roas:o.spend?r2(o.revenue/o.spend):null}))
-   .sort((a,b)=>(b.spend>0)-(a.spend>0)||b.spend-a.spend||b.revenue-a.revenue);
+  for(const r of sales){if(!/^Repeat & package/.test(r.channel)||r.category==="Gift Cards")continue;const o=get("Repeat & package visits (no lead row)");o.services++;o.revenue+=r.value}
+  const r2=x=>Math.round(x*100)/100,fi=c=>BTS_FAMILIES.indexOf(btsFamily(c));
+  return [...m.values()].map(o=>({...o,family:btsFamily(o.channel),revenue:r2(o.revenue),paid:o.spend>0,cpl:o.spend&&o.leads?r2(o.spend/o.leads):null,roas:o.spend?r2(o.revenue/o.spend):null}))
+   .sort((a,b)=>fi(a.channel)-fi(b.channel)||b.spend-a.spend||b.revenue-a.revenue);
  }});
 dash.calc("svcSources",{inputs:["sales"],title:"Where each service's clients came from",description:"Every sale this month (see 'Every sale this month'), counted by service group and the channel the client came in through. Payroll-only rows (packages, memberships, repeat visits) have no lead row, so they show as repeat & package clients.",
  fn:(sales)=>{
@@ -499,10 +506,18 @@ dash.draw("topCards",el=>{
 dash.draw("roiRows",tb=>{
  const d=dash.data("channels");
  if(d.status!=="ok"){tb.replaceChildren();if(d.status==="error"){const tr=tb.insertRow(),td=tr.insertCell();td.colSpan=8;td.textContent="This table didn't load."}return}
- const f0=v=>"$"+d3.format(",.0f")(v),f2=v=>"$"+d3.format(",.2f")(v);
- tb.replaceChildren(...d.data.map(r=>{const tr=document.createElement("tr");const gift=/Gift cards$/.test(r.channel);
-  const cells=[r.channel,r.spend?f0(r.spend):"–",gift?"can't track":fmtN(r.leads),gift?"–":fmtN(r.services),gift?"–":fmtN(r.gifts),gift?"can't track":f0(r.revenue),r.cpl!=null&&!gift?f2(r.cpl):"–",r.roas!=null&&!gift?d3.format(".2f")(r.roas)+"x":"–"];
-  cells.forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i===7&&r.roas!=null&&!gift)td.className=r.roas>=1?"ok":"bad";tr.appendChild(td)});return tr}));
+ const f0=v=>"$"+d3.format(",.0f")(v),f2=v=>"$"+d3.format(",.2f")(v),out=[];
+ for(const [fam,rows] of d3.groups(d.data,r=>r.family)){
+  const col=dash.colors[BTS_FAMILIES.indexOf(fam)%dash.colors.length];
+  const sp=d3.sum(rows,r=>r.spend),ld=d3.sum(rows,r=>r.leads),sv=d3.sum(rows,r=>r.services),gf=d3.sum(rows,r=>r.gifts),rv=d3.sum(rows,r=>/Gift cards$/.test(r.channel)?0:r.revenue);
+  const h=document.createElement("tr");h.className="fam";h.style.setProperty("--fam",col);
+  [fam,sp?f0(sp):"–",fmtN(ld),fmtN(sv),fmtN(gf),f0(rv),sp&&ld?f2(sp/ld):"–",sp?d3.format(".2f")(rv/sp)+"x":"–"].forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i===7&&sp)td.className=rv/sp>=1?"ok":"bad";h.appendChild(td)});
+  out.push(h);
+  if(rows.length>1||rows[0].channel!==fam) for(const r of rows){const tr=document.createElement("tr");tr.className="famrow";tr.style.setProperty("--fam",col);const gift=/Gift cards$/.test(r.channel);
+   const cells=[r.channel,r.spend?f0(r.spend):"–",gift?"can't track":fmtN(r.leads),gift?"–":fmtN(r.services),gift?"–":fmtN(r.gifts),gift?"can't track":f0(r.revenue),r.cpl!=null&&!gift?f2(r.cpl):"–",r.roas!=null&&!gift?d3.format(".2f")(r.roas)+"x":"–"];
+   cells.forEach((v,i)=>{const td=document.createElement("td");td.textContent=v;if(i===7&&r.roas!=null&&!gift)td.className=r.roas>=1?"ok":"bad";tr.appendChild(td)});out.push(tr)}
+ }
+ tb.replaceChildren(...out);
 });
 dash.draw("srcCards",el=>{
  const d=dash.data("svcSources");el.classList.toggle("dash-skeleton",d.status==="loading");

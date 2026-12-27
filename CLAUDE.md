@@ -591,6 +591,10 @@ business facts in this file.
   20 missing ad leads added (rows 570–589; the other 11 were already on the sheet). Marketing ROI spend now through 12/27 (B3, D6–D13,
   raw table rows 25–36; Google Massage row = Massage + Reiki + Brand campaigns; FB Lymphatic = messaging + lead form). Row 9 renamed to say
   it holds ALL gift card sales with the FB gift card ad spend (buyers can't be tied to the ad yet). Last used December row: 589.
+  DASHBOARD v9 (Lalita, Dec 27): "What each channel brought in" is GROUPED + COLORED by family, one after the other: Google Ads | Facebook |
+  Website & Google listing (Website + Google Business Profile + Walk-in, which she thinks is the Google listing too) | Phone | ClassPass |
+  Repeat & package clients (own line: repeat/package visits with no lead row + Repeat Client rows) | Instagram | Gift card link | Other.
+  Bold family total line, then each ad/source under it. Google Business Profile = leads through the tagged listing link (utm gmb-listing).
 
 ## Email marketing (Kit)
 
