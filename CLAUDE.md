@@ -443,7 +443,9 @@ business facts in this file.
   Russel manages the spa's Instagram, Facebook, YouTube and TikTok (Lalita, Dec 26): he swaps those links. Google listing is already
   tagged. Lalita tags Kit email links herself. Emails go one at a time (Lalita, Dec 26).
   Email "New links for our social media profiles" (IG, FB, YouTube, TikTok tagged links + tag every future link) SENT to Russel Dec 26.
-  Waiting on his confirmation. Next email: Kayium (tracking gaps, without the UTM point).
+  Waiting on his confirmation. Kayium email: Lalita sent it herself via WhatsApp (Dec 26), with the 4 points (home page form, lymphatic
+  lead form gap, gift cards, call tracking). Next: email to Joe (Wojo Media) about the webinar lead gap. Joe's email address not found
+  in Gmail; GHL has a user "Admin Wojo" (admin@thewojomedia.com).
   SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
   raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
 - 12/26 daily tracker plan (prepared at the Dec 26 8 PM run): 22 new rows (4 late 12/25 leads, 12/26 leads and bookings, 3 payroll-only)
