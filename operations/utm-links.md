@@ -34,3 +34,5 @@ should show the utm source/campaign. Delete the test contact after.
 - Russel manages the spa's Instagram, Facebook, YouTube and TikTok: he swaps the bio/page links (email drafted Dec 26).
 - Google listing website button: already tagged (gmb-listing), nothing to do.
 - Kit email links: Lalita tags them herself from now on.
+- Rule going forward (Lalita, Dec 26): EVERY new link we share (landing pages, new pages, posts, emails, texts) gets the same
+  tags: same source names, utm_campaign = the page or campaign name (e.g. ?utm_source=instagram&utm_medium=social&utm_campaign=detox-landing).
