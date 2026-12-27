@@ -448,10 +448,9 @@ business facts in this file.
   in Gmail; GHL has a user "Admin Wojo" (admin@thewojomedia.com).
   SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
   raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
-- 12/26 daily tracker plan (prepared at the Dec 26 8 PM run): 22 new rows (4 late 12/25 leads, 12/26 leads and bookings, 3 payroll-only)
-  + 7 row updates (fill N for the done visits, one booking moved to 1/6, one facial moved to February). WAITING for Lalita's OK.
-  Open questions: 3 overpayments, 1 visit not charged yet in GHL, a 2nd 90 min visit with no payment, $40 paid at a membership visit.
-  Full plan in the session scratchpad (dt_1226.txt).
+- 12/26 tracker WRITTEN (Lalita OK, Dec 26): 7 row updates + new rows 547–569 (last used row 569).
+  Still to confirm with Lalita (noted in col T of those rows): 3 overpayments are NOT tips yet; 1 visit has no payment in GHL yet;
+  a 2nd 90 min visit has no payment; $40 at a membership visit put in S as a tip per the membership rule, pending her OK.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
