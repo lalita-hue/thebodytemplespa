@@ -434,6 +434,8 @@ business facts in this file.
   (UTMs, forms dropping attribution, Meta to GHL lead sync, call tracking) goes to him; Russel = ads. Dec 26: email draft asking him to fix
   the tracking gaps (home page massage form shows "Direct", UTMs on all links, Meta vs GHL lead form gap, gift card source/pixel,
   "How did you hear about us?" field, website call-tracking number). Shown to Lalita, NOT sent.
+  Lalita (Dec 26): drop the "How did you hear about us?" question; keep the call-tracking idea = separate numbers for the website and
+  the Google Business Profile, to tell those calls apart.
   UTMs: Lalita will add the tracking tags herself (Dec 26, to save the specialist's cost). How-to + ready links: `operations/utm-links.md`.
   Drop the UTM point from Kayium's email.
   Russel manages the spa's Instagram, Facebook, YouTube and TikTok (Lalita, Dec 26): he swaps those links. Google listing is already
