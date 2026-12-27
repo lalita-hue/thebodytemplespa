@@ -166,7 +166,7 @@
 <div id="tab-rep" class="tabpage" role="tabpanel" hidden>
 <p class="lede"><span data-draw="repTake">—</span></p>
 <section class="tiles" id="rep-tiles">
-<div class="card tile" id="tile-cl" data-embeddable><div class="lab">Clients who came in December</div><div class="num" data-draw="rAll" data-source="repeat" data-field="clients" data-row="0">—</div><div class="note">People with a visit on the GHL calendar</div></div>
+<div class="card tile" id="tile-cl" data-embeddable><div class="lab">Clients who came in December</div><div class="num" data-draw="rAll" data-source="repeat" data-field="clients" data-row="0">—</div><div class="note">People with a December visit in GHL</div></div>
 <div class="card tile" id="tile-rep" data-embeddable><div class="lab">Repeat clients</div><div class="num" data-draw="rRep" data-source="repeat" data-field="repeat" data-row="0">—</div><div class="note">Came on 2 or more different days, ever</div><div class="note" data-draw="rRepNote"></div></div>
 <div class="card tile" id="tile-back" data-embeddable><div class="lab">Came back from before December</div><div class="num" data-draw="rBack" data-source="repeat" data-field="before" data-row="0">—</div><div class="note">First visit before Dec 1, here again in December</div></div>
 <div class="card tile" id="tile-new2" data-embeddable><div class="lab">New this month and already came back</div><div class="num" data-draw="rNew2" data-source="repeat" data-field="newBack" data-row="0">—</div><div class="note">First visit in December, 2+ visits</div></div>
@@ -174,7 +174,7 @@
 </section>
 <section class="card" id="replist" data-embeddable>
 <h2>Who came back</h2>
-<p class="sub">Every repeat client who came in December, most visits first. From the Repeat Clients tab (GHL calendar history starts Sep 2025; Mabry's lash/esthetics visits aren't in GHL)</p>
+<p class="sub">Every repeat client who came in December, most visits first. From the Repeat Clients tab: each client's full appointment history in GHL (Mabry's lash/esthetics visits aren't in GHL)</p>
 <div class="tw"><table data-source="clients" data-row-key="Client">
 <thead><tr><th data-field="Client">Client</th><th data-field="Visits ever">Visits ever</th><th data-field="December visits">December visits</th><th data-field="First visit">First visit</th><th data-field="Last visit">Last visit</th></tr></thead>
 <tbody data-draw="repRows"></tbody></table></div>
