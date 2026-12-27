@@ -587,6 +587,10 @@ business facts in this file.
   New "Where each service's clients came from" cards (incl. package/repeat visits with no lead row). Luminous Facial Lift + any
   facial = Esthetics (Lalita, Dec 27), not Lymphatic. A gift card counts as bought when M or P has its amount.
   Daniela's arms package was paid 12/1 (3 Sculpted Arms + hair test, see row T): only the session price shows on the tracker.
+  ADS AUDIT APPLIED Dec 27 (Lalita OK): 17 rows re-sourced to the ad (F + U, note in T; incl. 3 found under other names: rows 58, 114, 249),
+  20 missing ad leads added (rows 570–589; the other 11 were already on the sheet). Marketing ROI spend now through 12/27 (B3, D6–D13,
+  raw table rows 25–36; Google Massage row = Massage + Reiki + Brand campaigns; FB Lymphatic = messaging + lead form). Row 9 renamed to say
+  it holds ALL gift card sales with the FB gift card ad spend (buyers can't be tied to the ad yet). Last used December row: 589.
 
 ## Email marketing (Kit)
 

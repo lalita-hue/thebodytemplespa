@@ -30,7 +30,10 @@ Platform counts for comparison (Windsor, Dec 1–26): Meta lead form 38 leads vs
 Google: Massage & Spa $480.82 · Lymphatic $689.47 · Esthetics $631.37 · Body Contouring $514.23 · Reiki $27.23 · Brand $0.09.
 Meta: Webinar $1,252.26 · Lymphatic messaging $238.30 · Lymphatic lead form $263.11 · Gift cards $158.59.
 
-## WAITING FOR LALITA'S OK
+## APPLIED Dec 27 (Lalita OK)
+All fixes below are done: 17 rows re-sourced (list + rows 58, 114, 249 found under other names), 20 rows added (570–589); the rest of the "missing" list was already on the sheet by then. ROI spend refreshed to Dec 1–27.
+
+## Original list (Dec 26)
 ### Sheet rows whose source should be the ad (proven in GHL)
 - Row(s) 500: Website → Google Ads (Google Ads – Massage)
 - Row(s) 428: Website → Google Ads (Google Ads – Massage)
