@@ -438,6 +438,8 @@ business facts in this file.
   Drop the UTM point from Qayyum's email.
   Russel manages the spa's Instagram, Facebook, YouTube and TikTok (Lalita, Dec 26): he swaps those links. Google listing is already
   tagged. Lalita tags Kit email links herself. Emails go one at a time (Lalita, Dec 26).
+  Email "New links for our social media profiles" (IG, FB, YouTube, TikTok tagged links + tag every future link) SENT to Russel Dec 26.
+  Waiting on his confirmation. Next email: Qayyum (tracking gaps, without the UTM point).
   SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
   raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
 - 12/26 daily tracker plan (prepared at the Dec 26 8 PM run): 22 new rows (4 late 12/25 leads, 12/26 leads and bookings, 3 payroll-only)
