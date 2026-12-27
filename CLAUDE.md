@@ -620,6 +620,11 @@ business facts in this file.
   ÷ new clients the ads brought (Dec: $3,072 ÷ 14 = ~$219 → LTGP:CAC ~0.7 to 1, goal 3 to 1; first 30 days pays back ~0.5x, goal 1x);
   blended CAC = ÷ all new paying clients (105 → ~$29, 5.3 to 1). Only ~19% of new clients come back for a 2nd visit. Per-ad CAC table;
   the webinar is a different offer (acne program) and isn't compared with spa LTV. Refresh the tab monthly (re-run the script).
+  LTV/CAC PLAN (Lalita asked, Dec 27): `operations/ltv-cac-plan.md`. Come-back rate by FIRST visit (1,054 past clients): first-time
+  massage special 13%, regular massage 19%, couples 9%, ClassPass 27%, lymphatic 40%, esthetics 15%, body sculpting 10%. Median 27 days to
+  the 2nd visit; 74% of those who return do it within 60 days. Plan: rebook at checkout, membership offer at the first visit, packages
+  with money up front, day-21 and day-45 coming-back texts, solo offer for couples guests, add-ons; pause or fix Google Body Contouring
+  (0 booked) and look at Facebook Lymphatic follow-up (0 booked); target come-back 19% → 35% in 90 days. NOTHING done yet: waiting on Lalita.
 
 ## Email marketing (Kit)
 
