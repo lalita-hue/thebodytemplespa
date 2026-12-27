@@ -436,6 +436,8 @@ business facts in this file.
   "How did you hear about us?" field, website call-tracking number). Shown to Lalita, NOT sent.
   UTMs: Lalita will add the tracking tags herself (Dec 26, to save the specialist's cost). How-to + ready links: `operations/utm-links.md`.
   Drop the UTM point from Qayyum's email.
+  Russel manages the spa's Instagram, Facebook, YouTube and TikTok (Lalita, Dec 26): he swaps those links. Google listing is already
+  tagged. Lalita tags Kit email links herself. Emails go one at a time (Lalita, Dec 26).
   SHARING NUMBERS (Lalita, Dec 26): don't show revenue / dollar amounts to team or contractors unless their work needs it (people see
   raw revenue, not her expenses). Reports for Russel/team: counts + sources only; ad spend is OK (it's his). Owner-only: revenue totals.
 - 12/26 daily tracker plan (prepared at the Dec 26 8 PM run): 22 new rows (4 late 12/25 leads, 12/26 leads and bookings, 3 payroll-only)

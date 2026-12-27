@@ -17,6 +17,8 @@ Format: `<page link>?utm_source=<where>&utm_medium=<type>&utm_campaign=<what>`
 | Facebook page (website button / about) | https://thebodytemplespas.com/?utm_source=facebook&utm_medium=social&utm_campaign=page |
 | Google Business Profile website button | https://thebodytemplespas.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb-listing |
 | Google Business Profile booking button | <booking link>?utm_source=google&utm_medium=organic&utm_campaign=gmb-booking |
+| YouTube (channel links / descriptions) | https://thebodytemplespas.com/?utm_source=youtube&utm_medium=social&utm_campaign=channel |
+| TikTok bio | https://thebodytemplespas.com/?utm_source=tiktok&utm_medium=social&utm_campaign=bio |
 | Kit emails | https://thebodytemplespas.com/?utm_source=kit&utm_medium=email&utm_campaign=<email-name> |
 | Text campaigns | https://thebodytemplespas.com/?utm_source=sms&utm_medium=text&utm_campaign=<campaign-name> |
 | Instagram / Facebook posts or stories | https://thebodytemplespas.com/?utm_source=instagram&utm_medium=social&utm_campaign=<post-name> |
@@ -27,3 +29,8 @@ Paid ads (Google Ads, Meta) already track themselves (click ids); leave those to
 ## How to check it works
 Click your own tagged link, fill the form with a test name, then open the contact in GHL: the attribution
 should show the utm source/campaign. Delete the test contact after.
+
+## Who does what (Lalita, Dec 26, 2026)
+- Russel manages the spa's Instagram, Facebook, YouTube and TikTok: he swaps the bio/page links (email drafted Dec 26).
+- Google listing website button: already tagged (gmb-listing), nothing to do.
+- Kit email links: Lalita tags them herself from now on.
