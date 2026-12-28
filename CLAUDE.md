@@ -628,6 +628,11 @@ business facts in this file.
   HORMOZI NOTES (Lalita shared 2 transcripts Dec 27, "save it, we continue tomorrow"): `operations/sales-training/hormozi-ltv-pricing-notes.md`
   (LTGP:CAC, 8 ways to raise LTV, CAC front to back, pricing: big head/long tail, monthly vs quarterly vs annual churn, VIP annual).
   CONTINUE Dec 28: go over the LTV/CAC plan + these notes with Lalita.
+  EXPENSES / QUICKBOOKS (Lalita, Dec 27): she wants other expenses in the dashboard, automated from QuickBooks (connector works:
+  company "Lalita Sundari Enterprises INC"). Example: Athens Scoop marketing $550 paid in December, but it's for results that come in
+  JANUARY, so spend must count in the month it works for, not the month it was paid. Proposed: an "Expenses" sheet tab
+  (date paid | vendor | amount | QuickBooks category | channel | month(s) it counts for), filled from QuickBooks monthly; the dashboard
+  shows cash paid vs expense for the month and puts marketing on the channel in the month it works for. Waiting on her OK.
 
 ## Email marketing (Kit)
 
