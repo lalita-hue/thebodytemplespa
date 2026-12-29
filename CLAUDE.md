@@ -453,6 +453,11 @@ business facts in this file.
   The 2nd 90 min visit was a family member; Lalita charged the card on 12/27 (row 569 M filled). 12/26 had 2 CASH payments (noted in T).
   HOW TO SPOT PAYMENT TYPE in GHL transactions (Dec 26): paymentProviderType "manual" = CASH (recorded by hand), "authorize-net" = card,
   "gift_card" = paid with a gift card (money already counted when the gift card was sold). Note cash / gift card in col T. The $40 at a membership visit is a tip (Lalita confirmed).
+- DECEMBER TAB IS FULL (seen Dec 28): lead rows end at row 618; row 619 starts the "THE BODY TEMPLE SPA — DECEMBER 2026" summary,
+  whose formulas count $A$40:$A$618. To add rows, INSERT rows above row 618 (inside the range) so the formulas grow with them;
+  never write into 619+. Lead source check: a form on /firsttimespecial or the couples page chat widget with gclid / utm_campaign
+  22788976700 = Google Ads (Massage campaign), not "Website".
+- QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
 - A future appointment that hasn't been charged yet (e.g. a PMU perfecting session) goes on the tracker with the therapist (N)
