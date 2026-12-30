@@ -471,6 +471,13 @@ business facts in this file.
   don't add Dec 1–5 visits. Checks of GHL vs the sheet cover Dec 6 onward (last cycle + current cycle).
   GHL vs sheet check (Dec 30): `/tmp` scripts not kept; method = /calendars/events by userId in 5-day chunks, match date + name,
   check N filled and same therapist. Dec 6–29 clean except one 12/19 lash lift with no row/payment (asked Lalita).
+- UPGRADES (Lalita, Dec 30): read the booking's order items in GHL (/payments/orders/{entityId}); add-ons and upgrades are
+  listed there (e.g. a 15 min scalp massage upgrade $45). daily_tracker.py now prints them as "items:". Checked all Dec 6–30
+  booking orders on Dec 30: only one upgrade was missing (fixed). A Brazilian wax is $50 in GHL ($55 on the sheet's list).
+- 12/30 tracker WRITTEN (Lalita OK, Dec 30): 13 rows inserted (lead rows now end at 666, summary starts 667) + done visits.
+  A free lash lift (12/19, done by Lalita) was added as a payroll-only row at $0 (Lalita: it was free).
+  DEC 1–5 (Lalita, Dec 30, changed her mind): DO add the Dec 1–5 business to the December tab so the month's numbers are right,
+  but NOT for payroll (that cycle was already paid): leave N blank and put the therapist in T.
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).

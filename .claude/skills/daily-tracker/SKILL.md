@@ -43,3 +43,9 @@ anything below.
 - Text-campaign replies only if they book or buy.
 - Col U = offer/campaign (form, pipeline, ad, "Phone call", "Text message", "Online booking calendar", "ClassPass", ...).
 - Leave col L for the team unless the reason is a fact in GHL.
+
+## Upgrades and add-ons: ALWAYS read them (Lalita, Dec 30, 2026)
+Every payment line in the script's output may have an `items:` line (the booking's order in GHL). Any item after the main
+service is an upgrade or add-on (e.g. "Scalp Massage Upgrade - 15 min $45", "Hot Stones Upgrade $15"): put it in Q (name)
+and R (price). Never call money over the service price "extra" or a tip before checking the items. Invoices from the
+calendar checkout can also carry add-on lines.

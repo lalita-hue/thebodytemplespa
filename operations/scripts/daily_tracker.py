@@ -47,10 +47,12 @@ for x in sorted(ev.values(),key=lambda x:x["startTime"]):
 print("\n## Payments (amountSummary tip shown when present)")
 t=get(f"/payments/transactions?altId={L}&altType=location&startAt={A[:19]}.000Z&endAt={B[:19]}.000Z&limit=100")
 for p in sorted(t.get("data",[]),key=lambda p:p["createdAt"]):
-    tip=""
-    if p.get("entitySourceType")=="order" or p.get("entityType")=="order":
+    tip="";items=""
+    if p.get("entitySourceType") in ("order","calendar") or p.get("entityType")=="order":
+        # calendar bookings are orders too: their line items show upgrades / add-ons (e.g. "Scalp Massage Upgrade - 15 min @ 45")
         od=get(f"/payments/orders/{p.get('entityId')}?altId={L}&altType=location"); tip=(od.get("amountSummary") or {}).get("tip","")
-    print(f"- {et(p['createdAt'])} | {p.get('contactName')} | ${p.get('amount')} | {p.get('status')} | {p.get('entitySourceType')}:{p.get('entitySourceName')} | tip={tip} | {p.get('contactId')}")
+        items="; ".join(f"{(i.get('name') or '').split(' - ')[0][:60]} ${(i.get('price') or {}).get('amount')}" for i in od.get("items",[]) or [])
+    print(f"- {et(p['createdAt'])} | {p.get('contactName')} | ${p.get('amount')} | {p.get('status')} | {p.get('entitySourceType')}:{p.get('entitySourceName')} | tip={tip} | {p.get('contactId')}"+(f"\n    items: {items}" if items else ""))
 print("\n## Inbound conversations (non-automated)")
 since=ms(s);allc=[];after=None
 while True:
