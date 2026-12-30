@@ -463,7 +463,8 @@ business facts in this file.
   (therapists in N for done visits, tips, webinar col L from GHL "attended 12/27" tags). Answers (Lalita, Dec 30): a tip on a
   multi-person booking is split evenly across the visit rows; a ClassPass client's extra GHL payment can be an upgrade + tip;
   a 3-person party's extra = tip split 3 ways. Nick Mann (called 12/29) is an esthetician, not a lead. Travis's extra $25 on 12/27
-  = tip for Marty (written Dec 30). Still open: whether Leah's $165 (12/27) paid her 12/27 visit or her 1/4 rebooking.
+  = tip for Marty (written Dec 30). Leah's $165 (12/27) = her 12/27 visit $155 + $10 tip (moved to her
+  12/27 row; 1/4 rebooking row has no payment yet). A payment right after a visit is for that visit, even if the rebooking was made then.
   A booking can come in under another person's contact/phone (e.g. a husband calls, the wife fills the intake form): name the row
   after the client, "(booked by …)".
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
