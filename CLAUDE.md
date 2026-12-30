@@ -459,6 +459,13 @@ business facts in this file.
   starts 632, formulas now $A$40:$A$631); 20 row updates. A brow wax done 12/28 has NO payment yet (to be charged; noted in T).
   A phone lead who booked 12/3 for 2 family members was missing: lead row (A = 12/03) + 2 payroll-only rows; balance charged 12/29. Lead source check: a form on /firsttimespecial or the couples page chat widget with gclid / utm_campaign
   22788976700 = Google Ads (Massage campaign), not "Website".
+- 12/27–12/29 tracker WRITTEN (Lalita OK, Dec 30): 22 rows inserted (lead rows now end at 653, summary starts 654) + updates
+  (therapists in N for done visits, tips, webinar col L from GHL "attended 12/27" tags). Answers (Lalita, Dec 30): a tip on a
+  multi-person booking is split evenly across the visit rows; a ClassPass client's extra GHL payment can be an upgrade + tip;
+  a 3-person party's extra = tip split 3 ways. Nick Mann (called 12/29) is an esthetician, not a lead. Still open: Travis's extra
+  $25 on 12/27, and whether Leah's $165 (12/27) paid her 12/27 visit or her 1/4 rebooking.
+  A booking can come in under another person's contact/phone (e.g. a husband calls, the wife fills the intake form): name the row
+  after the client, "(booked by …)".
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
