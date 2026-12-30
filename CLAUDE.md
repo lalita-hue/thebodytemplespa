@@ -467,6 +467,10 @@ business facts in this file.
   12/27 row; 1/4 rebooking row has no payment yet). A payment right after a visit is for that visit, even if the rebooking was made then.
   A booking can come in under another person's contact/phone (e.g. a husband calls, the wife fills the intake form): name the row
   after the client, "(booked by …)".
+- TRACKER STARTS AT THE DEC 6–19 CYCLE (Lalita, Dec 30): the Nov 22–Dec 5 cycle wasn't done on this sheet and doesn't matter;
+  don't add Dec 1–5 visits. Checks of GHL vs the sheet cover Dec 6 onward (last cycle + current cycle).
+  GHL vs sheet check (Dec 30): `/tmp` scripts not kept; method = /calendars/events by userId in 5-day chunks, match date + name,
+  check N filled and same therapist. Dec 6–29 clean except one 12/19 lash lift with no row/payment (asked Lalita).
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
