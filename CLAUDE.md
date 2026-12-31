@@ -1,5 +1,14 @@
 # Notes for Claude
 
+## Key links (read these first)
+
+- Website attribution sheet (READ ONLY, where website leads really came from):
+  https://docs.google.com/spreadsheets/d/1BZUTMOx6sZkZ7WAwNHHYmp0HW3qXGi86aNwZIRJSrls/edit
+- Lead & payroll tracker 2026: https://docs.google.com/spreadsheets/d/1zqFbJeM5V5r3h8FG7YJ5sMYg2ULZF6qeoc06Q0IK_ic/edit
+- 2026 numbers by month dashboard: https://claude.ai/artifact/B1adKPKqdrbxkb3gsTeXaf
+- December numbers dashboard: https://claude.ai/artifact/TjtceFLYW8dfTzfM1mwc61
+- BTS team guide (Call Guide, Scripts, Objections): https://claude.ai/artifact/WPzZpLBxxbzVVM5qFEYuqw
+
 ## Tasks = GoHighLevel (GHL), never Asana
 
 When Lalita asks for "my tasks", "pending tasks", "what's on my plate", etc.,
