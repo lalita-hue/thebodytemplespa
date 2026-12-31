@@ -231,6 +231,11 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   confidence in themselves to create their dream lives through elite recovery, healing, and beauty services." Claude suggested adding
   the "how" (root cause, not symptoms; massage + lymphatic + energy work + nervous system regulation + functional health guidance in
   personalized plans).
+- CLIENTELE (real data, Dec 30, 2026; Lalita: always use real GHL/ads data, not guesses): Facebook spa ads Dec 2–30 = 54 leads,
+  87% women; by age 18–24 2%, 25–34 6%, 35–44 19%, 45–54 22%, 55–64 33%, 65+ 17% (about 3 in 4 are 45+). Main clientele = women
+  ~40–65, most 45–64. GHL has almost no ages (intake forms don't ask date of birth; only 26 contacts have one, younger, mostly
+  facial/wax leads). Suggested: add date of birth to intake forms. Windsor trial = last 30 days only; Instagram connected via Windsor
+  is Lalita's personal account and returned no follower demographics. Sponsor form (Athens Scoop?) answers drafted Dec 30.
 
 ## Saving information
 
