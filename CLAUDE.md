@@ -768,6 +768,20 @@ business facts in this file.
   `operations/dashboard-2026/reviews.py` (Jan–Nov auto-matched; December credits checked by hand). Former therapists named in
   2026 reviews: Jasmine, Kaitlyn, Julia, Greg, Teira ("Lolita" = Lalita, "Anne" = Ann).
 
+## Monthly Google review winner ("Review of the Month", Lalita, Dec 31, 2026)
+
+- PRIZE: $170 credit = the REGULAR price of a 90 min Deep Recovery (not the first-time special), usable on any service, plus ONE free
+  upgrade of their choice. No cash value, not split across visits.
+- CLAIM RULES: post on Instagram, Facebook or TikTok saying they won + sharing their experience, tag @thebodytemplespa (public post),
+  send us a screenshot; credit unlocks after the screenshot. Post within 14 days, book within 60 days. They agree to first name + last
+  initial in the winners email.
+- WHO CAN WIN: 4-5 star Google review that month, paying client (at least one paid visit), not staff/family, not a winner in the last 12 months.
+- SCORE (100): total spent 35 | review detail (length, names therapist, says what helped) 25 | number of visits 20 | visited in the last
+  3 months 10 | service we want more of (lymphatic, treatment plans, packages) 10. Show Lalita the top 3; she picks.
+  Data: reviews from Windsor (google_my_business), spend = GHL successful payments of the contact (+ the booker's when someone else paid),
+  visits = /contacts/{id}/appointments (distinct days). Scoring work files: scratchpad raffle/ (client names stay out of the repo).
+- Then a Kit blast announcing the winner (Lalita names the campaign; show the draft, send only on "send email").
+
 ## Website attribution sheet (Lalita, Dec 31, 2026)
 
 - Sheet "Attribution - thebodytemplespas.com" (ID 1BZUTMOx6sZkZ7WAwNHHYmp0HW3qXGi86aNwZIRJSrls, tab Sheet1), installed late Dec 2026
