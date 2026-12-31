@@ -45,3 +45,9 @@ Q Service Done, R Cost, S Add-on, T Add-on $, U Tip, V Payroll Notes, W Status),
 December uses the NEW 21-column layout (A–U). Question for Lalita (Dec 31): rebuild Jan–Nov in the new December layout
 (duplicate the December tab structure per month, move Sep–Nov rows over, re-point Payroll Data), or keep the old layout.
 Recommended: new layout, so every month reads the same in the dashboard.
+DECISION (Lalita, Dec 30): use the NEW December layout for Jan–Nov. Steps: duplicate the December tab structure per month
+(empty rows + the month summary formulas pointing at that month), move the existing Sep–Nov rows into the new columns
+(old→new: A→A, B→B, M→C name, O→D appt date, W→E status, C→F source, D→G service, E→H category, F→I, G→J, H→K booked,
+K→L why not, L→M collected, P→N therapist, Q→O service done, R/J→P cost, S→Q, T→R, U→S tip, V/I→T notes, U offer new),
+then re-point that month's Payroll Data block to the new columns (N therapist, E status, D date, C name, O/G service, P/M cost, Q, R, S).
+Keep the old tabs as hidden backups until Lalita checks the new ones.
