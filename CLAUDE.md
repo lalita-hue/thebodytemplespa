@@ -259,6 +259,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   follow-up emails on my own. When she asks to see an email, just show it.
 - **Never send an email or text without Lalita's approval.** Always show her the full draft
   (to, subject, body) first and wait for her OK before sending.
+- LALITA'S EMAIL EVERYWHERE (Lalita, Dec 31, 2026): lalita@thebodytemplespas.com is the address to show in every signature, email and page
+  (not her lalitasundari.com address).
+- EDITING KIT DRAFTS (Lalita, Dec 31): she edits drafts herself in Kit; ALWAYS re-read the draft first, keep her changes, and PROPOSE
+  layout/wording changes before making them.
 - Connected Gmail account: **lalita@thebodytemplespas.com** (Lalita's spa email).
 - **Send emails through Gmail, not GHL.** Gmail can now send directly (send_message, reply,
   forward) and create drafts. Either way, show Lalita the full email here first and only send
