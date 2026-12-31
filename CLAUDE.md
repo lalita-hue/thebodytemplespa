@@ -764,3 +764,6 @@ business facts in this file.
   PERFORMANCE SCORE METHOD (Lalita, Dec 31): she rates each item of the doc's 5 categories 0-4 (never → always, halves OK);
   category score = average ÷ 4 × the category's points; total out of 100 (85+ needed). December scoring done with Lalita (Dec 31).
   Monthly feedback reports for the front desk are written as Claude Docs (first one Dec 31, 2026).
+  "Revenue protection awareness" (Lalita, Dec 31) = SELF-RELIANCE: the front desk finds and solves money at risk herself, the same
+  day, without asking or telling Lalita: unpaid done visits (charge the card on file), double charges / deposit on top of full price,
+  missing or failed cards, unanswered leads, cancellations (fill the spot, offer a new date). Asking Lalita to solve it doesn't score.
