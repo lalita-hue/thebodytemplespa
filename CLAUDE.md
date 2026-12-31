@@ -767,7 +767,8 @@ business facts in this file.
   HIGH-TICKET COMMISSION (Lalita, Dec 31, DRAFT, to add to the Front Desk doc): body sculpting and permanent makeup bookings of
   $315+ earn $10; over $700 $20; over $1,000 $35; over $1,500 a flat amount (Lalita: "like $50", instead of 10%). These don't count
   toward the per-booking tiers; same quality rule (85 score + 80% show-up). Missing the rule = $1.50 per high-ticket appointment
-  instead (Lalita, Dec 31). Packages count: the commission is on the package purchase. Still to write into the Front Desk Google Doc
+  instead (Lalita, Dec 31). Packages count: the commission is on the package purchase. Appointments that use a package or membership (sessions
+  already paid for) earn NO booking commission at all ($0.50/$1.00/$1.50); only the package/membership sale itself counts (Lalita, Dec 31). Still to write into the Front Desk Google Doc
   (no Google Docs editor connector in this session).
   "Revenue protection awareness" (Lalita, Dec 31) = SELF-RELIANCE: the front desk finds and solves money at risk herself, the same
   day, without asking or telling Lalita: unpaid done visits (charge the card on file), double charges / deposit on top of full price,
