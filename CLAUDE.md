@@ -764,6 +764,10 @@ business facts in this file.
   PERFORMANCE SCORE METHOD (Lalita, Dec 31): she rates each item of the doc's 5 categories 0-4 (never → always, halves OK);
   category score = average ÷ 4 × the category's points; total out of 100 (85+ needed). December scoring done with Lalita (Dec 31).
   Monthly feedback reports for the front desk are written as Claude Docs (first one Dec 31, 2026).
+  HIGH-TICKET COMMISSION (Lalita, Dec 31, DRAFT, to add to the Front Desk doc): body sculpting and permanent makeup bookings of
+  $315+ earn $10; over $700 $20; over $1,000 $35; over $1,500 a flat amount (Lalita: "like $50", instead of 10%). These don't count
+  toward the per-booking tiers; same quality rule (85 score + 80% show-up). Open: what she gets if she misses the rule; total purchase
+  vs each session.
   "Revenue protection awareness" (Lalita, Dec 31) = SELF-RELIANCE: the front desk finds and solves money at risk herself, the same
   day, without asking or telling Lalita: unpaid done visits (charge the card on file), double charges / deposit on top of full price,
   missing or failed cards, unanswered leads, cancellations (fill the spot, offer a new date). Asking Lalita to solve it doesn't score.
