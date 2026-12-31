@@ -707,6 +707,9 @@ business facts in this file.
   (monthly, sources, services) built by `operations/dashboard-2026/agg.py` from the GHL year rebuild (`year_month_rows.py` per month)
   + Windsor ad spend / GBP / Search Console / GA4 (`operations/year-2026/`). Spa leads exclude the acne webinar; money in = all GHL
   successful payments incl. tips, minus refunds. Private to Lalita (revenue). To refresh: rerun the pulls + agg.py, upload new CSVs.
+  FOCUS (Lalita, Dec 31): for the year's business numbers what matters is the APPOINTMENTS made and the CHANNEL each client came
+  from; therapists don't matter for past months. December tab is done/good, don't touch it. Appointments by channel =
+  `operations/dashboard-2026/appt_channels.py` (returning clients stay under their first channel; ClassPass by title).
 
 ## Email marketing (Kit)
 

@@ -33,7 +33,7 @@
 </style>
 <div class="bts">
 <h1 id="title">The Body Temple Spa: 2026 by month</h1>
-<p class="lead" id="summary">Money in went from <b data-source="monthly" data-field="money_in" data-where="month=2026-01" data-draw="m01" class="dash-skeleton">—</b> in January to <b data-source="monthly" data-field="money_in" data-where="month=2026-12" data-draw="m12" class="dash-skeleton">—</b> in December, and spa leads from <b data-source="monthly" data-field="spa_leads" data-where="month=2026-01" data-draw="l01" class="dash-skeleton">—</b> to <b data-source="monthly" data-field="spa_leads" data-where="month=2026-12" data-draw="l12" class="dash-skeleton">—</b> a month. December is through Dec 30.</p>
+<p class="lead" id="summary">Money in went from <b data-source="monthly" data-field="money_in" data-where="month=2026-01" data-draw="m01" class="dash-skeleton">—</b> in January to <b data-source="monthly" data-field="money_in" data-where="month=2026-12" data-draw="m12" class="dash-skeleton">—</b> in December, and spa leads from <b data-source="monthly" data-field="spa_leads" data-where="month=2026-01" data-draw="l01" class="dash-skeleton">—</b> to <b data-source="monthly" data-field="spa_leads" data-where="month=2026-12" data-draw="l12" class="dash-skeleton">—</b> a month. <b data-source="year" data-field="visits_done" data-row="0" data-draw="yv2">—</b> appointments were done in 2026. December is through Dec 30.</p>
 
 <div class="tiles" id="tiles">
  <div class="tile" id="t-money" data-embeddable><div class="k">Money in, 2026</div><div class="v" data-source="year" data-field="money_in" data-row="0" data-draw="ym" class="dash-skeleton">—</div><div class="s">all GHL payments, tips included</div></div>
@@ -42,6 +42,19 @@
  <div class="tile" id="t-visits" data-embeddable><div class="k">Visits done</div><div class="v" data-source="year" data-field="visits_done" data-row="0" data-draw="yv">—</div><div class="s">appointments that happened</div></div>
  <div class="tile" id="t-new" data-embeddable><div class="k">New paying clients</div><div class="v" data-source="year" data-field="new_paying_clients" data-row="0" data-draw="yn">—</div><div class="s">first payment ever that month</div></div>
  <div class="tile" id="t-ads" data-embeddable><div class="k">Spa ad spend</div><div class="v" data-source="year" data-field="spa_ad_spend" data-row="0" data-draw="ya">—</div><div class="s">Google + Facebook, webinar not included</div></div>
+</div>
+
+<div class="card" id="appts" data-embeddable>
+ <h2>Appointments done each month, by where the client came from</h2><p class="sub">Every appointment that happened (cancelled and no-shows left out), under the channel that client first came through. Returning clients stay under their first channel.</p>
+ <div class="chart" data-source="appointments" data-draw="apptchart"></div>
+ <div class="legend" data-draw="apptlegend" data-source="appointments"></div>
+</div>
+
+<div class="card" id="apptsrc" data-embeddable>
+ <h2>2026 appointments by channel</h2><p class="sub">New client = that client's first visit ever. "Client from before 2026" = someone who was a contact before this year.</p>
+ <div class="tw"><table data-source="apptch" data-row-key="channel">
+  <thead><tr><th data-field="channel">Channel</th><th data-field="appointments">Appointments</th><th data-field="share">Share</th><th data-field="new_clients">New clients (first visit)</th><th data-field="returning">Returning visits</th></tr></thead>
+  <tbody data-draw="apptchbody"></tbody></table></div>
 </div>
 
 <div class="card" id="money" data-embeddable>
@@ -90,6 +103,7 @@
 <details id="notes"><summary>How these numbers are worked out</summary><ul>
 <li>Leads, bookings and visits come from a rebuild of the whole year from GoHighLevel (contacts, forms, calls, opportunities, calendars and payments), done Dec 31, 2026. The old January–November tabs of the tracker were incomplete, so these numbers won't match them.</li>
 <li>Spam, job applicants, the owner's test contact and bulk imports are left out. Acne webinar sign-ups are counted apart, as webinar leads.</li>
+<li>Appointments: every GHL appointment that was confirmed or showed and has already happened; interviews and meetings left out. The channel is where that client first came from (their GHL lead source).</li>
 <li>New paying clients = people whose first-ever payment in GHL came that month (GHL payments start July 2025).</li>
 <li>Ad spend: Google Ads and Facebook through Windsor.ai. Google listing, Search Console and Analytics through Windsor.ai too. December = through Dec 30.</li>
 </ul></details>
@@ -178,4 +192,26 @@ dash.draw('minis',el=>{const d=dash.data('monthly');el.replaceChildren();if(d.st
   svg.append('text').attr('x',x(f.month_name)).attr('y',h-3).attr('text-anchor','middle').text('Jan');svg.append('text').attr('x',x(l.month_name)).attr('y',h-3).attr('text-anchor','middle').text('Dec');
   const tp=tipper(box);svg.selectAll('rect.hit').data(rows).join('rect').attr('class','hit').attr('x',r=>x(r.month_name)-x.step()/2).attr('width',x.step()).attr('y',0).attr('height',h).style('fill','transparent')
    .on('pointermove',(ev,r)=>tp.show(ev,[r.month_name+' 2026',label+': '+n(N(r[k]))])).on('pointerleave',tp.hide);});});
+const ACH=['Website','Phone','Google listing','Google Ads','ClassPass','Facebook','Gift Card','Instagram','Client from before 2026','Other / not known'];
+const acol=i=>dash.colors[i%dash.colors.length];
+dash.calc('apptch',{inputs:['appointments'],title:'2026 appointments by channel',description:'Appointments summed over 2026 per channel; share = channel ÷ all appointments; new clients = first visit ever.',fn:(appointments)=>{
+ const tot=d3.sum(appointments,r=>N(r.appointments));
+ return d3.rollups(appointments,v=>({appointments:d3.sum(v,r=>N(r.appointments)),new_clients:d3.sum(v.filter(r=>r.client.startsWith('New')),r=>N(r.appointments))}),r=>r.channel)
+  .map(([channel,o])=>({channel,...o,returning:o.appointments-o.new_clients,share:tot?o.appointments/tot:0})).sort((a,b)=>b.appointments-a.appointments);}});
+dash.draw('yv2',y('visits_done',n));
+dash.draw('apptlegend',el=>{el.replaceChildren(...ACH.map((s,i)=>{const sp=document.createElement('span');const ic=document.createElement('i');ic.style.background=acol(i);sp.append(ic,s);return sp;}));});
+dash.draw('apptchart',el=>{const d=dash.data('appointments');if(d.status!=='ok'){el.textContent=d.status==='error'?'This chart could not load.':'—';return;}
+ const months=[...new Set(d.data.map(r=>r.month))].sort();const mn=d3.utcFormat('%b');
+ const wide=months.map(m=>{const o={month:m,newc:0};ACH.forEach(s=>o[s]=0);d.data.filter(r=>r.month===m).forEach(r=>{o[ACH.includes(r.channel)?r.channel:'Other / not known']+=N(r.appointments);if(r.client.startsWith('New'))o.newc+=N(r.appointments)});return o;});
+ const st=d3.stack().keys(ACH)(wide);const {svg,W,h,m}=frame(el,300,36);svg.attr('aria-label','Stacked bar chart of appointments done per month by the channel the client came from');
+ const x=d3.scaleBand(months,[m.l,W-m.r]).padding(.22),tot=o=>d3.sum(ACH,s=>o[s]),yS=d3.scaleLinear([0,d3.max(wide,tot)*1.1],[h-m.b,m.t]);
+ svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickSize(-(W-m.l-m.r))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke','var(--cds-chart-grid)')});
+ svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).tickSize(0).tickFormat(v=>mn(new Date(v+'-01T00:00:00Z')))).call(g=>g.select('.domain').attr('stroke','var(--cds-chart-axis)'));
+ const tp=tipper(el);
+ svg.selectAll('g.s').data(st).join('g').attr('class','s').style('fill',(s,i)=>acol(i)).selectAll('rect').data(s=>s).join('rect')
+  .attr('x',p=>x(p.data.month)).attr('width',x.bandwidth()).attr('y',p=>yS(p[1])).attr('height',p=>Math.max(0,yS(p[0])-yS(p[1])))
+  .on('pointermove',(ev,p)=>{const o=p.data;tp.show(ev,[mn(new Date(o.month+'-01T00:00:00Z'))+' 2026: '+tot(o)+' appointments',o.newc+' were a new client\'s first visit',...ACH.filter(s=>o[s]).map(s=>s+' '+o[s])]);}).on('pointerleave',tp.hide);
+ if(x.bandwidth()>22)svg.selectAll('text.val').data(wide).join('text').attr('class','val').attr('x',o=>x(o.month)+x.bandwidth()/2).attr('y',o=>yS(tot(o))-4).attr('text-anchor','middle').text(tot);});
+dash.draw('apptchbody',tb=>{const d=dash.data('apptch');tb.replaceChildren();if(d.status!=='ok'||!d.data)return;
+ d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.channel;[r.channel,n(r.appointments),pct(r.share),n(r.new_clients),n(r.returning)].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
 </script>
