@@ -60,6 +60,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   The Body Temple > Operations > Finances holds PDF + interactive HTML copies of the 2026 and December dashboards (data as of Dec 30).
   BTS team guide single file in The Body Temple > Sales & Communication Scripts (1VaExJPeD_eOzciGRIJ0q1NOXHW95f58F). Re-upload after big
   changes. Build script for the offline copies: scratchpad only (embeds d3 + the data into the page).
+  Website attribution sheet's Drive home (Lalita, Dec 31): The Body Temple > Marketing & Advertinsing (1cD-2YJJkUVwaLoWDSoT54kqTK8udosW3);
+  Lalita moves it or adds a shortcut herself (the connector can't move it).
 
 ## Team roles (Dec 21, 2026)
 
