@@ -59,3 +59,11 @@ Keep the old tabs as hidden backups until Lalita checks the new ones.
   YouTube) followers/reach + Google listing calls/clicks/views, month by month.
 - Lalita (Dec 30, going home): "continue without me and save it". Working rule while she's away: build the new-layout months as
   DRAFT tabs ("<Month> 2026 (new)"), don't rename/hide the old tabs or re-point the Yearly Dashboard until she reviews.
+
+## Dec 31, 2026: draft tabs filled
+- "January 2026 (new)" … "November 2026 (new)" now hold the rebuilt rows from row 40 (year_month_rows.py output), copied in via a
+  temporary staging sheet (trashed afterwards). Row counts: Jan 357, Feb 432, Mar 417, Apr 428, May 503, Jun 455, Jul 475, Aug 550,
+  Sep 662, Oct 642, Nov 620 (lead rows + done visits + payment-only rows). N (therapist) is blank on all of them (numbers only).
+- Fixed on the drafts: H36 month booking rate = F36/(B36+C36) (the copied formula added up the daily rates; December's own H36
+  has the same bug, not fixed: live tab), and cleared December's old "yellow dates" note in D37.
+- Still with Lalita: review, then rename/hide the old Jan–Nov tabs and point the Yearly Dashboard / Category tabs at the new ones.
