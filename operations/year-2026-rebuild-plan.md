@@ -55,3 +55,7 @@ Keep the old tabs as hidden backups until Lalita checks the new ones.
   For the past months the therapist matters less than the client, the lead and the channel.
 - Past payroll stays as paid: Payroll Data keeps reading the OLD month tabs (kept hidden as backups), so past payslips don't change.
   The new tabs are for numbers only.
+- AFTER the rebuild (Lalita, Dec 30): a SEPARATE document on ORGANIC growth: social media accounts (Instagram, Facebook, TikTok,
+  YouTube) followers/reach + Google listing calls/clicks/views, month by month.
+- Lalita (Dec 30, going home): "continue without me and save it". Working rule while she's away: build the new-layout months as
+  DRAFT tabs ("<Month> 2026 (new)"), don't rename/hide the old tabs or re-point the Yearly Dashboard until she reviews.
