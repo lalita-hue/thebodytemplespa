@@ -777,6 +777,8 @@ business facts in this file.
   s=source, m=medium, c=campaign, k=keyword, t=time), ft_* = FIRST touch, lt_* = LAST touch, ads_click_id (gclid/gbraid).
 - How to read it: c "gmb-listing" = Google Business Profile; m "cpc" with c 22788976700 = Google Ads Massage, 24160306070 = Esthetics
   (keyword in k); facebook/paid = Facebook ads. Match to GHL/tracker rows by the contact. The first data row is a test entry: skip it.
+  SOURCE FIXES APPLIED Dec 31 (Lalita OK): 10 Dec 28-30 rows re-sourced from this sheet (4 Website → Google Ads Massage, 6 →
+  Google Business Profile, incl. one first-touch listing / last-touch ad lead). FIRST TOUCH WINS (Lalita confirmed Dec 31: "Google listing").
   Credit the lead source from the FIRST touch, and note the last touch when it differs (e.g. found us on the listing, came back via a Google ad).
 
 ## Email marketing (Kit)
