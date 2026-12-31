@@ -55,3 +55,8 @@ calendar checkout can also carry add-on lines.
 'Payroll Data' mirrors the month tab row by row. Inserted month rows are NOT mirrored. After any insert, re-copy the month block's
 first Payroll Data row down the whole block (copyPaste PASTE_FORMULA) and confirm the Payslip appointment count matches GHL.
 December block: PD rows 6375-7436 = December rows 40-1101.
+
+## Invoices: read the title and notes (Lalita, Dec 31, 2026)
+A payment from an invoice ("invoice:New invoice") can be a tip, an add-on or a balance. Open the invoice in GHL and read its title,
+notes and line items before deciding; an invoice titled as a tip is the tip (col S). Check the Universal Tracking Sheet (read only)
+for every website form lead's source (first touch).

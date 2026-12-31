@@ -78,6 +78,16 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - PAYSLIP EXTRA: Marty helped with the spa laundry. Add a laundry payment to his payslip for the next pay cycle
   (amount in Lalita's Dec 31 message; scratchpad note). The Payslip has no field for extras yet: add an "Other pay
   (reimbursements / extras)" line per therapist + cycle, shown on the payslip summary and the All Therapists table.
+  DONE Dec 31: new tab "Other Pay" (date in the cycle | therapist | amount | reason | note). Payslip row 15 "Other pay (extras)"
+  (+ reason), row 16 TOTAL PAY includes it; All Therapists col Z "Other pay (in Total pay)", Total pay (U) and Truist hours include it.
+  "Missing appt date" check moved to Payslip E9:F9. Any future extra (reimbursement, bonus) = one row on Other Pay.
+- 12/31 tracker WRITTEN (Lalita OK, Dec 31): 15 rows inserted (lead rows now end at 734, summary starts 735) + done visits; Payroll Data
+  December block re-synced. Answers: Lalita's own treatment with a therapist that is PRACTICE = not paid, no row (Luminous Facial Lift
+  12/31). An overpayment at a couples visit that the booking note says is "rest + tip" = tip split evenly. A 2nd checkout charge for a
+  visit already paid in full = double charge → refund (front desk refunds + tells the client). INVOICE RULE (Lalita, Dec 31): ALWAYS read
+  the invoice's title/notes/line items in GHL: a separate small invoice titled as a tip IS the tip.
+  Universal Tracking Sheet gaps: some form leads never reach it (browser blocks the script) or show no visit path; leave the source
+  "Website" then. A "bing / organic" touch = found us on Bing search.
 - NEXT TASK after the 12/31 tracker: the monthly Google review RAFFLE (pick the winners from December's Google reviews),
   then a Kit blast email sharing the winners. Lalita will share which campaign it is. Show the draft, send only on "send email".
 
