@@ -718,6 +718,9 @@ business facts in this file.
   their visit on the month tab (therapist in N, or "Done by" in T). Couples/group visits credit every therapist on the booking.
   Reviews written by staff (Kira, Elvira) are counted apart. "Melinda/Malinda" in reviews = Malynda.
 - Dec 2026: 23 reviews (all-time 484, average 5.0).
+- On the 2026 dashboard (Dec 31): reviews per month, reviews per therapist per month, low reviews list. Built by
+  `operations/dashboard-2026/reviews.py` (Jan–Nov auto-matched; December credits checked by hand). Former therapists named in
+  2026 reviews: Jasmine, Kaitlyn, Julia, Greg, Teira ("Lolita" = Lalita, "Anne" = Ann).
 
 ## Email marketing (Kit)
 

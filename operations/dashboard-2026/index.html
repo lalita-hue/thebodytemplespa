@@ -57,6 +57,25 @@
   <tbody data-draw="apptchbody"></tbody></table></div>
 </div>
 
+<div class="card" id="reviews" data-embeddable>
+ <h2>Google reviews each month</h2><p class="sub">New Google reviews per month and their average stars (Google Business Profile, through Windsor).</p>
+ <div class="chart" data-source="reviews_month" data-draw="revchart"></div>
+</div>
+
+<div class="card" id="revther" data-embeddable>
+ <h2>Google reviews per therapist</h2><p class="sub">A review counts for a therapist when it names them, or when the reviewer had a visit with them in the 30 days before. Couples and group visits count for every therapist on the booking. "Not matched" = no name in the review and no visit found. Low = 1 to 3 stars.</p>
+ <div class="tw"><table data-source="revpivot" data-row-key="therapist">
+  <thead data-draw="revhead"></thead>
+  <tbody data-draw="revbody"></tbody></table></div>
+</div>
+
+<div class="card" id="revlow" data-embeddable>
+ <h2>Low reviews (1 to 3 stars)</h2>
+ <div class="tw"><table data-source="revlowlist" data-row-key="key">
+  <thead><tr><th data-field="date">Date</th><th data-field="reviewer">Reviewer</th><th data-field="stars">Stars</th><th data-field="credited_to">Therapist</th></tr></thead>
+  <tbody data-draw="revlowbody"></tbody></table></div>
+</div>
+
 <div class="card" id="money" data-embeddable>
  <h2>Money in each month</h2><p class="sub">Every successful GHL payment (card, cash, gift card sales), tips included, refunds taken out.</p>
  <div class="chart" data-source="monthly" data-draw="moneychart"></div>
@@ -104,6 +123,7 @@
 <li>Leads, bookings and visits come from a rebuild of the whole year from GoHighLevel (contacts, forms, calls, opportunities, calendars and payments), done Dec 31, 2026. The old January–November tabs of the tracker were incomplete, so these numbers won't match them.</li>
 <li>Spam, job applicants, the owner's test contact and bulk imports are left out. Acne webinar sign-ups are counted apart, as webinar leads.</li>
 <li>Appointments: every GHL appointment that was confirmed or showed and has already happened; interviews and meetings left out. The channel is where that client first came from (their GHL lead source).</li>
+<li>Google reviews: pulled from the Google Business Profile through Windsor.ai. Therapist credit as described above the table; names of former therapists named in reviews are kept.</li>
 <li>New paying clients = people whose first-ever payment in GHL came that month (GHL payments start July 2025).</li>
 <li>Ad spend: Google Ads and Facebook through Windsor.ai. Google listing, Search Console and Analytics through Windsor.ai too. December = through Dec 30.</li>
 </ul></details>
@@ -214,4 +234,25 @@ dash.draw('apptchart',el=>{const d=dash.data('appointments');if(d.status!=='ok')
  if(x.bandwidth()>22)svg.selectAll('text.val').data(wide).join('text').attr('class','val').attr('x',o=>x(o.month)+x.bandwidth()/2).attr('y',o=>yS(tot(o))-4).attr('text-anchor','middle').text(tot);});
 dash.draw('apptchbody',tb=>{const d=dash.data('apptch');tb.replaceChildren();if(d.status!=='ok'||!d.data)return;
  d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.channel;[r.channel,n(r.appointments),pct(r.share),n(r.new_clients),n(r.returning)].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
+const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+dash.calc('revpivot',{inputs:['reviews_ther'],title:'Reviews per therapist by month',description:'Good (4-5 star) reviews credited to each therapist per month, year total, and low (1-3 star) reviews in the year.',fn:(rt)=>{
+ const by=d3.group(rt,r=>r.therapist);
+ return [...by].map(([therapist,v])=>{const o={therapist,total:0,low:0};MN.forEach((m,i)=>{const k='2026-'+String(i+1).padStart(2,'0');const g=d3.sum(v.filter(r=>r.month===k),r=>N(r.good_reviews));o[m]=g;o.total+=g;});o.low=d3.sum(v,r=>N(r.low_reviews));return o;})
+  .sort((a,b)=>(a.therapist==='Not matched')-(b.therapist==='Not matched')||(a.therapist==='Staff review')-(b.therapist==='Staff review')||b.total-a.total);}});
+dash.calc('revlowlist',{inputs:['reviews_list'],title:'Low reviews',description:'Reviews with 1 to 3 stars, newest first.',fn:(rl)=>rl.filter(r=>N(r.stars)<=3).map(r=>({key:r.date+r.reviewer,date:r.date,reviewer:r.reviewer,stars:N(r.stars),credited_to:r.credited_to})).sort((a,b)=>b.date.localeCompare(a.date))});
+dash.draw('revchart',el=>{const d=dash.data('reviews_month');if(d.status!=='ok'){el.textContent=d.status==='error'?'This chart could not load.':'—';return;}
+ const rows=d.data;const {svg,W,h,m}=frame(el,240,36);svg.attr('aria-label','Bar chart of new Google reviews per month, 2026');
+ const lab=r=>MN[+r.month.slice(5)-1];
+ const x=d3.scaleBand(rows.map(lab),[m.l,W-m.r]).padding(.25),yS=d3.scaleLinear([0,d3.max(rows,r=>N(r.reviews))*1.15],[h-m.b,m.t]);
+ svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickSize(-(W-m.l-m.r))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke','var(--cds-chart-grid)')});
+ svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).tickSize(0)).call(g=>g.select('.domain').attr('stroke','var(--cds-chart-axis)'));
+ const tp=tipper(el);
+ svg.selectAll('rect.b').data(rows).join('rect').attr('class','b').attr('x',r=>x(lab(r))).attr('width',x.bandwidth()).attr('y',r=>yS(N(r.reviews))).attr('height',r=>yS(0)-yS(N(r.reviews))).attr('rx',2).style('fill',dash.colors[0])
+  .on('pointermove',(ev,r)=>tp.show(ev,[lab(r)+' 2026',r.reviews+' new reviews','Average '+(+r.avg_stars).toFixed(2)+' stars'])).on('pointerleave',tp.hide);
+ if(x.bandwidth()>20)svg.selectAll('text.val').data(rows).join('text').attr('class','val').attr('x',r=>x(lab(r))+x.bandwidth()/2).attr('y',r=>yS(N(r.reviews))-4).attr('text-anchor','middle').text(r=>r.reviews);});
+dash.draw('revhead',th=>{th.replaceChildren();const tr=document.createElement('tr');['Therapist',...MN,'2026 total','Low'].forEach((t,i)=>{const c=document.createElement('th');c.textContent=t;c.dataset.field=i===0?'therapist':i===13?'total':i===14?'low':MN[i-1];tr.appendChild(c);});th.appendChild(tr);});
+dash.draw('revbody',tb=>{const d=dash.data('revpivot');tb.replaceChildren();if(d.status!=='ok'||!d.data)return;
+ d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.therapist;[r.therapist,...MN.map(m=>r[m]||''),r.total,r.low||''].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
+dash.draw('revlowbody',tb=>{const d=dash.data('revlowlist');tb.replaceChildren();if(d.status!=='ok'||!d.data)return;
+ d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.key;[r.date,r.reviewer,r.stars+'★',r.credited_to].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
 </script>

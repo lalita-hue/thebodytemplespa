@@ -6,7 +6,8 @@ Staff reviewing their own visit are 'Staff review'. Not matched = 'Not matched'.
 import json,sys,re,csv,glob,collections,datetime as dt
 R=json.load(open(sys.argv[1]));RD=sys.argv[2];OUT=sys.argv[3]
 TH={"lalita":"Lalita","malynda":"Malynda","melinda":"Malynda","malinda":"Malynda","marty":"Marty","adam":"Adam","kira":"Kira",
-    "elvira":"Elvira","ann":"Ann","mabry":"Mabry","julia":"Julia"}
+    "elvira":"Elvira","ann":"Ann","anne":"Ann","mabry":"Mabry","julia":"Julia","lolita":"Lalita",
+    "jasmine":"Jasmine","jasmin":"Jasmine","jamine":"Jasmine","kaitlyn":"Kaitlyn","katelyn":"Kaitlyn","greg":"Greg","teira":"Teira"}
 STAFF={"kira t","elvira ambe"}
 STARS={"ONE":1,"TWO":2,"THREE":3,"FOUR":4,"FIVE":5}
 visits=[]
