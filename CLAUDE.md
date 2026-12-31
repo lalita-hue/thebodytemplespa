@@ -201,7 +201,11 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Layout: 4 rules, "the loop" step by step (confirm value → main concern → 5 universal loops with AAA → next step), "They say…" buttons
   (time, price, partner, not sure it's for me, think about it, bad past experience): green = her approved Call Guide answer, then
   new loops marked "New · needs Lalita's OK". Role-play practice mode (random client line, show answer). Spa-only; separate version
-  for high-ticket programs (Feminine Gut, acne) LATER (Lalita, Dec 26). Left out: "I could do it for more". Network: app.notta.ai and 4 notta.io hosts were allowed (Dec 25).
+  for high-ticket programs (Feminine Gut, acne) LATER (Lalita, Dec 26). REAL CASES (Lalita, Dec 30): each objection can hold "Real case" scenarios
+  (7th field in the OB entry in operations/objections/template.html), shown green "Lalita OK". First one, under "I don't have time":
+  text lead says "My schedule is packed" (busy season / New Year) → "That's totally understandable, [Name], it's the New Year and
+  everything's busy! Would it help if we circle back with you in a week or two, or would it be easier to pick a time now, even if
+  it's a little later, so you can have some time just for yourself?" (Lalita: the "for yourself" part goes at the END.) Left out: "I could do it for more". Network: app.notta.ai and 4 notta.io hosts were allowed (Dec 25).
 
 ## Sending emails / messages: ALWAYS get approval first
 

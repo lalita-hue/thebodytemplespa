@@ -152,7 +152,8 @@ time:["\"I don't have time\"","Honestly, I'm just so busy right now.",["Can I as
  [["It's priorities, not time",["If taking care of yourself was the most important thing this week, where do you think it would fit?"]],
   ["\"When things slow down…\"",["When do you think things will slow down for you?","In my experience there's always something… would it help to pick a time now, even if it's a little later?"]],
   ["Start while busy",["Would it be better to start taking care of yourself while things are busy, so it actually lasts when life gets busy again?"]]],
- "It's about priorities, not time. Offer a shorter session or an early/late slot if that's the real issue."],
+ "It's about priorities, not time. Offer a shorter session or an early/late slot if that's the real issue.",
+ [["Text lead: \"My schedule is packed\" (busy season, e.g. the holidays / New Year)","They picked a service, said they're not ready to schedule, then gave short answers: \"Time and price\", then \"My schedule is packed\". Don't push for a day: give them two easy choices and end on them.",["That's totally understandable, [Name], it's the New Year and everything's busy! Would it help if we circle back with you in a week or two, or would it be easier to pick a time now, even if it's a little later, so you can have some time just for yourself?"],"Circle back → set a task to text them in 1–2 weeks. Pick a time now → ask which day works best, then hold it with the card on file."]]],
 money:["\"That's expensive\" / price","Hmm, that's more than I wanted to spend.",["Expensive? May I know what you mean by expensive?","May I ask… what made you want to do this in the first place? Just because we do things a little bit differently here, just so I can understand."],"confused on the first line, then curious and caring",
  [["\"If it were free…\"",["Can I ask you something? If it was free, would you want it?","So it sounds like you really want it, and it's more about making sure it's worth it for you. What would make it worth it?"]],
   ["\"If all it did was…\"",["If all it did was help you {problem} this week, would that be worth it to you?"]],
@@ -185,6 +186,7 @@ burned:["\"I had a bad experience before\"","I tried this somewhere else and it 
 let st={step:0,obj:"time",mode:"learn",p:null};
 function loopsHTML(k){const o=OB[k];
  return `<h2>${esc(o[0])}</h2>`+(o[2].length?`<h3>Approved answer <span class="appr">Lalita OK</span></h3>${tone(o[3])}${say(o[2],1)}`:"")+
+ (o[6]?`<h3>Real case <span class="appr">Lalita OK</span></h3>`+o[6].map(c=>`<div class="loopline"><b>${esc(c[0])}</b><p class="tip">${esc(c[1])}</p>${say(c[2],1)}<p class="tip">${esc(c[3])}</p></div>`).join(""):"")+
  `<h3>If they still say no <span class="new">New · needs Lalita's OK</span></h3>`+
  o[4].map(l=>`<div class="loopline"><b>${esc(l[0])}</b>${say(l[1])}</div>`).join("")+tip(o[5])+
  `<p class="tip">Then go back to <b>Next step</b>: ask for a day and time.</p>`}
