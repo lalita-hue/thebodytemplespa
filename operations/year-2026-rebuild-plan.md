@@ -33,3 +33,7 @@ GHL contacts include spam, team, tests and non-leads; they get filtered.
 1. Nov → Oct → Sep (sheet already has rows: fill the gaps vs GHL).
 2. Aug → Jan (empty tabs: full build from GHL).
 3. Ad spend per month per channel, then the Marketing ROI + dashboard for the year.
+
+## Decisions (Lalita, Dec 30)
+- Jan–Aug: FULL rows (one row per lead and per visit, like December).
+- Ad spend: Lalita will UPGRADE Windsor, so spend/clicks/leads per campaign + Google listing calls/clicks come from Windsor for the whole year.
