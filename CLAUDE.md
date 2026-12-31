@@ -56,6 +56,11 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 6. **Emails & email sequences (Kit)**: the acne webinar sequences (drafts in `marketing/kit-webinar-sequences.md`,
    parked), one nurture sequence per service/problem, and the "No Response – Nurture" handoff from GHL to Kit.
 
+- Google Drive backups (Dec 31, 2026; Lalita: "just in case"): folder "Numbers & dashboards" (1IExfcg6ElhuFMgwvODRvpk9mMslHUMXU) in
+  The Body Temple > Operations > Finances holds PDF + interactive HTML copies of the 2026 and December dashboards (data as of Dec 30).
+  BTS team guide single file in The Body Temple > Sales & Communication Scripts (1VaExJPeD_eOzciGRIJ0q1NOXHW95f58F). Re-upload after big
+  changes. Build script for the offline copies: scratchpad only (embeds d3 + the data into the page).
+
 ## Team roles (Dec 21, 2026)
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
