@@ -88,6 +88,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   the invoice's title/notes/line items in GHL: a separate small invoice titled as a tip IS the tip.
   Universal Tracking Sheet gaps: some form leads never reach it (browser blocks the script) or show no visit path; leave the source
   "Website" then. A "bing / organic" touch = found us on Bing search.
+- Email "Refund for Zachary Hanson ($62.50)" SENT to Georgina (hello@) Dec 31: refund the double checkout charge + tell the client.
+  Row 260 col T says "refund requested 12/31"; update it once she confirms the refund.
 - NEXT TASK after the 12/31 tracker: the monthly Google review RAFFLE (pick the winners from December's Google reviews),
   then a Kit blast email sharing the winners. Lalita will share which campaign it is. Show the draft, send only on "send email".
 
