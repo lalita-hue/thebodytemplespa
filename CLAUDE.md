@@ -747,3 +747,11 @@ business facts in this file.
 - GHL calendars: Body Sculpting services, Personalized Acne Consultation, Mabry's Personal Calendar,
   Lalita Sundari's Personal Calendar, Malynda's Practicioner Calendar, Virtual Assistant's Personal Calendar.
 - GHL workflows can't be created via API; they're built in the dashboard.
+
+## Front desk booking commission (Dec 31, 2026)
+
+- The scale lives in the Google Doc "Front Desk Commision Structures" (18EGJ4_0_pBXRxBJN5umnSznYZLtB3rjBB9I3rxzlqa4): tiers by monthly
+  booking count, with higher tiers only when the show-up rate and performance-score bar in that doc are met. Couples = 2 bookings.
+- How to count a scheduler's bookings: GHL calendar events whose createdBy.userId is that team member and whose dateAdded is in the month
+  (any appointment date); leave out staff/owner bookings. Cancelled/no-show appointments are deleted from the GHL calendar, so the
+  show-up rate can't be measured from GHL alone (a no-show/cancel log is needed).
