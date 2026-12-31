@@ -506,6 +506,14 @@ business facts in this file.
   job candidates are interviews, not visits; a Swedish membership visit counts $140; a ClassPass booking counts at the price of the
   service it was booked as (calendar service name), e.g. 90 min Deep Recovery CP = $117 even if the order product says First-Time
   Special $99; overpayments on these visits were tips. When a client's payments cover 2 visits, total paid − both service prices = tip.
+- PAYROLL DATA MIRROR BUG, FIXED Dec 30, 2026 (Lalita: a therapist's payslip was short): 'Payroll Data' mirrors each month tab ROW BY
+  ROW with fixed formulas (December block = PD rows 6375+, PD row r = December row r-6335). The block only reached December row 612,
+  so every row inserted after Dec 28 (rows 613+) was missing from the payslips. Fix: inserted PD rows and re-copied the block's first
+  row down, so the December block now covers December rows 40-1101 (PD 6375-7436); fixed the 'January 2027' block's first running #
+  (col L) to continue from L7436. RULE: after INSERTING rows in a month tab, re-copy that month's first Payroll Data row down its whole
+  block (copyPaste PASTE_FORMULA), then check the Payslip count against GHL.
+- 12/30 closing written (Lalita OK, Dec 30): 2 evening visits done + tips, 4 new rows (couples booking for 12/31, a FB lead, a missed
+  call). Lead rows now end at 719, summary starts 720.
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).

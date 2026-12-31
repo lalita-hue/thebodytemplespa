@@ -49,3 +49,9 @@ Every payment line in the script's output may have an `items:` line (the booking
 service is an upgrade or add-on (e.g. "Scalp Massage Upgrade - 15 min $45", "Hot Stones Upgrade $15"): put it in Q (name)
 and R (price). Never call money over the service price "extra" or a tip before checking the items. Invoices from the
 calendar checkout can also carry add-on lines.
+
+
+## After inserting rows: re-sync Payroll Data (Dec 30, 2026)
+'Payroll Data' mirrors the month tab row by row. Inserted month rows are NOT mirrored. After any insert, re-copy the month block's
+first Payroll Data row down the whole block (copyPaste PASTE_FORMULA) and confirm the Payslip appointment count matches GHL.
+December block: PD rows 6375-7436 = December rows 40-1101.
