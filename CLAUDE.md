@@ -231,6 +231,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   confidence in themselves to create their dream lives through elite recovery, healing, and beauty services." Claude suggested adding
   the "how" (root cause, not symptoms; massage + lymphatic + energy work + nervous system regulation + functional health guidance in
   personalized plans).
+- SPA LINKS (from the Google Business Profile, Dec 30, 2026): phone/text (959) 400-9242; website thebodytemplespas.com;
+  Instagram instagram.com/thebodytemplespa; Facebook facebook.com/61578002040580; TikTok + YouTube @thebodytemplecenter;
+  Pinterest pinterest.com/thebodytemplespa; X x.com/bodytemplespas; LinkedIn linkedin.com/in/the-body-temple-spa-641160234;
+  Google Maps maps.google.com/maps?cid=3015286570379989224. GBP also lists the spa as women-owned and Latinx-owned.
 - CLIENTELE (real data, Dec 30, 2026; Lalita: always use real GHL/ads data, not guesses): Facebook spa ads Dec 2–30 = 54 leads,
   87% women; by age 18–24 2%, 25–34 6%, 35–44 19%, 45–54 22%, 55–64 33%, 65+ 17% (about 3 in 4 are 45+). Main clientele = women
   ~40–65, most 45–64. GHL has almost no ages (intake forms don't ask date of birth; only 26 contacts have one, younger, mostly
