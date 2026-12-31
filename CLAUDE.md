@@ -221,6 +221,10 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - The logo's small tagline reads "Self care is self love". It is not the slogan.
 - Logo: a dragonfly over "THE BODY TEMPLE SPA" on a peach/orange glow.
 - Footers: "© <year> The Body Temple Spa. All rights reserved."
+- Business description (Lalita, Dec 30, 2026): "We are Athens' first longevity spa. We help our communities heal, recover, and gain
+  confidence in themselves to create their dream lives through elite recovery, healing, and beauty services." Claude suggested adding
+  the "how" (root cause, not symptoms; massage + lymphatic + energy work + nervous system regulation + functional health guidance in
+  personalized plans).
 
 ## Saving information
 
