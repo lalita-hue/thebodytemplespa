@@ -1,0 +1,35 @@
+# 2026 full-year numbers rebuild (started Dec 30, 2026)
+
+Lalita (Dec 30): redo the lead tracker for every 2026 month, matched against GHL, plus ads / Google listing data,
+so the whole year's numbers are right. Start Dec 30, continue Dec 31.
+
+## What we have (checked Dec 30)
+| Month | GHL contacts created | GHL payments (count) | Sheet "New Clients" |
+|---|---|---|---|
+| Jan | 293 | 186 | 0 (tab empty) |
+| Feb | 299 | 228 | 0 |
+| Mar | 274 | 244 | 0 |
+| Apr | 275 | 250 | 0 |
+| May | 282 | 318 | 0 |
+| Jun | 295 | 283 | 0 |
+| Jul | 332 | 277 | 0 |
+| Aug | 417 | 358 | 0 |
+| Sep | 421 | 426 | 240 |
+| Oct | 428 | 396 | 153 |
+| Nov | 505 | 236 | 61 |
+| Dec | 611 | 210 | 496 (done) |
+GHL contacts include spam, team, tests and non-leads; they get filtered.
+
+## Rules
+- Past cycles are already paid: rows added for Jan–Nov are numbers only (N blank, therapist in T), like the Dec 1–5 backfill.
+  Never change existing N values on Sep–Nov rows.
+- Jan–Aug tabs use an older column layout (Payroll Data reads P/W there): check the layout before writing.
+- After inserting rows in a tab, re-sync that month's Payroll Data block (see CLAUDE.md).
+- Windsor trial only returns the last 30 days: ad spend / Google listing for Jan–Nov needs another source
+  (Windsor upgrade, Ads Manager / Google Ads exports, or QuickBooks advertising expense, categorized through Nov).
+- Show Lalita each month's plan before writing.
+
+## Order
+1. Nov → Oct → Sep (sheet already has rows: fill the gaps vs GHL).
+2. Aug → Jan (empty tabs: full build from GHL).
+3. Ad spend per month per channel, then the Marketing ROI + dashboard for the year.

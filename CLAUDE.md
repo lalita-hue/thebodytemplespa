@@ -518,6 +518,8 @@ business facts in this file.
   block (copyPaste PASTE_FORMULA), then check the Payslip count against GHL.
 - 12/30 closing written (Lalita OK, Dec 30): 2 evening visits done + tips, 4 new rows (couples booking for 12/31, a FB lead, a missed
   call). Lead rows now end at 719, summary starts 720.
+- 2026 FULL-YEAR REBUILD (Lalita, Dec 30; continue Dec 31): redo every 2026 month tab against GHL + ad/listing data. Plan and
+  first counts: `operations/year-2026-rebuild-plan.md` (Jan–Aug tabs empty; Sep–Nov far below GHL). Past months = numbers only, no payroll.
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
