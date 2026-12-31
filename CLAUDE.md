@@ -702,6 +702,12 @@ business facts in this file.
   (date paid | vendor | amount | QuickBooks category | channel | month(s) it counts for), filled from QuickBooks monthly; the dashboard
   shows cash paid vs expense for the month and puts marketing on the channel in the month it works for. Waiting on her OK.
 
+- YEARLY DASHBOARD (Lalita, Dec 31): "BTS 2026 numbers by month" https://claude.ai/artifact/B1adKPKqdrbxkb3gsTeXaf (slug
+  51101c05-2f51-4b3f-bce6-6de6e80feb40, Data type). Page source `operations/dashboard-2026/index.html`; data = 3 attached CSVs
+  (monthly, sources, services) built by `operations/dashboard-2026/agg.py` from the GHL year rebuild (`year_month_rows.py` per month)
+  + Windsor ad spend / GBP / Search Console / GA4 (`operations/year-2026/`). Spa leads exclude the acne webinar; money in = all GHL
+  successful payments incl. tips, minus refunds. Private to Lalita (revenue). To refresh: rerun the pulls + agg.py, upload new CSVs.
+
 ## Email marketing (Kit)
 
 - Kit (email marketing) is connected to Claude (Dec 21, 2026); the mcp__Kit__* tools work in new sessions.

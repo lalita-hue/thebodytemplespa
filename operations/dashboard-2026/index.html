@@ -1,0 +1,181 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.bts{font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.bts h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-xs)}
+.bts .lead{color:var(--color-fg-muted);margin:0 0 var(--cds-gap-lg);max-width:60em}
+.bts .lead b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.bts .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md);margin-bottom:var(--cds-gap-lg)}
+.bts .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);margin-bottom:var(--cds-gap-lg);position:relative}
+.bts .tile{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.bts .tile .k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bts .tile .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin:2px 0}
+.bts .tile .s{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bts h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.bts .sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-md)}
+.bts .chart{min-height:260px;position:relative}
+.bts .chart svg{display:block;width:100%}
+.bts .chart text{font-size:11px;fill:var(--cds-text-secondary)}
+.bts .chart .val{fill:var(--color-fg);font-size:10.5px}
+.bts .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.bts .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.bts .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 9px;font-size:12px;white-space:nowrap;z-index:5}
+.bts .tw{overflow-x:auto}
+.bts table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.bts th,.bts td{padding:5px 8px;border-bottom:1px solid var(--color-border-line);text-align:right;white-space:nowrap}
+.bts th:first-child,.bts td:first-child{text-align:left}
+.bts th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.bts .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--cds-gap-md)}
+.bts .mini{min-height:150px;position:relative}
+.bts .mini h3{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.bts details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.bts details li{margin:3px 0}
+</style>
+<div class="bts">
+<h1 id="title">The Body Temple Spa: 2026 by month</h1>
+<p class="lead" id="summary">Money in went from <b data-source="monthly" data-field="money_in" data-where="month=2026-01" data-draw="m01" class="dash-skeleton">—</b> in January to <b data-source="monthly" data-field="money_in" data-where="month=2026-12" data-draw="m12" class="dash-skeleton">—</b> in December, and spa leads from <b data-source="monthly" data-field="spa_leads" data-where="month=2026-01" data-draw="l01" class="dash-skeleton">—</b> to <b data-source="monthly" data-field="spa_leads" data-where="month=2026-12" data-draw="l12" class="dash-skeleton">—</b> a month. December is through Dec 30.</p>
+
+<div class="tiles" id="tiles">
+ <div class="tile" id="t-money" data-embeddable><div class="k">Money in, 2026</div><div class="v" data-source="year" data-field="money_in" data-row="0" data-draw="ym" class="dash-skeleton">—</div><div class="s">all GHL payments, tips included</div></div>
+ <div class="tile" id="t-leads" data-embeddable><div class="k">Spa leads</div><div class="v" data-source="year" data-field="spa_leads" data-row="0" data-draw="yl">—</div><div class="s">acne webinar not included</div></div>
+ <div class="tile" id="t-booked" data-embeddable><div class="k">Leads who booked or bought</div><div class="v" data-source="year" data-field="spa_booked" data-row="0" data-draw="yb">—</div><div class="s"><span data-source="year" data-field="booking_rate" data-row="0" data-draw="yr">—</span> of leads</div></div>
+ <div class="tile" id="t-visits" data-embeddable><div class="k">Visits done</div><div class="v" data-source="year" data-field="visits_done" data-row="0" data-draw="yv">—</div><div class="s">appointments that happened</div></div>
+ <div class="tile" id="t-new" data-embeddable><div class="k">New paying clients</div><div class="v" data-source="year" data-field="new_paying_clients" data-row="0" data-draw="yn">—</div><div class="s">first payment ever that month</div></div>
+ <div class="tile" id="t-ads" data-embeddable><div class="k">Spa ad spend</div><div class="v" data-source="year" data-field="spa_ad_spend" data-row="0" data-draw="ya">—</div><div class="s">Google + Facebook, webinar not included</div></div>
+</div>
+
+<div class="card" id="money" data-embeddable>
+ <h2>Money in each month</h2><p class="sub">Every successful GHL payment (card, cash, gift card sales), tips included, refunds taken out.</p>
+ <div class="chart" data-source="monthly" data-draw="moneychart"></div>
+</div>
+
+<div class="card" id="leads" data-embeddable>
+ <h2>Spa leads and how many booked</h2><p class="sub">A lead is counted once, in the month they first reached out. Booked = booked a service or bought (gift card, package).</p>
+ <div class="chart" data-source="monthly" data-draw="leadchart"></div>
+ <div class="legend"><span><i style="background:var(--cds-chart-muted)"></i>Leads</span><span><i data-draw="sw0"></i>Booked or bought</span></div>
+</div>
+
+<div class="card" id="sources" data-embeddable>
+ <h2>Where the spa leads came from</h2><p class="sub">Leads per month by channel. "Other / not known" is mostly contacts added by hand.</p>
+ <div class="chart" data-source="sources" data-draw="srcchart"></div>
+ <div class="legend" data-draw="srclegend" data-source="sources"></div>
+</div>
+
+<div class="card" id="ads" data-embeddable>
+ <h2>Ads: what we spent and what it brought</h2><p class="sub">Spend from Google Ads and Facebook (Windsor). Leads and bookings from GHL. Facebook spa ads started in December; the acne webinar ads (Oct to Dec) sell a different program.</p>
+ <div class="tw"><table data-source="ads" data-row-key="month">
+  <thead><tr><th data-field="month_name">Month</th><th data-field="google_spend">Google Ads spend</th><th data-field="google_leads">Google Ads leads</th><th data-field="google_booked">Booked</th><th data-field="google_cpl">Cost per lead</th><th data-field="google_cpb">Cost per booking</th><th data-field="fb_spend">Facebook spa spend</th><th data-field="fb_leads">Facebook spa leads</th><th data-field="fb_booked">Booked</th><th data-field="web_spend">Webinar ad spend</th><th data-field="web_leads">Webinar leads</th></tr></thead>
+  <tbody data-draw="adsbody"></tbody></table></div>
+</div>
+
+<div class="card" id="organic" data-embeddable>
+ <h2>Google listing and website (free traffic)</h2><p class="sub">Google Business Profile, Google Search Console and Google Analytics, per month.</p>
+ <div class="grid2" data-source="monthly" data-draw="minis"></div>
+</div>
+
+<div class="card" id="services" data-embeddable>
+ <h2>Spa leads by service, 2026</h2><p class="sub">The service a lead asked about, and visits done by service. "Not known" = the lead never said.</p>
+ <div class="tw"><table data-source="svc" data-row-key="service">
+  <thead><tr><th data-field="service">Service</th><th data-field="leads">Leads</th><th data-field="booked">Booked or bought</th><th data-field="rate">Booking rate</th><th data-field="visits_done">Visits done</th></tr></thead>
+  <tbody data-draw="svcbody"></tbody></table></div>
+</div>
+
+<div class="card" id="all" data-embeddable>
+ <h2>All numbers by month</h2>
+ <div class="tw"><table data-source="monthly" data-row-key="month">
+  <thead><tr><th data-field="month_name">Month</th><th data-field="money_in">Money in</th><th data-field="spa_leads">Spa leads</th><th data-field="spa_booked">Booked</th><th data-field="visits_done">Visits done</th><th data-field="new_paying_clients">New paying clients</th><th data-field="returning_paying_clients">Returning paying clients</th><th data-field="webinar_leads">Webinar leads</th><th data-field="gbp_calls">Listing calls</th><th data-field="gbp_website_clicks">Listing website clicks</th><th data-field="search_clicks">Google search clicks</th></tr></thead>
+  <tbody data-draw="allbody"></tbody></table></div>
+</div>
+
+<details id="notes"><summary>How these numbers are worked out</summary><ul>
+<li>Leads, bookings and visits come from a rebuild of the whole year from GoHighLevel (contacts, forms, calls, opportunities, calendars and payments), done Dec 31, 2026. The old January–November tabs of the tracker were incomplete, so these numbers won't match them.</li>
+<li>Spam, job applicants, the owner's test contact and bulk imports are left out. Acne webinar sign-ups are counted apart, as webinar leads.</li>
+<li>New paying clients = people whose first-ever payment in GHL came that month (GHL payments start July 2025).</li>
+<li>Ad spend: Google Ads and Facebook through Windsor.ai. Google listing, Search Console and Analytics through Windsor.ai too. December = through Dec 30.</li>
+</ul></details>
+</div>
+<script>
+const N=v=>+v||0;
+const $=d3.format('$,.0f'), $k=v=>v>=1000?'$'+d3.format('.1f')(v/1000)+'K':'$'+Math.round(v), n=d3.format(','), pct=d3.format('.0%');
+dash.calc('year',{inputs:['monthly'],title:'2026 totals',description:'Sums of the 12 months; booking rate = booked ÷ spa leads; spa ad spend = Google Ads + Facebook spa ads.',fn:(monthly)=>{
+ const s=k=>d3.sum(monthly,r=>N(r[k]));
+ return [{money_in:Math.round(s('money_in')),spa_leads:s('spa_leads'),spa_booked:s('spa_booked'),booking_rate:s('spa_leads')?s('spa_booked')/s('spa_leads'):0,visits_done:s('visits_done'),new_paying_clients:s('new_paying_clients'),spa_ad_spend:Math.round(s('google_ads_spend')+s('facebook_spa_ads_spend'))}];}});
+dash.calc('ads',{inputs:['monthly'],title:'Ads by month',description:'Cost per lead = spend ÷ leads from that ad channel; cost per booking = spend ÷ those leads who booked.',fn:(monthly)=>monthly.map(r=>({month:r.month,month_name:r.month_name,google_spend:N(r.google_ads_spend),google_leads:N(r.google_ads_leads),google_booked:N(r.google_ads_booked),google_cpl:N(r.google_ads_leads)?N(r.google_ads_spend)/N(r.google_ads_leads):null,google_cpb:N(r.google_ads_booked)?N(r.google_ads_spend)/N(r.google_ads_booked):null,fb_spend:N(r.facebook_spa_ads_spend),fb_leads:N(r.facebook_spa_leads),fb_booked:N(r.facebook_spa_booked),web_spend:N(r.facebook_webinar_ads_spend),web_leads:N(r.webinar_leads)}))});
+dash.calc('svc',{inputs:['services'],title:'Leads by service, 2026',description:'Each service summed over the 12 months; booking rate = booked ÷ leads. Acne webinar rows left out.',fn:(services)=>{
+ const g=d3.rollups(services.filter(r=>r.service!=='Acne & Skin Program'),v=>({leads:d3.sum(v,r=>N(r.leads)),booked:d3.sum(v,r=>N(r.booked)),visits_done:d3.sum(v,r=>N(r.visits_done))}),r=>r.service);
+ return g.map(([service,o])=>({service,...o,rate:o.leads?o.booked/o.leads:null})).sort((a,b)=>b.leads-a.leads);}});
+
+function txt(el,src,f){const d=dash.data(src);el.classList.toggle('dash-skeleton',d.status==='loading');el.textContent=d.status==='ok'&&d.data.length?f(d.data):'—';}
+const one=(m,k,fm)=>el=>txt(el,'monthly',rows=>{const r=rows.find(x=>x.month===m);return r?fm(N(r[k])):'—'});
+dash.draw('m01',one('2026-01','money_in',$));dash.draw('m12',one('2026-12','money_in',$));
+dash.draw('l01',one('2026-01','spa_leads',n));dash.draw('l12',one('2026-12','spa_leads',n));
+const y=(k,fm)=>el=>{const d=dash.data('year');el.classList.remove('dash-skeleton');el.textContent=d.status==='ok'&&d.data?fm(d.data[0][k]):'—';};
+dash.draw('ym',y('money_in',$));dash.draw('yl',y('spa_leads',n));dash.draw('yb',y('spa_booked',n));dash.draw('yr',y('booking_rate',pct));
+dash.draw('yv',y('visits_done',n));dash.draw('yn',y('new_paying_clients',n));dash.draw('ya',y('spa_ad_spend',$));
+dash.draw('sw0',el=>{el.style.background=dash.colors[0];});
+
+function tipper(el){let t=el.querySelector('.tip');if(!t){t=document.createElement('div');t.className='tip';t.hidden=true;el.appendChild(t);}
+ return {show(ev,lines){t.replaceChildren(...lines.map((l,i)=>{const d=document.createElement('div');d.textContent=l;if(i===0)d.style.fontWeight='600';return d;}));t.hidden=false;const b=el.getBoundingClientRect();let x=ev.clientX-b.left+12;if(x>b.width-160)x=ev.clientX-b.left-170;t.style.left=Math.max(0,x)+'px';t.style.top=(ev.clientY-b.top-10)+'px';},hide(){t.hidden=true;}};}
+function frame(el,h,ml=44){el.replaceChildren();const W=el.clientWidth||600;const svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${W} ${h}`).attr('height',h).attr('role','img');return {svg,W,h,m:{t:16,r:8,b:22,l:ml}};}
+
+dash.draw('moneychart',el=>{const d=dash.data('monthly');if(d.status!=='ok'){el.textContent=d.status==='error'?'This chart could not load.':'—';return;}
+ const rows=d.data;const {svg,W,h,m}=frame(el,260,50);svg.attr('aria-label','Bar chart of money in per month, 2026');
+ const x=d3.scaleBand(rows.map(r=>r.month_name),[m.l,W-m.r]).padding(.25),yS=d3.scaleLinear([0,d3.max(rows,r=>N(r.money_in))*1.12],[h-m.b,m.t]);
+ svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickFormat($k).tickSize(-(W-m.l-m.r))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke','var(--cds-chart-grid)')});
+ svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).tickSize(0)).call(g=>g.select('.domain').attr('stroke','var(--cds-chart-axis)'));
+ const tp=tipper(el);
+ svg.selectAll('rect.b').data(rows).join('rect').attr('class','b').attr('x',r=>x(r.month_name)).attr('width',x.bandwidth()).attr('y',r=>yS(N(r.money_in))).attr('height',r=>yS(0)-yS(N(r.money_in))).attr('rx',2).style('fill',dash.colors[0])
+  .on('pointermove',(ev,r)=>tp.show(ev,[r.month_name+' 2026','Money in '+$(N(r.money_in)),'New paying clients '+r.new_paying_clients,'Returning paying clients '+r.returning_paying_clients])).on('pointerleave',tp.hide);
+ if(x.bandwidth()>26)svg.selectAll('text.val').data(rows).join('text').attr('class','val').attr('x',r=>x(r.month_name)+x.bandwidth()/2).attr('y',r=>yS(N(r.money_in))-4).attr('text-anchor','middle').text(r=>$k(N(r.money_in)));});
+
+dash.draw('leadchart',el=>{const d=dash.data('monthly');if(d.status!=='ok'){el.textContent=d.status==='error'?'This chart could not load.':'—';return;}
+ const rows=d.data;const {svg,W,h,m}=frame(el,260,36);svg.attr('aria-label','Bar chart of spa leads and bookings per month');
+ const x=d3.scaleBand(rows.map(r=>r.month_name),[m.l,W-m.r]).padding(.2),xi=d3.scaleBand(['l','b'],[0,x.bandwidth()]).padding(.08),yS=d3.scaleLinear([0,d3.max(rows,r=>N(r.spa_leads))*1.12],[h-m.b,m.t]);
+ svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickSize(-(W-m.l-m.r))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke','var(--cds-chart-grid)')});
+ svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).tickSize(0)).call(g=>g.select('.domain').attr('stroke','var(--cds-chart-axis)'));
+ const tp=tipper(el);const gg=svg.selectAll('g.m').data(rows).join('g').attr('class','m').attr('transform',r=>`translate(${x(r.month_name)},0)`);
+ [['l','spa_leads','var(--cds-chart-muted)'],['b','spa_booked',dash.colors[0]]].forEach(([k,f,c])=>{
+  gg.append('rect').attr('x',xi(k)).attr('width',xi.bandwidth()).attr('y',r=>yS(N(r[f]))).attr('height',r=>yS(0)-yS(N(r[f]))).attr('rx',1.5).style('fill',c);
+  if(xi.bandwidth()>14)gg.append('text').attr('class','val').attr('x',xi(k)+xi.bandwidth()/2).attr('y',r=>yS(N(r[f]))-3).attr('text-anchor','middle').text(r=>r[f]);});
+ gg.append('rect').attr('width',x.bandwidth()).attr('y',m.t).attr('height',h-m.b-m.t).style('fill','transparent')
+  .on('pointermove',(ev,r)=>tp.show(ev,[r.month_name+' 2026','Spa leads '+r.spa_leads,'Booked or bought '+r.spa_booked+' ('+pct(N(r.spa_booked)/N(r.spa_leads))+')','Webinar leads '+r.webinar_leads])).on('pointerleave',tp.hide);});
+
+const SRC=['Phone','Website','Google listing','Google Ads','Facebook','Gift Card','Instagram','Other / not known'];
+const scol=i=>dash.colors[i%dash.colors.length];
+dash.draw('srclegend',el=>{el.replaceChildren(...SRC.map((s,i)=>{const sp=document.createElement('span');const ic=document.createElement('i');ic.style.background=scol(i);sp.append(ic,s);return sp;}));});
+dash.draw('srcchart',el=>{const d=dash.data('sources');if(d.status!=='ok'){el.textContent=d.status==='error'?'This chart could not load.':'—';return;}
+ const months=[...new Set(d.data.map(r=>r.month))].sort();const mn=d3.utcFormat('%b');
+ const wide=months.map(m=>{const o={month:m};SRC.forEach(s=>o[s]=0);d.data.filter(r=>r.month===m).forEach(r=>{o[SRC.includes(r.source)?r.source:'Other / not known']+=N(r.leads)});return o;});
+ const st=d3.stack().keys(SRC)(wide);const {svg,W,h,m}=frame(el,280,36);svg.attr('aria-label','Stacked bar chart of spa leads per month by channel');
+ const x=d3.scaleBand(months,[m.l,W-m.r]).padding(.22),yS=d3.scaleLinear([0,d3.max(wide,o=>d3.sum(SRC,s=>o[s]))*1.08],[h-m.b,m.t]);
+ svg.append('g').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(yS).ticks(4).tickSize(-(W-m.l-m.r))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke','var(--cds-chart-grid)')});
+ svg.append('g').attr('transform',`translate(0,${h-m.b})`).call(d3.axisBottom(x).tickSize(0).tickFormat(v=>mn(new Date(v+'-01T00:00:00Z')))).call(g=>g.select('.domain').attr('stroke','var(--cds-chart-axis)'));
+ const tp=tipper(el);
+ svg.selectAll('g.s').data(st).join('g').attr('class','s').style('fill',(s,i)=>scol(i)).selectAll('rect').data(s=>s.map(p=>Object.assign(p,{key:s.key}))).join('rect')
+  .attr('x',p=>x(p.data.month)).attr('width',x.bandwidth()).attr('y',p=>yS(p[1])).attr('height',p=>Math.max(0,yS(p[0])-yS(p[1])))
+  .on('pointermove',(ev,p)=>{const o=p.data;tp.show(ev,[mn(new Date(o.month+'-01T00:00:00Z'))+' 2026: '+d3.sum(SRC,s=>o[s])+' leads',...SRC.filter(s=>o[s]).map(s=>s+' '+o[s])]);}).on('pointerleave',tp.hide);});
+
+function cell(tr,v){const td=document.createElement('td');td.textContent=v;tr.appendChild(td);}
+dash.draw('adsbody',tb=>{const d=dash.data('ads');tb.replaceChildren();if(d.status!=='ok'||!d.data)return;
+ const f=v=>v==null?'—':$(v);
+ d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.month;[r.month_name,f(r.google_spend),r.google_leads,r.google_booked,f(r.google_cpl),f(r.google_cpb),r.fb_spend?f(r.fb_spend):'—',r.fb_spend?r.fb_leads:'—',r.fb_spend?r.fb_booked:'—',r.web_spend?f(r.web_spend):'—',r.web_leads||'—'].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
+dash.draw('svcbody',tb=>{const d=dash.data('svc');tb.replaceChildren();if(d.status!=='ok'||!d.data)return;
+ d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.service;[r.service,n(r.leads),n(r.booked),r.rate==null?'—':pct(r.rate),n(r.visits_done)].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
+dash.draw('allbody',tb=>{const d=dash.data('monthly');tb.replaceChildren();if(d.status!=='ok')return;
+ d.data.forEach(r=>{const tr=document.createElement('tr');tr.dataset.key=r.month;[r.month_name,$(N(r.money_in)),r.spa_leads,r.spa_booked,r.visits_done,r.new_paying_clients,r.returning_paying_clients,r.webinar_leads,r.gbp_calls,r.gbp_website_clicks,r.search_clicks].forEach(v=>cell(tr,v));tb.appendChild(tr);});});
+
+const MINI=[['gbp_calls','Calls from the Google listing'],['gbp_website_clicks','Website clicks from the Google listing'],['search_clicks','Clicks from Google search'],['site_organic_search','Website visits from Google search'],['site_social','Website visits from social media'],['gbp_views','Google listing views']];
+dash.draw('minis',el=>{const d=dash.data('monthly');el.replaceChildren();if(d.status!=='ok'){el.textContent=d.status==='error'?'These charts could not load.':'—';return;}
+ const rows=d.data;MINI.forEach(([k,label],i)=>{const box=document.createElement('div');box.className='mini';const h3=document.createElement('h3');h3.textContent=label;box.appendChild(h3);const c=document.createElement('div');box.appendChild(c);el.appendChild(box);});
+ [...el.querySelectorAll('.mini')].forEach((box,i)=>{const [k,label]=MINI[i];const c=box.lastChild;const W=c.clientWidth||260,h=120,m={t:14,r:22,b:18,l:8};
+  const svg=d3.select(c).append('svg').attr('viewBox',`0 0 ${W} ${h}`).attr('height',h).attr('role','img').attr('aria-label',label+' per month');
+  const x=d3.scalePoint(rows.map(r=>r.month_name),[m.l+12,W-m.r]),yS=d3.scaleLinear([0,d3.max(rows,r=>N(r[k]))*1.15],[h-m.b,m.t]);
+  svg.append('path').datum(rows).attr('fill','none').attr('stroke-width',2).style('stroke',dash.colors[0]).attr('d',d3.line(r=>x(r.month_name),r=>yS(N(r[k]))));
+  svg.selectAll('circle').data(rows).join('circle').attr('r',2.5).attr('cx',r=>x(r.month_name)).attr('cy',r=>yS(N(r[k]))).style('fill',dash.colors[0]);
+  const f=rows[0],l=rows[rows.length-1];
+  svg.append('text').attr('class','val').attr('x',x(f.month_name)).attr('y',yS(N(f[k]))-6).attr('text-anchor','middle').text(n(N(f[k])));
+  svg.append('text').attr('class','val').attr('x',x(l.month_name)).attr('y',yS(N(l[k]))-6).attr('text-anchor','middle').text(n(N(l[k])));
+  svg.append('text').attr('x',x(f.month_name)).attr('y',h-3).attr('text-anchor','middle').text('Jan');svg.append('text').attr('x',x(l.month_name)).attr('y',h-3).attr('text-anchor','middle').text('Dec');
+  const tp=tipper(box);svg.selectAll('rect.hit').data(rows).join('rect').attr('class','hit').attr('x',r=>x(r.month_name)-x.step()/2).attr('width',x.step()).attr('y',0).attr('height',h).style('fill','transparent')
+   .on('pointermove',(ev,r)=>tp.show(ev,[r.month_name+' 2026',label+': '+n(N(r[k]))])).on('pointerleave',tp.hide);});});
+</script>

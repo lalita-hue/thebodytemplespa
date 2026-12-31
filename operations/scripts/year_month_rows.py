@@ -137,6 +137,7 @@ for a in sorted(visits,key=lambda a:a["startTime"]):
     if t:
         M=t["amount"];o=OR.get(t.get("entityId") or "",{})
         tip=o.get("tip") or 0
+        if isinstance(tip,dict): tip=tip.get("amount") or tip.get("value") or 0
         if tip: S=tip;P=round(M-tip,2)
         else: P=M
         pt=t.get("paymentProviderType") or ""
