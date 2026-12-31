@@ -711,6 +711,14 @@ business facts in this file.
   from; therapists don't matter for past months. December tab is done/good, don't touch it. Appointments by channel =
   `operations/dashboard-2026/appt_channels.py` (returning clients stay under their first channel; ClassPass by title).
 
+## Google reviews per therapist (Lalita, Dec 31, 2026)
+
+- Pull reviews from Windsor (connector google_my_business, Reviews fields: review_create_time, review_reviewer, review_star_rating,
+  review_comment, review_reply_comment). Credit a review to a therapist when the review names them; otherwise match the reviewer to
+  their visit on the month tab (therapist in N, or "Done by" in T). Couples/group visits credit every therapist on the booking.
+  Reviews written by staff (Kira, Elvira) are counted apart. "Melinda/Malinda" in reviews = Malynda.
+- Dec 2026: 23 reviews (all-time 484, average 5.0).
+
 ## Email marketing (Kit)
 
 - Kit (email marketing) is connected to Claude (Dec 21, 2026); the mcp__Kit__* tools work in new sessions.
