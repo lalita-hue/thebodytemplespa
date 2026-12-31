@@ -722,6 +722,17 @@ business facts in this file.
   `operations/dashboard-2026/reviews.py` (Jan–Nov auto-matched; December credits checked by hand). Former therapists named in
   2026 reviews: Jasmine, Kaitlyn, Julia, Greg, Teira ("Lolita" = Lalita, "Anne" = Ann).
 
+## Website attribution sheet (Lalita, Dec 31, 2026)
+
+- Sheet "Attribution - thebodytemplespas.com" (ID 1BZUTMOx6sZkZ7WAwNHHYmp0HW3qXGi86aNwZIRJSrls, tab Sheet1), installed late Dec 2026
+  (first rows Dec 28). READ ONLY: view the data, never write to it (Lalita). Use it from now on to see each website lead's journey,
+  since GHL only says "Website".
+- One row per website conversion (ghl_form_submit): contact columns, Conversion Time (UTC), touch_path (JSON list of every visit:
+  s=source, m=medium, c=campaign, k=keyword, t=time), ft_* = FIRST touch, lt_* = LAST touch, ads_click_id (gclid/gbraid).
+- How to read it: c "gmb-listing" = Google Business Profile; m "cpc" with c 22788976700 = Google Ads Massage, 24160306070 = Esthetics
+  (keyword in k); facebook/paid = Facebook ads. Match to GHL/tracker rows by the contact. The first data row is a test entry: skip it.
+  Credit the lead source from the FIRST touch, and note the last touch when it differs (e.g. found us on the listing, came back via a Google ad).
+
 ## Email marketing (Kit)
 
 - Kit (email marketing) is connected to Claude (Dec 21, 2026); the mcp__Kit__* tools work in new sessions.
