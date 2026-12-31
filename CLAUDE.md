@@ -752,6 +752,10 @@ business facts in this file.
 
 - The scale lives in the Google Doc "Front Desk Commision Structures" (18EGJ4_0_pBXRxBJN5umnSznYZLtB3rjBB9I3rxzlqa4): tiers by monthly
   booking count, with higher tiers only when the show-up rate and performance-score bar in that doc are met. Couples = 2 bookings.
-- How to count a scheduler's bookings: GHL calendar events whose createdBy.userId is that team member and whose dateAdded is in the month
-  (any appointment date); leave out staff/owner bookings. Cancelled/no-show appointments are deleted from the GHL calendar, so the
+- How to count a scheduler's bookings (Lalita, Dec 31: use SERVICE bookings, not calendar events): GET
+  /calendars/services/bookings?locationId=...&startTime=<ms>&endTime=<ms> (Version 2021-04-15, epoch ms, 5-day chunks, no limit param);
+  each booking has createdBy.userId, dateAdded, status, services[] (one per service; serviceAddOns[] per service). Count bookings whose
+  createdBy.userId is that team member and dateAdded is in the month (any appointment date); leave out staff/owner bookings. Couples
+  come in as 2 bookings. Add-ons are NOT bookings: count them separately (an older June payroll workbook gives +$0.10 per add-on for
+  the scheduler tiers; the Front Desk doc itself doesn't mention add-ons, so confirm with Lalita). Cancelled/no-show appointments are deleted from the GHL calendar, so the
   show-up rate can't be measured from GHL alone (a no-show/cancel log is needed).
