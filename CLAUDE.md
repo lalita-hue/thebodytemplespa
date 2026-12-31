@@ -770,6 +770,7 @@ business facts in this file.
 
 ## Monthly Google review winner ("Review of the Month", Lalita, Dec 31, 2026)
 
+- NAME IN EMAILS (Lalita, Dec 31): call it the "raffle" ("Our December Raffle Winners"), not "Review of the Month". Kit button color = peachy clay orange #D9865E.
 - PRIZE: $170 credit = the REGULAR price of a 90 min Deep Recovery (not the first-time special), usable on any service, plus ONE free
   upgrade of their choice. No cash value, not split across visits.
 - CLAIM RULES: post on Instagram, Facebook or TikTok saying they won + sharing their experience, tag @thebodytemplespa (public post),
