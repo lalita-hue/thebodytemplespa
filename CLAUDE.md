@@ -826,6 +826,9 @@ business facts in this file.
   Attented" sequences were Black Friday copies (placeholder subject "ghsfgh"); new drafts in
   `marketing/kit-webinar-sequences.md` (not yet in Kit, awaiting approval).
 - Lalita wants a separate nurture sequence per service/problem (Dec 21, 2026), since leads come in with different problems.
+- RE-SYNC BEFORE EVERY BLAST (Lalita, Dec 31, 2026): before a Kit campaign, make sure every GHL contact with an email is in Kit with
+  its service tags (massage therapy, lymphatic drainage, esthetics, waxing, lash & brow, permanent makeup, body sculpting, treatment
+  plans). Dec 31 re-sync: 113 added + ~950 tagged (details in marketing/kit-sync-plan.md). Check no Kit automation is ON before tagging.
 - Kit API key can't use /v4/bulk/* endpoints (OAuth only); tag one by one: POST /v4/tags/{tag}/subscribers/{id}.
   Rate limit ~120 requests/min ("Retry later"): pause ~0.5 s between calls.
 

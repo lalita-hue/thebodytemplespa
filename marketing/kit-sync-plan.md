@@ -75,3 +75,15 @@ Nothing gets added to Kit and no sequence starts until Lalita approves, because 
 After the Welcome Sequence, move each not-booked lead into a sequence for the problem they came with:
 massage (stress & pain), lymphatic, esthetics (facials / waxing / lashes / PMU), body contouring,
 anxiety & depression plan. Webinar sign-ups use the two existing webinar sequences.
+
+## Re-sync Dec 31, 2026 (before the "Review of the Month" blast; Lalita OK)
+
+- GHL 9,738 contacts (7,973 with email) vs Kit 7,787 subscribers: 252 missing (130 added to GHL in December).
+- Added 113 new to Kit ("Imported from GHL – Dec 2026" + service tag, or "GHL: Untagged contact" when no service is known).
+  Left out: 45 email DND, 94 tagged spam / unsubscribed / bounced / staff, 1 test contact.
+- Service tags added to ~950 existing subscribers. Service = what they BOOKED (GHL /contacts/{id}/appointments titles) + GHL service
+  tags + form/source. New tags: "treatment plans", "lash & brow". Totals after: massage therapy ~1,055, lymphatic drainage ~312,
+  treatment plans ~248, esthetics ~129, waxing ~47, body sculpting ~37, permanent makeup ~26, lash & brow ~22.
+- Kit subscribers already unsubscribed/bounced/complained (~950) were left as they are.
+- Caution: most "treatment plans" tags come from the anxiety form, which also sits on the couples/Swedish/services pages.
+- No Kit automations were ON (checked first), so tagging sent nothing. Scripts: scratchpad kit/ (plan.py, run_import.py).
