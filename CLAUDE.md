@@ -759,3 +759,5 @@ business facts in this file.
   come in as 2 bookings. Add-ons are NOT bookings: count them separately (an older June payroll workbook gives +$0.10 per add-on for
   the scheduler tiers; the Front Desk doc itself doesn't mention add-ons, so confirm with Lalita). Cancelled/no-show appointments are deleted from the GHL calendar, so the
   show-up rate can't be measured from GHL alone (a no-show/cancel log is needed).
+  RULE (Lalita, Dec 31): commission is calculated ONLY on the bookings still in GHL; cancelled and missed (no-show) bookings are
+  deleted from GHL and don't count.
