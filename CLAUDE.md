@@ -62,6 +62,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   changes. Build script for the offline copies: scratchpad only (embeds d3 + the data into the page).
   Website attribution sheet's Drive home (Lalita, Dec 31): The Body Temple > Marketing & Advertinsing (1cD-2YJJkUVwaLoWDSoT54kqTK8udosW3);
   Lalita moves it or adds a shortcut herself (the connector can't move it).
+  She calls it the "Universal Tracking Sheet" (The Body Temple Spa). Email with its link SENT to lalita@thebodytemplespas.com Dec 31.
 
 ## Team roles (Dec 21, 2026)
 
