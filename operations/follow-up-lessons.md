@@ -49,3 +49,6 @@ Georgina can ask Claude: **"Read [Name]'s conversation and tell me what to send.
 ### 5. A long gap after a question loses the lead
 - Several leads asked a direct question (price + next time, "Do you take CareCredit?") and got one follow-up weeks later.
 - **Do instead:** answer the question the same day and follow the cycle from there.
+
+- **Don't repeat the same script phrase twice in one conversation** (Lalita, Dec 30, 2026). If "Just so I can help best…" was already
+  used (e.g. in the price answer), switch to "May I ask…" or "So I know how to support you…" in the next reply.
