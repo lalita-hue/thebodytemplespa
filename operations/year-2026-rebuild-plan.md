@@ -51,3 +51,7 @@ DECISION (Lalita, Dec 30): use the NEW December layout for Jan–Nov. Steps: dup
 K→L why not, L→M collected, P→N therapist, Q→O service done, R/J→P cost, S→Q, T→R, U→S tip, V/I→T notes, U offer new),
 then re-point that month's Payroll Data block to the new columns (N therapist, E status, D date, C name, O/G service, P/M cost, Q, R, S).
 Keep the old tabs as hidden backups until Lalita checks the new ones.
+- Lalita (Dec 30): GHL appointments with no therapist were most likely Julia or Elvira (massage) and Mabry (esthetics).
+  For the past months the therapist matters less than the client, the lead and the channel.
+- Past payroll stays as paid: Payroll Data keeps reading the OLD month tabs (kept hidden as backups), so past payslips don't change.
+  The new tabs are for numbers only.
