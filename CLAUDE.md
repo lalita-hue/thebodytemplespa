@@ -478,6 +478,9 @@ business facts in this file.
   A free lash lift (12/19, done by Lalita) was added as a payroll-only row at $0 (Lalita: it was free).
   DEC 1–5 (Lalita, Dec 30, changed her mind): DO add the Dec 1–5 business to the December tab so the month's numbers are right,
   but NOT for payroll (that cycle was already paid): leave N blank and put the therapist in T.
+- DECEMBER NUMBERS REFRESHED (Lalita asked, Dec 30): Marketing ROI spend now through 12/30 from Windsor (B3, D6–D13, raw table
+  rows 25–36; impressions/clicks there are still through 12/27). Repeat Clients tab rewritten for Dec 1–30 (119 clients, 43 repeat;
+  interviews dropped, Sharon + Julina kept by hand, 12/31 bookings left out). Dashboard reads everything live.
 - UNPAID BUT DONE (Lalita, Dec 30): if the service was done and the client never paid, leave M blank but keep the therapist in N
   with the price in P: the therapist still gets paid (e.g. a 12/28 brow wax with Kira).
 - GHL vs SHEET CHECK Dec 30 (after the Dec 1–5 backfill): Dec 1–30 all match (only interviews/meetings, guests booked under another
