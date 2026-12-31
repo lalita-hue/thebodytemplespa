@@ -64,6 +64,15 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   Lalita moves it or adds a shortcut herself (the connector can't move it).
   She calls it the "Universal Tracking Sheet" (The Body Temple Spa). Email with its link SENT to lalita@thebodytemplespas.com Dec 31.
 
+## Plan from Dec 31, 2026 (Lalita, end of year)
+
+1. Daily tracker / payroll for 12/31 (last day of the year).
+2. Check the year's numbers and finish the 2026 dashboard.
+3. Georgina's daily prompts + process so she can do the daily tracker / payroll herself (she'd do the DAY BEFORE).
+4. Vision plan + goals for the coming years from all our data. Lalita thinks the constraint is RETENTION and LTV: ideas to raise both.
+5. Most growth so far looks ORGANIC (Google listing / website) plus Google Ads: check more, then focus on growing that channel.
+6. LATER (just to discuss): grow the spa as a brand; her bigger dream is wellness real estate (one of the biggest wellness industries).
+
 ## Team roles (Dec 21, 2026)
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
