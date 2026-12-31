@@ -73,6 +73,14 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 5. Most growth so far looks ORGANIC (Google listing / website) plus Google Ads: check more, then focus on growing that channel.
 6. LATER (just to discuss): grow the spa as a brand; her bigger dream is wellness real estate (one of the biggest wellness industries).
 
+## Reminders from Lalita (Dec 31, 2026, evening)
+
+- PAYSLIP EXTRA: Marty helped with the spa laundry. Add a laundry payment to his payslip for the next pay cycle
+  (amount in Lalita's Dec 31 message; scratchpad note). The Payslip has no field for extras yet: add an "Other pay
+  (reimbursements / extras)" line per therapist + cycle, shown on the payslip summary and the All Therapists table.
+- NEXT TASK after the 12/31 tracker: the monthly Google review RAFFLE (pick the winners from December's Google reviews),
+  then a Kit blast email sharing the winners. Lalita will share which campaign it is. Show the draft, send only on "send email".
+
 ## Team roles (Dec 21, 2026)
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
