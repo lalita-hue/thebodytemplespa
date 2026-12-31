@@ -478,6 +478,12 @@ business facts in this file.
   A free lash lift (12/19, done by Lalita) was added as a payroll-only row at $0 (Lalita: it was free).
   DEC 1–5 (Lalita, Dec 30, changed her mind): DO add the Dec 1–5 business to the December tab so the month's numbers are right,
   but NOT for payroll (that cycle was already paid): leave N blank and put the therapist in T.
+- DEC 1–5 BACKFILL WRITTEN (Lalita OK, Dec 31): 49 rows inserted (lead rows now end at 715, summary starts 716): 29 done-visit rows
+  (N blank, "Done by <therapist> (Nov 22–Dec 5 cycle, already paid; numbers only, not payroll)" in T; A filled only for people who
+  first came in Dec 1–5) + 20 lead rows (12 forms not booked, 8 missed calls). Answers (Lalita, Dec 31): $0 "100 min" bookings for
+  job candidates are interviews, not visits; a Swedish membership visit counts $140; a ClassPass booking counts at the price of the
+  service it was booked as (calendar service name), e.g. 90 min Deep Recovery CP = $117 even if the order product says First-Time
+  Special $99; overpayments on these visits were tips. When a client's payments cover 2 visits, total paid − both service prices = tip.
 - QuickBooks (checked Dec 28): books are categorized through November 2026; December has no posted activity yet.
 - Dec 6–19 payslips: all 5 sent Dec 25 (Mabry 6 AM ET via schedule; Malynda, Marty, Elvira, Adam later that day).
 - Kira (Kira Thomas in GHL) is a new esthetician (lashes, waxing); her rate is on the Staff tab (Lalita, Dec 23, 2026).
