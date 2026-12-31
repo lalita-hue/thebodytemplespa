@@ -763,3 +763,4 @@ business facts in this file.
   deleted from GHL and don't count.
   PERFORMANCE SCORE METHOD (Lalita, Dec 31): she rates each item of the doc's 5 categories 0-4 (never → always, halves OK);
   category score = average ÷ 4 × the category's points; total out of 100 (85+ needed). December scoring done with Lalita (Dec 31).
+  Monthly feedback reports for the front desk are written as Claude Docs (first one Dec 31, 2026).
