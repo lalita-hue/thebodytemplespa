@@ -784,6 +784,10 @@ business facts in this file.
 - RUNNER-UP (Lalita, Dec 31): a free upgrade on the next visit + a personal text inviting them back (December: the group booker
   who paid for 3 people). Winner message also apologizes for anything that went wrong (December winner: a last-minute reschedule +
   door screen trouble cost the 5th star).
+- EMAIL WORDING (Lalita, Dec 31): don't say "root cause" in client emails; say "we look beyond the symptoms to what your body truly
+  needs". Mission line: "to help you heal, recover and feel confident in yourself, so you can impact the world around you in the best
+  way possible." Community line: "helps us help our community toward healing, longevity and beauty."
+  Dec 31: Kit draft broadcast 27970946 (Happy New Year + December winners), all subscribers, to send Jan 1 6 AM ET (Lalita schedules in Kit).
 - Then a Kit blast announcing the winner (Lalita names the campaign; show the draft, send only on "send email").
 
 ## Website attribution sheet (Lalita, Dec 31, 2026)
