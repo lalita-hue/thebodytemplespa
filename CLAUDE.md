@@ -154,7 +154,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   packed, or that you feel like you shouldn't take time for yourself right now?" → "In your experience, when you have made time to take
   care of yourself, do you feel like it helps you show up better in everything else?" (tone: slow, concerned, not salesy).
   SOFTER 1st line (Lalita, Dec 30): "...is it more that your schedule is just packed, or that it feels like there's no time to take
-  care of yourself right now?" (replaces "you feel like you shouldn't take time for yourself"; Call Guide not updated yet).
+  care of yourself right now?" (replaces "you feel like you shouldn't take time for yourself"; Call Guide, Objections tab, team guide and GHL single file updated Dec 30; single file NOT re-sent to Georgina yet).
   "Why a card on file?" (Lalita, Dec 22): "We're a professional spa, and we just want to make sure your time and your therapist's time are reserved, as we can get booked pretty easily. And if a client doesn't show up, the therapist is waiting for them, and someone else could be missing out on caring for themselves."
   "I'll do it later" is NOT its own objection: it sits INSIDE "Why a card on file?" as the follow-up when they say they'll add the card later
   (Lalita, Dec 22; wording kept).
