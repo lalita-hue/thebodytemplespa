@@ -37,3 +37,11 @@ GHL contacts include spam, team, tests and non-leads; they get filtered.
 ## Decisions (Lalita, Dec 30)
 - Jan–Aug: FULL rows (one row per lead and per visit, like December).
 - Ad spend: Lalita will UPGRADE Windsor, so spend/clicks/leads per campaign + Google listing calls/clicks come from Windsor for the whole year.
+
+## Layout finding (Dec 30)
+Jan–Nov tabs use the OLD 23-column layout (A Date, B Client Type, C Source, D Service, E Category, F Responded, G Conversation,
+H Booked, I Service Booked, J $ Value, K Why not, L Amount Collected, M Client Name, N Booked By, O Appt Date, P Therapist,
+Q Service Done, R Cost, S Add-on, T Add-on $, U Tip, V Payroll Notes, W Status), header row 39, data from row 40.
+December uses the NEW 21-column layout (A–U). Question for Lalita (Dec 31): rebuild Jan–Nov in the new December layout
+(duplicate the December tab structure per month, move Sep–Nov rows over, re-point Payroll Data), or keep the old layout.
+Recommended: new layout, so every month reads the same in the dashboard.
