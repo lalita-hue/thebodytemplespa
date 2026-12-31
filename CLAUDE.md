@@ -761,3 +761,5 @@ business facts in this file.
   show-up rate can't be measured from GHL alone (a no-show/cancel log is needed).
   RULE (Lalita, Dec 31): commission is calculated ONLY on the bookings still in GHL; cancelled and missed (no-show) bookings are
   deleted from GHL and don't count.
+  PERFORMANCE SCORE METHOD (Lalita, Dec 31): she rates each item of the doc's 5 categories 0-4 (never → always, halves OK);
+  category score = average ÷ 4 × the category's points; total out of 100 (85+ needed). December scoring done with Lalita (Dec 31).
