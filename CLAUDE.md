@@ -764,6 +764,9 @@ business facts in this file.
   PERFORMANCE SCORE METHOD (Lalita, Dec 31): she rates each item of the doc's 5 categories 0-4 (never → always, halves OK);
   category score = average ÷ 4 × the category's points; total out of 100 (85+ needed). December scoring done with Lalita (Dec 31).
   Monthly feedback reports for the front desk are written as Claude Docs (first one Dec 31, 2026).
+  SELF-EVALUATION (Lalita, Dec 31): the front desk sends a monthly self-evaluation (0-4 on every item + 2-3 things to improve) the
+  day before the last day of the month (30th in 31-day months, 29th in 30-day months, 27th in a 28-day February). Operations also
+  covers coordinating with the therapists. Commission PDF (new rules from Jan 2027) built Dec 31.
   HIGH-TICKET COMMISSION (Lalita, Dec 31, DRAFT, to add to the Front Desk doc): body sculpting and permanent makeup bookings of
   $315+ earn $10; over $700 $20; over $1,000 $35; over $1,500 a flat amount (Lalita: "like $50", instead of 10%). These don't count
   toward the per-booking tiers; same quality rule (85 score + 80% show-up). Missing the rule = $1.50 per high-ticket appointment
