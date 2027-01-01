@@ -21,6 +21,7 @@ Georgina makes sure the spa is ready for what the day demands:
 ROOMS (Lalita, Jan 1):
 - Room 1 = the COUPLES room (massage; fits 2).
 - Room 2 = an individual room, and the ONLY room for esthetics (facials, lashes, brows, waxing, PMU).
+- Body sculpting and vaginal steaming: EITHER room (1 or 2).
 - The Office = emergency only: used for an appointment only when it can't fit at another time in Room 1 or 2
   (Lalita works there at the computer). Using it = tell Lalita.
 So the check flags: 2 esthetics services at the same time (only Room 2), a couples booking not in Room 1, more than
@@ -28,6 +29,5 @@ So the check flags: 2 esthetics services at the same time (only Room 2), a coupl
 
 OPEN (asked Lalita Jan 1):
 - Therapists' schedule: Lalita will send it (there is also a link to it somewhere); waiting on it.
-- Rooms: where body sculpting and the vaginal steaming box go.
 - What Georgina fixes herself vs brings to Lalita when something doesn't fit.
 - How "confirmed" shows (client replied to the reminder? GHL status?) and what to do when a client hasn't confirmed or has no card.
