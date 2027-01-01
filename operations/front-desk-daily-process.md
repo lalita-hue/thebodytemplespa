@@ -40,7 +40,10 @@ NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built):
   - Text B2 (team guide, Stage 3): "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at
     [time], and it looks like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
   - NOT the Call Guide "Confirm" step: that one is only for confirming a NEW booking on the phone (Lalita, Jan 1).
-    For a link already sent but not paid, the call follows the B2 wording (what to say on that call: OPEN).
+    For a link already sent but not paid, the CALL uses the B2 wording (approved, Lalita, Jan 1):
+    "Hi [Name], this is just [your name] from The Body Temple. We sent you the link for your reservation on [day] at [time],
+    and it looks like it hasn't gone through yet. Do you need any help with it, or do you still want to secure your time for
+    [problem]?" No answer → send the B2 text. Deadline: 8 PM the night before.
   - Past practice (Dec 24): a client who never confirmed was cancelled/erased from the calendar.
 - CUTOFF (Lalita, Jan 1): not confirmed (paid / deposit) by 8 PM the DAY BEFORE the appointment = CANCELLED (spot freed).
   So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
