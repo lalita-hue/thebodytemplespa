@@ -113,6 +113,7 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   vaginal steaming, body contouring, functional (longevity) coaching / functional appointments, and ancestral healing.
   FUNCTIONAL LONGEVITY COACHING = any room (1, 2 or 3). ANCESTRAL HEALING = Room 1 or Room 3; Room 2 unclear (she said
   "we can use room 2... but we could use the office and room 1"; asked whether Room 2 is yes or no).
+- NEVER ASK CLIENTS WHO AREN'T TOGETHER TO SHARE the couples room (Lalita, Jan 1): if two clients at the same time aren't together, one goes to another room (Room 3 if needed).
 - THE OFFICE = ROOM 3 (Lalita, Jan 1): call it Room 3 in notes and emails (still emergency only, ask Lalita first).
 - CORRECTED ROOMS (Lalita, Jan 1, replaces the lines below): ROOM 1 = massages (couples or individual), body sculpting,
   vaginal steaming. ROOM 2 = the esthetics room: ALL waxing, facials, lashes, permanent makeup.
