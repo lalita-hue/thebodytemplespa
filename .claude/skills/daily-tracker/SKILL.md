@@ -1,6 +1,6 @@
 ---
 name: daily-tracker
-description: Daily lead & payroll tracker update for The Body Temple Spa. Pulls one day's leads, bookings, payments, tips and missed calls from GHL, proposes rows for the month tab of the payroll tracker sheet, and writes them only after Lalita approves. Use when Lalita says "daily tracker", "lead tracker", "update the tracker", or types /daily-tracker [YYYY-MM-DD].
+description: Daily lead & payroll tracker update for The Body Temple Spa. Pulls one day's leads, bookings, payments, tips and missed calls from GHL, proposes rows for the month tab of the payroll tracker sheet, and writes them only after Lalita or Georgina approves. Use when Lalita or Georgina says "daily tracker", "lead tracker", "update the tracker", "do yesterday's tracker", or types /daily-tracker [YYYY-MM-DD | yesterday].
 ---
 
 # Daily tracker
@@ -9,7 +9,11 @@ The sheet, its tabs and every tracker rule are in CLAUDE.md under "Google Sheets
 anything below.
 
 ## Steps
-1. Date = the argument, else today (Eastern). Run `python3 operations/scripts/daily_tracker.py <date>` and save the output in
+0. WHO IS RUNNING IT: Georgina runs it every morning for the DAY BEFORE (Lalita, Jan 1, 2027). Georgina may approve the
+   WHOLE plan herself (Lalita, Jan 1: "Everything"). Lalita can still run it too. Write the plan in plain words, short lines,
+   full client names; no sheet jargon beyond the column letter + what it means (e.g. "N (therapist)").
+1. Date = the argument ("yesterday" = the day before, Eastern); with no argument: yesterday when run before 6 PM ET,
+   else today (Eastern). Run `python3 operations/scripts/daily_tracker.py <date>` and save the output in
    the scratchpad. It lists new contacts, opportunities created, appointments that day or booked that day, payments (with tips)
    and inbound conversations.
 2. Read the month tab (col C names, col D dates) to find the last used row and the rows that already exist for these people
@@ -20,8 +24,13 @@ anything below.
    - **New rows:** bookings and payments (gift cards, ClassPass), then leads not booked (webinar, Facebook lead forms,
      Google Ads forms, website and treatment-plan forms, texts, calls), then payroll-only rows (col A blank: package or
      membership visits, a 2nd service or 2nd guest of a booking, the owner's own massages).
-   - **Questions:** manual payments with no item, overpayments, missing therapist or price.
-4. Show Lalita the plan and wait for her OK before writing. Then write with Google Sheets update_values and tell her the rows.
+   - **Questions:** manual payments with no item, overpayments, missing therapist or price. Say which ones only Lalita can answer.
+4. Show the plan and wait for "yes" before writing (from Lalita or Georgina). Then write with Google Sheets update_values,
+   re-sync Payroll Data if rows were inserted, and list the rows written.
+4b. QUESTIONS FOR LALITA (when Georgina runs it): write everything else, leave the unclear cells blank with T starting
+   "WAITING ON LALITA: <question>", then draft ONE short email from the spa Gmail to lalita@thebodytemplespas.com, subject
+   "Tracker questions for <date>", one line per question (client name, what happened, what we need to know). Show it to
+   Georgina; she says "send". No email when there are no questions. When Lalita answers, fill the cells and clear the note.
 5. Save any new rule she gives to CLAUDE.md, commit and push.
 
 ## Key rules (summary)
@@ -30,8 +39,8 @@ anything below.
 - ABSOLUTE RULE (Lalita, Dec 25, 2026; never change it): a booking that isn't done yet NEVER gets a therapist in N, even with a
   deposit or full prepayment. Fill D, K, M, O, P and note "Booked with <therapist>" in T. On the appointment day, once the visit
   is done (GHL shows it showed/paid), put the therapist in N; that is the only way it reaches payroll. Cancelled / no-show: N stays blank.
-- LATE SALES: the scheduled run is at 8 PM ET, so payments/leads after 8 PM are missed. Every run ALSO pulls the previous day
-  (`daily_tracker.py <yesterday>`) and adds anything from after 8 PM that isn't on the sheet yet (gift cards especially; 4 were missed in Dec).
+- LATE SALES: a morning run for yesterday already sees the whole day. Only a same-day evening run misses what comes in later:
+  then the next run also pulls that day again and adds anything not on the sheet yet (gift cards especially; 4 were missed in Dec).
 - Every daily run: check rows whose D = that day and N is blank, and propose filling N for the visits that were done.
   "Done" = the appointment is still on the GHL calendar as confirmed (or showed) after its time: the team DELETES no-shows and
   cancellations from the calendar (Lalita, Dec 25). Booked on the sheet but gone from the calendar = ask Lalita (likely cancelled/no-show).

@@ -2,6 +2,7 @@
 
 Georgina works in a Claude session on the spa account (same GHL and tracker access). Claude prepares everything;
 Georgina calls, sends the texts from GHL herself, and confirms before Claude changes anything.
+She also runs the daily lead & payroll tracker for the day before, every morning, and approves it herself (Lalita, Jan 1, 2027).
 
 Scripts and objections: the BTS team guide (Call Guide + Scripts by service).
 Before EVERY follow-up, read the whole conversation (see the Follow-up lessons doc): answer what they last asked, about the service they want.
@@ -9,7 +10,44 @@ Texts go out 9 AM – 8 PM, max 1 text a day per person.
 
 ---
 
-## 1. Start of the day (about 9 AM)
+## 0. First thing: the tracker for YESTERDAY (about 9 AM, ~15 minutes)
+
+From January 2027 Georgina does the daily lead & payroll tracker herself, for the day before, and approves it herself.
+
+Type:
+
+> **/daily-tracker yesterday**
+
+(For another day: **/daily-tracker 2027-01-05**. On Monday, do Saturday and Sunday one at a time.)
+
+Claude pulls yesterday from GHL (new leads, calls, texts, forms, bookings, payments, tips, visits) and shows a plan in 3 parts:
+
+1. **Updates to rows already on the sheet**: visits that were done (therapist goes in N), money paid at the visit, tips, cancellations.
+2. **New rows**: every new lead (booked or not, with where they came from), gift cards, packages, payroll-only visits.
+3. **Questions**: anything Claude isn't sure about.
+
+Then:
+
+| Step | What to do |
+|---|---|
+| Check the plan | Open GHL next to it. Look at each visit: did it happen (still on the calendar as confirmed), right therapist, right price? |
+| Something looks wrong | Tell Claude: **"[Name] was with [therapist], not [therapist]"** or **"[Name] cancelled"** |
+| You know the answer to a question | Answer it: **"The extra $20 from [Name] is a tip"** |
+| Only Lalita knows (money you're not sure about, refunds, packages, prices not on the Price List) | Say **"ask Lalita"**. Claude leaves those cells empty with "WAITING ON LALITA" and drafts one email to her. |
+| Everything is right | Say **"yes, write it"**. Claude writes the rows and tells you which ones. |
+| The email to Lalita | Read it, then say **"send"**. |
+
+Rules Claude follows for you (so you don't have to remember them):
+- A therapist is paid only for a visit that was DONE. Future bookings never get a therapist in N, even if they paid.
+- No-shows and cancellations are deleted from the GHL calendar: a past visit still on the calendar as confirmed = done.
+- Money over the price is NOT a tip until someone confirms it. Check the invoice title and lines in GHL first.
+- Packages bought through ThriveCart (Stripe) don't show in GHL. If you see a card in "New Package Purchase", tell Claude the package.
+
+Once Lalita answers: **"Lalita says [answer] for [Name]."** Claude fills it in.
+
+---
+
+## 1. Start of the day (about 9:15 AM, after the tracker)
 
 Type:
 
