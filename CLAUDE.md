@@ -134,9 +134,12 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   (Lalita approved this email; Georgina says "send"). The 8 PM evening tracker run gets turned OFF once Georgina starts (Lalita, Jan 1).
   Georgina comes in ~7 AM: tracker FIRST (7-9 AM, before texting opens at 9), then /leads-today at 9 (Jan 1).
   CHECKING GEORGINA (Lalita, Jan 1): NO daily report; a WEEKLY report for Lalita instead (the week's tracker re-checked against GHL,
-  what Georgina changed or answered). Lalita won't edit the tracker herself anymore. Plan (proposed, start day not set yet): a scheduled
-  task each morning ~6:45 AM ET opens a fresh session that prepares yesterday's plan for Georgina; she approves it at 7. The 8 PM
-  "Daily lead tracker" task (trig_01MywgYqQzgN46jHqTKTCRXm) gets turned off then.
+  what Georgina changed or answered). Lalita won't edit the tracker herself anymore. Georgina works MON-SAT; on Mondays she does
+  Saturday + Sunday, then the WEEKLY REPORT right after (email to Lalita, Sun-Sat week; Lalita OK, Jan 1: no fixed time).
+  SET UP Jan 1: scheduled task "Georgina's morning tracker" (trig_01NFeQKoBfqKAb9KnoixeA81), Mon-Sat 6:45 AM ET, fresh session each
+  run, starts Mon Jan 4 (Jan 2 run = no-op). It needs Google Sheets + Gmail connectors and the thebodytemplespa repo added on its
+  page (claude.ai/code/routines/trig_01NFeQKoBfqKAb9KnoixeA81); the prompt checks out branch claude/tender-brahmagupta-znvc4c.
+  The 8 PM "Daily lead tracker" task (trig_01MywgYqQzgN46jHqTKTCRXm): last run Jan 1 night, reminder set to turn it off.
   Payslip emails still go through Lalita. Steps for her: section 0 of operations/georgina-daily-workflow.md.
   GEORGINA MAY APPROVE (Lalita, Dec 24, 2026): in her sessions, Georgina can approve GHL card moves, tags, and column L
   (why not booked) writes herself. Everything else (other tracker columns, payroll, emails, Kit, prices) still needs Lalita.
