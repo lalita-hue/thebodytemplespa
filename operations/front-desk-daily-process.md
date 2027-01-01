@@ -37,15 +37,13 @@ Rules:
 - Fitting a new booking: check EVERY booking that overlaps its whole length (start to end), and every booking that
   starts during it. It fits only if nobody ends up in Room 3. Waxes show no room in GHL but always take Room 2.
 Steps:
-1. Claude pulls today's and tomorrow's appointments from GHL (each therapist's calendar: the services list can miss
-   bookings; on Jan 2 it missed 3) and makes the room plan: time · client · therapist · room.
+1. Claude pulls today's and tomorrow's appointments from GHL and makes the room plan: time · client · therapist · room.
 2. Claude flags clashes: no 15 minutes between clients, more bookings than rooms, two clients at once who may not be
    together, a therapist booked twice at once, bookings landing on Lalita by default.
 3. Georgina fixes them herself (move a time, change room or therapist, call the client). She asks Lalita only about
    Lalita's own schedule and before using Room 3.
 4. Every appointment gets its room as a NOTE in GHL ("ROOM 1", "ROOM 2", or "ROOM 1 if ..., else ROOM 3").
-   Claude can add them (POST /calendars/appointments/{eventId}/notes, Version 2021-04-15); Georgina checks them.
-   When a booking moves, update its note.
+   Claude can add them; Georgina checks them. When a booking moves, update its note.
 Example: Sat Jan 2, 2027 (worked with Lalita, Jan 1): 12 appointments got room notes; 4 fixes sent to Georgina
 (a wax moved for the 15-minute gap, two 3:00 clients not known to be together, a 3:30 booking moved to 4:15 with
 Adam, the 90 min First-Time service putting online bookings on Lalita).
