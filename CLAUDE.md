@@ -98,7 +98,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - DONE Dec 31: Kit raffle/New Year email SCHEDULED by Lalita for Jan 1, 6 AM ET (broadcast 27970946, letter version, all subscribers).
   GHL to Kit re-sync done (113 added, 1,288 tags, 0 errors).
 - NEXT, in order:
-  1. Text Beth (winner) and Renna (runner-up) about their prize (drafts from Dec 31: Beth's includes the apology for the reschedule +
+  1. DONE Jan 1: prize texts SENT + delivered (Lalita OK) and a GHL note on each contact (prize, deadlines: winner posts by Jan 15 +
+     books by Mar 2; runner-up upgrade by Jan 31). Watch for their replies / the screenshot. Was: Text Beth (winner) and Renna (runner-up) about their prize (drafts from Dec 31: Beth's includes the apology for the reschedule +
      door screen, the claim rules, and the Jan 17 visit; Renna's offers the free upgrade). Show Lalita first; she sends or approves.
   2. Check the email's results in Kit (opens, clicks, unsubscribes).
   3. Jan 1 daily tracker (spa closed? check GHL) + 12/31 late sales after 8 PM.
