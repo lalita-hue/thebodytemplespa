@@ -85,3 +85,11 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
     options that fit you best… [price question per service, e.g. facials: are you wanting clearer skin, more glow, or rejuvenation?]"
   - Day 2 (her approved Day 2 wording): "Hi [Name], just making sure that we are able to help best. Are you still looking for
     [service] to help with [problem]?"
+  HORMOZI-STYLE VERSION (Claude's proposal, Jan 1; waiting on Lalita):
+  - Day 1 = make it EASY to answer (one word, pick one): "Hi [Name]! It's just [your name] from The Body Temple Spa 😊 I didn't
+    want to leave you without your prices! Just so I send you the right ones… is it more clearer skin, more glow, or
+    rejuvenation you're wanting? Even one word is perfect 💛"
+  - Day 2 = don't assume + make the decision for them + yes/no: "Hi [Name], it's [your name] again from The Body Temple 💛 I don't
+    want to assume anything… If it helps, most people who aren't sure start with our Reveal Custom Facial: we look at your skin
+    first and tailor it to exactly what it needs. Would it be helpful if I send you the price for that one?"
+  - No reply after day 2 → No Reply – 1 Week Follow Up.
