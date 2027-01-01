@@ -19,7 +19,8 @@ Georgina makes sure the spa is ready for what the day demands:
   GHL payments/invoices for each booking; no payment = not confirmed.
   EXCEPTION (Lalita, Jan 1): visits that use a PREPAID PACKAGE or a MEMBERSHIP are already paid = confirmed (no deposit needed).
   REPEAT CLIENTS REBOOKING (Lalita, Jan 1): no 30% deposit asked. Georgina confirms them herself; wording (Lalita's):
-  "Oh, okay, no problem! We'll see you on [day]. I'll go ahead and confirm you, if that's okay for you." (Check with Lalita:
+  "Oh, okay, no problem! I'll confirm you for [day], and we'll see you
+  [day] at [time]." (Check with Lalita:
   repeat clients then don't fall under the 8 PM cancel rule.)
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
