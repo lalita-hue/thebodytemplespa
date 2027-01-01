@@ -16,10 +16,10 @@ Georgina makes sure the spa is ready for what the day demands:
   service in the room / with the equipment it needs.
 - **Clients confirmed** for TODAY and TOMORROW's appointments.
 - **Card on file** for every client booked today and tomorrow.
-- Times that look wrong (e.g. 11 PM instead of 11 AM), intake forms sent.
+- Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
 OPEN (asked Lalita Jan 1):
-- Where therapists' schedules live (GHL availability only, or also elsewhere).
+- Therapists' schedule: Lalita will send it (there is also a link to it somewhere); waiting on it.
 - Rooms: GHL has Room 1, Room 2 (+ Vaginal Steaming Box). All rooms? Which services need which room (couples, facials,
   lashes, body sculpting)?
 - What Georgina fixes herself vs brings to Lalita when something doesn't fit.
