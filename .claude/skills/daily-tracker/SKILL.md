@@ -32,6 +32,9 @@ anything below.
    4. New LEADS not booked, with their source and service wanted.
    5. Other money: gift cards, packages, memberships, ClassPass.
    6. Questions (say which are for Lalita).
+   MISMATCHES = ASK GEORGINA FIRST (Lalita, Jan 1): anything that doesn't match (GHL calendar vs sheet, therapist, price vs Price
+   List, payment vs service, a name that differs, a booking with no payment, money with no booking) goes to Georgina as a short
+   clarifying question before writing. Only what she can't answer goes to Lalita (the "WAITING ON LALITA" email).
 4. Show the plan and wait for "yes" before writing (from Lalita or Georgina). Then write with Google Sheets update_values,
    re-sync Payroll Data if rows were inserted, and list the rows written.
 4b. QUESTIONS FOR LALITA (when Georgina runs it): write everything else, leave the unclear cells blank with T starting

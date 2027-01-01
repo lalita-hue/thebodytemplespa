@@ -29,7 +29,7 @@ Claude pulls yesterday from GHL (new leads, calls, texts, forms, bookings, payme
 3. **New bookings** made yesterday, with where each client came from (their source).
 4. **New leads not booked**, with their source and the service they wanted.
 5. **Other money**: gift cards, packages, memberships, ClassPass.
-6. **Questions**: anything Claude isn't sure about (and which ones are for Lalita).
+6. **Questions**: anything that doesn't match (GHL vs the sheet, therapist, price, payment). Claude asks YOU first; only what you can't answer goes to Lalita.
 
 Then:
 
