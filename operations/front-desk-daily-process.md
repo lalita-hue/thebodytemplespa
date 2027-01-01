@@ -105,6 +105,7 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   ADDED to the team guide Stage 3 as Q1 (day 1) + Q2 (day 2) + the same-day call line, for every service (Jan 1).
 
 ### Room plan example, Sat Jan 2, 2027 (worked with Lalita, Jan 1)
+- THE OFFICE = ROOM 3 (Lalita, Jan 1): call it Room 3 in notes and emails (still emergency only, ask Lalita first).
 - CORRECTED ROOMS (Lalita, Jan 1, replaces the lines below): ROOM 1 = massages (couples or individual), body sculpting,
   vaginal steaming. ROOM 2 = the esthetics room: ALL waxing, facials, lashes, permanent makeup.
 - (old, replaced) WAXING = ROOM 1 ONLY (Lalita, Jan 1): all waxing goes in Room 1, the only room with the wax machines. (Asked whether facials/lashes
