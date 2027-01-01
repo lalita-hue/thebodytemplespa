@@ -105,7 +105,8 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   ADDED to the team guide Stage 3 as Q1 (day 1) + Q2 (day 2) + the same-day call line, for every service (Jan 1).
 
 ### Room plan example, Sat Jan 2, 2027 (worked with Lalita, Jan 1)
-  ROOM NOTES (Lalita, Jan 1): CLAUDE adds the room as an appointment note in GHL ("ROOM 1" / "ROOM 2 ..."), not Georgina:
+  ROOM NOTES (Lalita, Jan 1): EVERY appointment gets its room in a GHL appointment note ("ROOM 1" / "ROOM 2 ..."),
+  moving forward, to stop misunderstandings when clients arrive. Georgina makes sure it's done; Claude helps add them (she stays aware/checks):
   POST /calendars/appointments/{eventId}/notes {body,userId} (Version 2021-04-15). Pull the day with /calendars/events PER USER
   (the services/bookings list missed 3 bookings on Jan 2).
 - THE OFFICE = ROOM 3 (Lalita, Jan 1): call it Room 3 in notes and emails (still emergency only, ask Lalita first).

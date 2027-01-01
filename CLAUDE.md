@@ -917,7 +917,8 @@ business facts in this file.
   vaginal steaming = either room; the Office = emergency only (Lalita works there). No intake-form check.
   15 MIN BETWEEN CLIENTS in the same room, always (Lalita, Jan 1). ROOMS CORRECTED (Lalita, Jan 1): ROOM 1 = massages
   (couples or individual), body sculpting, vaginal steaming; ROOM 2 = esthetics: ALL waxing, facials, lashes, permanent makeup.
-  ROOM NOTES (Lalita, Jan 1): CLAUDE adds the room as an appointment note in GHL ("ROOM 1" / "ROOM 2 ..."), not Georgina:
+  ROOM NOTES (Lalita, Jan 1): EVERY appointment gets its room in a GHL appointment note ("ROOM 1" / "ROOM 2 ..."),
+  moving forward, to stop misunderstandings when clients arrive. Georgina makes sure it's done; Claude helps add them (she stays aware/checks):
   POST /calendars/appointments/{eventId}/notes {body,userId} (Version 2021-04-15). Pull the day with /calendars/events PER USER
   (the services/bookings list missed 3 bookings on Jan 2).
   THE OFFICE = ROOM 3 (Lalita, Jan 1): name it Room 3 in notes/emails; still emergency only, ask Lalita first.
