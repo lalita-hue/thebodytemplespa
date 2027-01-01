@@ -122,6 +122,14 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   TO DO (Lalita, Jan 1): package sales page for the Luminous Facial Lift client coming Mon Jan 4 (GHL task created, due Jan 4 8 AM).
   5. Open: Zachary's refund (row 260 T) once Georgina confirms; Front Desk Google Doc 2027 rules; Dec 20-Jan 2 payslips due Fri Jan 8.
 
+## 2027 GOAL (Lalita, Jan 1, 2027)
+
+- THE GENERAL GOAL FOR 2027 = INCREASE THE LIFETIME VALUE (LTV) PER CLIENT. Besides maintaining what we have, all our
+  efforts go toward raising each client's lifetime value (fits the Dec 31 plan: retention + LTV is the constraint; plan in
+  operations/ltv-cac-plan.md).
+- TO DO: an email to the team sharing this general goal (Lalita asked to add it to our tasks, Jan 1). Draft it, show her,
+  send only on "send email".
+
 ## PICK UP NEXT: Front Desk Daily Procedure (Lalita, Jan 1, 2027 evening: "we did really good", she's tired, continue later)
 
 - The procedure = operations/front-desk-daily-process.md, a GENERAL business SOP we keep developing (no dates/names/tech in it).
