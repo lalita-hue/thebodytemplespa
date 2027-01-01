@@ -939,6 +939,10 @@ business facts in this file.
   life gets busy. I want to make sure I help you. Did you receive my last text?"; Q2 day 2 = recommend one option + yes/no.
   Unconfirmed (link sent, not paid): B2 text + call. The Call Guide "Confirm" step is ONLY for confirming a new booking on the phone.
 
+- Jan 1: email "Tomorrow (Sat, Jan 2): rooms + 4 fixes" SENT to Georgina (hello@, Lalita OK): room rules, Jan 2 rooms, 4 fixes
+  (a wax to 11:15, two 3:00 clients: couples room if together else one to Room 3, a 3:30 booking to 4:15 with Adam, the
+  90 min First-Time service assigns online bookings to Lalita). Room notes added in GHL to all 12 Jan 2 appointments.
+
 ## Front desk booking commission (Dec 31, 2026)
 
 - The scale lives in the Google Doc "Front Desk Commision Structures" (18EGJ4_0_pBXRxBJN5umnSznYZLtB3rjBB9I3rxzlqa4): tiers by monthly
