@@ -78,3 +78,10 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
 - Day 1: B1 nudge. Still quiet after day 2 → "No Reply – 1 Week Follow Up" (call + F1-R text), then
   "No Reply – 2 Weeks Follow Up" (tip text day 8-10, F2 call + text day 12-14), then "No Response – Nurture".
 - Matches the Dec 22 process (operations/pipeline-follow-up-process.md) except the same-day call, which is new.
+- Case 1b (Lalita, Jan 1): B1 ("I still have [day] at [time] open") only fits when a TIME was offered. When they asked
+  PRICES and went quiet after our problem question, day 1 and day 2 need different texts; card stays in Responded both days,
+  then 1 Week. DRAFT (waiting on Lalita):
+  - Day 1: "Hi [Name]! It's just [your name] from The Body Temple Spa 😊 I'd love to get you your prices. So I can share the
+    options that fit you best… [price question per service, e.g. facials: are you wanting clearer skin, more glow, or rejuvenation?]"
+  - Day 2 (her approved Day 2 wording): "Hi [Name], just making sure that we are able to help best. Are you still looking for
+    [service] to help with [problem]?"
