@@ -912,6 +912,8 @@ business facts in this file.
 ## Front desk daily process (Jan 1, 2027; being written with Lalita)
 
 - Draft: operations/front-desk-daily-process.md (morning check of therapists + rooms + confirmations + cards, then follow-ups).
+  GENERAL PROCEDURE (Lalita, Jan 1): the doc is a general business SOP: no dated examples, client names, technical API
+  details or "(Lalita, date)" tags in it. History/working notes go in operations/front-desk-process-notes.md; tech in CLAUDE.md.
 - Therapist schedule = Google Sheet "Weekly Therapist Schedule" 1y3X0FGG3trNWauK3eAUFVDNrSQfhnYwFiKPI3Qjk1MU (Lalita, Jan 1).
 - Rooms (Lalita, Jan 1): Room 1 = couples massage room; Room 2 = individual room, the ONLY esthetics room; body sculpting and
   vaginal steaming = either room; the Office = emergency only (Lalita works there). No intake-form check.
