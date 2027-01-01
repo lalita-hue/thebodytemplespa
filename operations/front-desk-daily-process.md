@@ -64,3 +64,7 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
 - Size (Jan 1 /leads-today run, holiday backlog included): 207 cards due: 19 replies, 5 new leads, 9 day 0-2, 64 one-week,
   53 two-week/Nurture, 2 booked, 5 opted out, 41 backlog to Nurture, 15 revives. A normal day should be far smaller once
   the backlog is cleared (to measure after the first weeks).
+- FINDING (Jan 1 review of the 19 "replies"): none had replied. Georgina sent personal New Year texts on Dec 31 to ~19 old
+  facial + wax leads (price answers, offers, "sorry we never answered") and moved each card to "Responded but Needs Follow Up".
+  Responded is only for people who REPLIED (whose move is it? ours). After WE text and they're quiet, the card stays/moves to
+  the no-reply stage (or Nurture + revive window). Proposed lesson for operations/follow-up-lessons.md (waiting on Lalita).
