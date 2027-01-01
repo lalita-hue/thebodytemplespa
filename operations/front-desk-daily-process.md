@@ -68,3 +68,6 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   facial + wax leads (price answers, offers, "sorry we never answered") and moved each card to "Responded but Needs Follow Up".
   Responded is only for people who REPLIED (whose move is it? ours). After WE text and they're quiet, the card stays/moves to
   the no-reply stage (or Nurture + revive window). Proposed lesson for operations/follow-up-lessons.md (waiting on Lalita).
+- HOW WE BUILD PART 2 (Lalita, Jan 1): Lalita goes through real conversations in GHL, sends a screenshot, and says what the
+  case is and what to do; Claude turns each into a rule/script in this doc (and the team guide/lessons where it fits).
+  Each case is saved as it comes (no client names in the repo).
