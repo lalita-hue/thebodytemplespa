@@ -18,6 +18,12 @@ Georgina makes sure the spa is ready for what the day demands:
 - **Card on file** for every client booked today and tomorrow.
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
+THERAPIST SCHEDULE (Lalita sent it, Jan 1): Google Sheet "Weekly Therapist Schedule"
+(1y3X0FGG3trNWauK3eAUFVDNrSQfhnYwFiKPI3Qjk1MU, Sheet1): one row per therapist (role, name), hours per weekday
+Mon-Sun ("CLOSED" = not working), notes. Read it LIVE each morning (it changes) and compare with the day's GHL bookings:
+a booking outside the therapist's hours or on a CLOSED day = flag. Lalita's own row says INTERNAL BOOKING / WEBSITE hours
+and she covers as needed outside her hours on Tue, Wed, Thu, Sun. "PENDING CONFIRMATION" = ask Georgina.
+
 ROOMS (Lalita, Jan 1):
 - Room 1 = the COUPLES room (massage; fits 2).
 - Room 2 = an individual room, and the ONLY room for esthetics (facials, lashes, brows, waxing, PMU).
@@ -28,6 +34,5 @@ So the check flags: 2 esthetics services at the same time (only Room 2), a coupl
 2 rooms' worth of bookings at once (Office needed), and any single massage that blocks Room 1 when a couples booking needs it.
 
 OPEN (asked Lalita Jan 1):
-- Therapists' schedule: Lalita will send it (there is also a link to it somewhere); waiting on it.
 - What Georgina fixes herself vs brings to Lalita when something doesn't fit.
 - How "confirmed" shows (client replied to the reminder? GHL status?) and what to do when a client hasn't confirmed or has no card.
