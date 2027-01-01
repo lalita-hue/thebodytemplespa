@@ -15,8 +15,8 @@ Georgina makes sure the spa is ready for what the day demands:
 - **Rooms** are coordinated with the bookings: no two bookings in the same room at once; couples in a room for two; each
   service in the room / with the equipment it needs.
 - **Clients confirmed** for TODAY and TOMORROW's appointments. CONFIRMED = they PAID through the prepay link, in full or a
-  30% DEPOSIT (Lalita, Jan 1). Claude checks GHL payments/invoices for each booking; no payment = not confirmed.
-- **Card on file** for every client booked today and tomorrow.
+  30% DEPOSIT (Lalita, Jan 1). A card on file ALONE does NOT count: there must be at least the 30% deposit. Claude checks
+  GHL payments/invoices for each booking; no payment = not confirmed.
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
 THERAPIST SCHEDULE (Lalita sent it, Jan 1): Google Sheet "Weekly Therapist Schedule"
@@ -49,4 +49,4 @@ NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built):
   So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
   were due by 8 PM last night = cancel (Georgina confirms each before Claude or she removes it).
 - What Georgina does when a booking has no payment/deposit yet (B2 text "link not paid yet"? call? cancel after X hours?),
-  and whether a card on file is still needed on top of the deposit.
+
