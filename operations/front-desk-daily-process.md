@@ -34,8 +34,6 @@ ROOMS (Lalita, Jan 1):
 So the check flags: 2 esthetics services at the same time (only Room 2), a couples booking not in Room 1, more than
 2 rooms' worth of bookings at once (Office needed), and any single massage that blocks Room 1 when a couples booking needs it.
 
-OPEN (asked Lalita Jan 1):
-- What Georgina fixes herself vs brings to Lalita when something doesn't fit.
 NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built): Georgina CALLS and/or TEXTS:
   - Text B2 (team guide, Stage 3): "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at
     [time], and it looks like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
@@ -48,5 +46,6 @@ NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built):
 - CUTOFF (Lalita, Jan 1): not confirmed (paid / deposit) by 8 PM the DAY BEFORE the appointment = CANCELLED (spot freed).
   So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
   were due by 8 PM last night = cancel (Georgina confirms each before Claude or she removes it).
-- What Georgina does when a booking has no payment/deposit yet (B2 text "link not paid yet"? call? cancel after X hours?),
 
+OPEN (asked Lalita Jan 1):
+- What Georgina fixes herself vs brings to Lalita when something doesn't fit (therapist not working, room clash).
