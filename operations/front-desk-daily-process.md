@@ -44,9 +44,7 @@ Steps:
    Lalita's own schedule and before using Room 3.
 4. Every appointment gets its room as a NOTE in GHL ("ROOM 1", "ROOM 2", or "ROOM 1 if ..., else ROOM 3").
    Claude can add them; Georgina checks them. When a booking moves, update its note.
-Example: Sat Jan 2, 2027 (worked with Lalita, Jan 1): 12 appointments got room notes; 4 fixes sent to Georgina
-(a wax moved for the 15-minute gap, two 3:00 clients not known to be together, a 3:30 booking moved to 4:15 with
-Adam, the 90 min First-Time service putting online bookings on Lalita).
+
 
 CONFIRMATIONS STEP (every morning, for TODAY and TOMORROW; Lalita, Jan 1)
 How a booking gets confirmed:
