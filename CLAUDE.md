@@ -93,6 +93,19 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
 - NEXT TASK after the 12/31 tracker: the monthly Google review RAFFLE (pick the winners from December's Google reviews),
   then a Kit blast email sharing the winners. Lalita will share which campaign it is. Show the draft, send only on "send email".
 
+## Pick up here (Jan 1, 2027; Lalita left for New Year's, Dec 31 night)
+
+- DONE Dec 31: Kit raffle/New Year email SCHEDULED by Lalita for Jan 1, 6 AM ET (broadcast 27970946, letter version, all subscribers).
+  GHL to Kit re-sync done (113 added, 1,288 tags, 0 errors).
+- NEXT, in order:
+  1. Text Beth (winner) and Renna (runner-up) about their prize (drafts from Dec 31: Beth's includes the apology for the reschedule +
+     door screen, the claim rules, and the Jan 17 visit; Renna's offers the free upgrade). Show Lalita first; she sends or approves.
+  2. Check the email's results in Kit (opens, clicks, unsubscribes).
+  3. Jan 1 daily tracker (spa closed? check GHL) + 12/31 late sales after 8 PM.
+  4. Dec 31 plan items: finish the 2026 dashboard / year numbers; Georgina's daily prompts for the tracker/payroll (day before);
+     vision plan with retention/LTV; organic + Google Ads channel focus.
+  5. Open: Zachary's refund (row 260 T) once Georgina confirms; Front Desk Google Doc 2027 rules; Dec 20-Jan 2 payslips due Fri Jan 8.
+
 ## Team roles (Dec 21, 2026)
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
