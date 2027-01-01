@@ -915,6 +915,7 @@ business facts in this file.
 - Therapist schedule = Google Sheet "Weekly Therapist Schedule" 1y3X0FGG3trNWauK3eAUFVDNrSQfhnYwFiKPI3Qjk1MU (Lalita, Jan 1).
 - Rooms (Lalita, Jan 1): Room 1 = couples massage room; Room 2 = individual room, the ONLY esthetics room; body sculpting and
   vaginal steaming = either room; the Office = emergency only (Lalita works there). No intake-form check.
+  15 MIN BETWEEN CLIENTS in the same room, always (Lalita, Jan 1).
   ROOM CHECK (Lalita, Jan 1): check every booking overlapping the new one's WHOLE length; it fits only if nobody ends up in the Office.
   Wax/esthetics bookings show no room in GHL but take Room 2.
 - CONFIRMED = paid via the prepay link, in full or a 30% deposit; a card on file alone does NOT count (Lalita, Jan 1).
