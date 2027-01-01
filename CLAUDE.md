@@ -143,6 +143,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   EMAILS FROM THE MORNING TASK (Lalita, Jan 1): the questions email + Monday weekly report come FROM hello@thebodytemplespas.com TO
   lalita@ (GHL or Gmail both OK). The scheduled task has no Gmail connector (not offered; it has Google Sheets + Drive + the repo),
   so Claude writes the email out and Georgina sends it from hello@ herself, or Claude sends it via GHL if she asks.
+  EMAIL to Georgina "Starting Monday: your morning tracker with Claude" APPROVED by Lalita Jan 1 but NOT SENT: Gmail connector needed
+  re-sign-in. Send it as soon as Gmail works (the follow-up process goes in a separate email, Lalita).
   PLAN (Lalita, Jan 1): she's on Claude Pro; Georgina keeps using Lalita's account for now (Team plan = own logins, maybe later;
   switching means setting up the morning task + connectors again under the new login).
   Payslip emails still go through Lalita. Steps for her: section 0 of operations/georgina-daily-workflow.md.
