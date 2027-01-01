@@ -105,7 +105,9 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   ADDED to the team guide Stage 3 as Q1 (day 1) + Q2 (day 2) + the same-day call line, for every service (Jan 1).
 
 ### Room plan example, Sat Jan 2, 2027 (worked with Lalita, Jan 1)
-- WAXING = ROOM 1 ONLY (Lalita, Jan 1): all waxing goes in Room 1, the only room with the wax machines. (Asked whether facials/lashes
+- CORRECTED ROOMS (Lalita, Jan 1, replaces the lines below): ROOM 1 = massages (couples or individual), body sculpting,
+  vaginal steaming. ROOM 2 = the esthetics room: ALL waxing, facials, lashes, permanent makeup.
+- (old, replaced) WAXING = ROOM 1 ONLY (Lalita, Jan 1): all waxing goes in Room 1, the only room with the wax machines. (Asked whether facials/lashes
   are Room 1 too: NO, Lalita Jan 1: facials and lashes stay in Room 2; only waxing is Room 1.)
 - Found 2 clashes with the 15-min rule: the 11:00 wax starts right when the 10-11 massage ends; the 3:30 wax has no room
   (two massages 3-4 PM fill both rooms). The morning check must flag these.
