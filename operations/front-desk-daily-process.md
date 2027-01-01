@@ -109,6 +109,10 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   moving forward, to stop misunderstandings when clients arrive. Georgina makes sure it's done; Claude helps add them (she stays aware/checks):
   POST /calendars/appointments/{eventId}/notes {body,userId} (Version 2021-04-15). Pull the day with /calendars/events PER USER
   (the services/bookings list missed 3 bookings on Jan 2).
+- ROOM 3 USES (Lalita, Jan 1): Room 3 (the Office) is still emergency-only, but when used it can take massage, lymphatic,
+  vaginal steaming, body contouring, functional (longevity) coaching / functional appointments, and ancestral healing.
+  FUNCTIONAL LONGEVITY COACHING = any room (1, 2 or 3). ANCESTRAL HEALING = Room 1 or Room 3; Room 2 unclear (she said
+  "we can use room 2... but we could use the office and room 1"; asked whether Room 2 is yes or no).
 - THE OFFICE = ROOM 3 (Lalita, Jan 1): call it Room 3 in notes and emails (still emergency only, ask Lalita first).
 - CORRECTED ROOMS (Lalita, Jan 1, replaces the lines below): ROOM 1 = massages (couples or individual), body sculpting,
   vaginal steaming. ROOM 2 = the esthetics room: ALL waxing, facials, lashes, permanent makeup.
