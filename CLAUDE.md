@@ -101,6 +101,13 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   1. DONE Jan 1: prize texts SENT + delivered (Lalita OK) and a GHL note on each contact (prize, deadlines: winner posts by Jan 15 +
      books by Mar 2; runner-up upgrade by Jan 31). Watch for their replies / the screenshot. Was: Text Beth (winner) and Renna (runner-up) about their prize (drafts from Dec 31: Beth's includes the apology for the reschedule +
      door screen, the claim rules, and the Jan 17 visit; Renna's offers the free upgrade). Show Lalita first; she sends or approves.
+  JAN 1 TRACKER WRITTEN (Lalita OK, Jan 1): December row 734 (12/31 8:50 PM missed call; lead rows now end at 735, summary 736;
+     Payroll Data December block re-copied), Alberta's row L "Opted out (DND)" + card to Lost & Can't Contact; January 2027 rows 40-42
+     (2 FB lymphatic leads + a booked website lead) and header U39 "Offer / Campaign" added to the January 2027 tab.
+     A tip PREPAID on a booking invoice (invoice tipsReceived) goes in S right away; it reaches payroll only when N is filled.
+     PACKAGES SOLD THROUGH THRIVECART (Stripe) never show in GHL payments (Lalita, Jan 1): e.g. the Lymphatic Massage Package $1,458
+     (revelarte.thrivecart.com/lymphatic-massage-package; host is blocked in this environment). A GHL card in Packages /
+     "New Package Purchase" is the sign. Ask Lalita for the sessions count to value each visit.
   2. Check the email's results in Kit (opens, clicks, unsubscribes).
   3. Jan 1 daily tracker (spa closed? check GHL) + 12/31 late sales after 8 PM.
   4. Dec 31 plan items: finish the 2026 dashboard / year numbers; Georgina's daily prompts for the tracker/payroll (day before);
