@@ -52,3 +52,12 @@ Georgina can ask Claude: **"Read [Name]'s conversation and tell me what to send.
 
 - **Don't repeat the same script phrase twice in one conversation** (Lalita, Dec 30, 2026). If "Just so I can help best…" was already
   used (e.g. in the price answer), switch to "May I ask…" or "So I know how to support you…" in the next reply.
+
+### 6. Move a card to "Responded" only when THEY reply (Lalita, Jan 1, 2027)
+- Cards were moved to "Responded but Needs Follow Up" right after WE texted, with no reply from the client.
+- **Do instead:** after our text, the card stays in (or moves to) the no-reply stage. It goes to Responded only when the client answers.
+
+### 7. Share prices only after they answer our question (Lalita, Jan 1, 2027)
+- A lead asked for prices, we asked what she was dealing with, and she got the prices before she answered.
+- **Do instead:** wait for their answer, then share the options that fit and end with "May I know which one will work better for you?"
+  (One-price services are the only exception: give the price right away, then the follow-up question.)

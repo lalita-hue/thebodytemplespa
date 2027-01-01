@@ -77,11 +77,16 @@ What to say when the prepay link wasn't paid:
 - Text: "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at [time], and it looks
   like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
 
+After charging the deposit on a rebooking (repeat client), confirm them: "Oh, okay, no problem! I'll confirm you for
+[day], and we'll see you [day] at [time]."
+
 Claude checks the GHL payments for each booking. No payment = not confirmed.
 
 ## Part 2. Follow-ups (in progress)
 - Claude proposes each card move; the front desk says yes to each one.
 - Lalita and Claude work the list together first; then it's handed to the front desk.
+- Move a card to "Responded but Needs Follow Up" ONLY when the client replies, never after our own text.
+- Share prices only AFTER they answer our question (except one-price services: give the price right away).
 
 ### They asked a question, we answered with a question, and they went quiet
 - The card stays in "Responded but Needs Follow Up".
@@ -90,8 +95,3 @@ Claude checks the GHL payments for each booking. No payment = not confirmed.
 - Day 2: recommend ONE option that fits what they asked about, then an easy yes/no: "...Would it be helpful if I send
   you the price for that one?" (full text in the team guide, Stage 3).
 - Still quiet after day 2: "No Reply – 1 Week Follow Up", then "No Reply – 2 Weeks Follow Up", then "No Response – Nurture".
-
-## Open questions for Lalita
-- Repeat-client line "Oh, okay, no problem! I'll confirm you for [day], and we'll see you [day] at [time]": keep or delete?
-- Lesson: move a card to "Responded" only when THEY reply (not after our own text).
-- Lesson: share prices only after they answer our question.
