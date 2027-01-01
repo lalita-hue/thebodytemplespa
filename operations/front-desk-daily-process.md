@@ -30,20 +30,32 @@ Mon-Sun ("CLOSED" = not working), notes. Read it LIVE each morning (it changes) 
 a booking outside the therapist's hours or on a CLOSED day = flag. Lalita's own row says INTERNAL BOOKING / WEBSITE hours
 and she covers as needed outside her hours on Tue, Wed, Thu, Sun. "PENDING CONFIRMATION" = ask Georgina.
 
-15-MINUTE RULE (Lalita, Jan 1): always leave at least 15 minutes between clients in the same room (room turnover).
-ROOM CHECK RULE (Lalita, Jan 1): to fit a new booking, check EVERY booking that overlaps the new one's whole length
-(start to end), not only the start time. A new booking only fits if no existing client gets pushed into the Office.
-Count waxing/esthetics bookings too (they show no room in GHL but always take Room 2). Example (Jan 2): 60 min at 10:15
-would run into the 10:45 booking in the only free room, so that client would end up in the Office = does NOT fit.
-
-ROOMS (Lalita, Jan 1):
-- Room 1 = the COUPLES room (massage; fits 2).
-- Room 2 = an individual room, and the ONLY room for esthetics (facials, lashes, brows, waxing, PMU).
-- Body sculpting and vaginal steaming: EITHER room (1 or 2).
-- The Office = emergency only: used for an appointment only when it can't fit at another time in Room 1 or 2
-  (Lalita works there at the computer). Using it = tell Lalita.
-So the check flags: 2 esthetics services at the same time (only Room 2), a couples booking not in Room 1, more than
-2 rooms' worth of bookings at once (Office needed), and any single massage that blocks Room 1 when a couples booking needs it.
+ROOMS STEP (every morning, for TODAY and TOMORROW; Lalita, Jan 1)
+What each room is for:
+- Room 1: massages (couples or individual), body sculpting, vaginal steaming, coaching, ancestral healing.
+- Room 2: waxing, facials, lashes, permanent makeup, body sculpting, vaginal steaming, coaching. Massages only if Room 1 is busy.
+- Room 3 (the Office): emergencies only, Georgina asks Lalita first. Can take massage, lymphatic, vaginal steaming,
+  body sculpting, coaching, ancestral healing. (Lalita works there.)
+- "Coaching" = functional longevity coaching (any room). Ancestral healing in Room 2: still to confirm with Lalita.
+Rules:
+- Always 15 minutes between clients in the same room.
+- Clients who aren't together NEVER share the couples room (don't even ask them). Two massages at the same time from
+  different people = one goes to Room 2 if free, else Room 3 (with Lalita's OK).
+- Fitting a new booking: check EVERY booking that overlaps its whole length (start to end), and every booking that
+  starts during it. It fits only if nobody ends up in Room 3. Waxes show no room in GHL but always take Room 2.
+Steps:
+1. Claude pulls today's and tomorrow's appointments from GHL (each therapist's calendar: the services list can miss
+   bookings; on Jan 2 it missed 3) and makes the room plan: time · client · therapist · room.
+2. Claude flags clashes: no 15 minutes between clients, more bookings than rooms, two clients at once who may not be
+   together, a therapist booked twice at once, bookings landing on Lalita by default.
+3. Georgina fixes them herself (move a time, change room or therapist, call the client). She asks Lalita only about
+   Lalita's own schedule and before using Room 3.
+4. Every appointment gets its room as a NOTE in GHL ("ROOM 1", "ROOM 2", or "ROOM 1 if ..., else ROOM 3").
+   Claude can add them (POST /calendars/appointments/{eventId}/notes, Version 2021-04-15); Georgina checks them.
+   When a booking moves, update its note.
+Example: Sat Jan 2, 2027 (worked with Lalita, Jan 1): 12 appointments got room notes; 4 fixes sent to Georgina
+(a wax moved for the 15-minute gap, two 3:00 clients not known to be together, a 3:30 booking moved to 4:15 with
+Adam, the 90 min First-Time service putting online bookings on Lalita).
 
 NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built): Georgina CALLS and/or TEXTS:
   - Text B2 (team guide, Stage 3): "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at
@@ -103,21 +115,3 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   gets busy. I want to make sure I help you. Did you receive my last text?" (Lalita fixed: "help you", not "help you out".)
   Day 2 = the easy-choice text (recommend ONE option + "Would it be helpful if I send you the price for that one?").
   ADDED to the team guide Stage 3 as Q1 (day 1) + Q2 (day 2) + the same-day call line, for every service (Jan 1).
-
-### Room plan example, Sat Jan 2, 2027 (worked with Lalita, Jan 1)
-  ROOM NOTES (Lalita, Jan 1): EVERY appointment gets its room in a GHL appointment note ("ROOM 1" / "ROOM 2 ..."),
-  moving forward, to stop misunderstandings when clients arrive. Georgina makes sure it's done; Claude helps add them (she stays aware/checks):
-  POST /calendars/appointments/{eventId}/notes {body,userId} (Version 2021-04-15). Pull the day with /calendars/events PER USER
-  (the services/bookings list missed 3 bookings on Jan 2).
-- ROOM 3 USES (Lalita, Jan 1): Room 3 (the Office) is still emergency-only, but when used it can take massage, lymphatic,
-  vaginal steaming, body contouring, functional (longevity) coaching / functional appointments, and ancestral healing.
-  FUNCTIONAL LONGEVITY COACHING = any room (1, 2 or 3). ANCESTRAL HEALING = Room 1 or Room 3; Room 2 unclear (she said
-  "we can use room 2... but we could use the office and room 1"; asked whether Room 2 is yes or no).
-- NEVER ASK CLIENTS WHO AREN'T TOGETHER TO SHARE the couples room (Lalita, Jan 1): if two clients at the same time aren't together, one goes to another room (Room 3 if needed).
-- THE OFFICE = ROOM 3 (Lalita, Jan 1): call it Room 3 in notes and emails (still emergency only, ask Lalita first).
-- CORRECTED ROOMS (Lalita, Jan 1, replaces the lines below): ROOM 1 = massages (couples or individual), body sculpting,
-  vaginal steaming. ROOM 2 = the esthetics room: ALL waxing, facials, lashes, permanent makeup.
-- (old, replaced) WAXING = ROOM 1 ONLY (Lalita, Jan 1): all waxing goes in Room 1, the only room with the wax machines. (Asked whether facials/lashes
-  are Room 1 too: NO, Lalita Jan 1: facials and lashes stay in Room 2; only waxing is Room 1.)
-- Found 2 clashes with the 15-min rule: the 11:00 wax starts right when the 10-11 massage ends; the 3:30 wax has no room
-  (two massages 3-4 PM fill both rooms). The morning check must flag these.
