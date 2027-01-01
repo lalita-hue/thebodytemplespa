@@ -920,6 +920,7 @@ business facts in this file.
   [day] at [time]." (Lalita, Jan 1). Not confirmed by 8 PM the day before = cancelled (Lalita, Jan 1).
 - GOAL (Lalita, Jan 1): take decision-making and time OFF Lalita. Georgina decides schedule/room fixes herself; asks Lalita only
   about Lalita's own schedule/appointments she can cover, and before using the Office.
+- FOLLOW-UPS (Lalita, Jan 1): Georgina approves each card move. Lalita + Claude work the lead list together first, then hand it to Georgina.
   Unconfirmed (link sent, not paid): B2 text + call. The Call Guide "Confirm" step is ONLY for confirming a new booking on the phone.
 
 ## Front desk booking commission (Dec 31, 2026)

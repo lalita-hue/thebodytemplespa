@@ -56,3 +56,11 @@ WHO DECIDES (Lalita, Jan 1): the goal is to take decision-making and time OFF La
 problems HERSELF (move a booking to another room, time or working therapist, contact the therapist or client). She asks
 Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, and (2) using the Office as an extra room
 (it's Lalita's office). Part 1 is complete.
+
+## Part 2: Follow-ups (started Jan 1, 2027)
+
+- CARD MOVES (Lalita, Jan 1): Georgina says YES to each card move (Claude proposes, she approves).
+- FIRST, LALITA + CLAUDE WORK THE LIST TOGETHER for a while, so Lalita sees how the workflow runs; then it's handed to Georgina.
+- Size (Jan 1 /leads-today run, holiday backlog included): 207 cards due: 19 replies, 5 new leads, 9 day 0-2, 64 one-week,
+  53 two-week/Nurture, 2 booked, 5 opted out, 41 backlog to Nurture, 15 revives. A normal day should be far smaller once
+  the backlog is cleared (to measure after the first weeks).
