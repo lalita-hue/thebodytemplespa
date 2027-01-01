@@ -40,7 +40,7 @@ Then:
 | You know the answer to a question | Answer it: **"The extra $20 from [Name] is a tip"** |
 | Only Lalita knows (money you're not sure about, refunds, packages, prices not on the Price List) | Say **"ask Lalita"**. Claude leaves those cells empty with "WAITING ON LALITA" and drafts one email to her. |
 | Everything is right | Say **"yes, write it"**. Claude writes the rows and tells you which ones. |
-| The email to Lalita | Read it, then say **"send"**. |
+| The email to Lalita | Claude writes it out. Copy it into the hello@ inbox and send it to lalita@thebodytemplespas.com (or ask Claude to send it through GHL). |
 | After writing | Claude always double-checks: it reads the rows back and compares them with GHL, then says "Double-check done: all match" or lists what differs. |
 
 Rules Claude follows for you (so you don't have to remember them):

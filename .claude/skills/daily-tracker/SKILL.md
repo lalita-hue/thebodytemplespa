@@ -42,8 +42,8 @@ anything below.
    (right row, name, D, N, M, P, R, S), confirm the Payroll Data mirror covers them, and that yesterday's done visits on the
    sheet = the confirmed appointments on the GHL calendar. Tell Georgina "Double-check done: all match" or list what differs.
 4b. QUESTIONS FOR LALITA (when Georgina runs it): write everything else, leave the unclear cells blank with T starting
-   "WAITING ON LALITA: <question>", then draft ONE short email from the spa Gmail to lalita@thebodytemplespas.com, subject
-   "Tracker questions for <date>", one line per question (client name, what happened, what we need to know). Show it to
+   "WAITING ON LALITA: <question>", then write ONE short email FROM hello@thebodytemplespas.com TO lalita@thebodytemplespas.com (Georgina sends it
+   from the hello@ inbox; via GHL only if she asks), subject "Tracker questions for <date>", one line per question (client name, what happened, what we need to know). Show it to
    Georgina; she says "send". No email when there are no questions. When Lalita answers, fill the cells and clear the note.
 5. Save any new rule she gives to CLAUDE.md, commit and push.
 
