@@ -122,6 +122,22 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   TO DO (Lalita, Jan 1): package sales page for the Luminous Facial Lift client coming Mon Jan 4 (GHL task created, due Jan 4 8 AM).
   5. Open: Zachary's refund (row 260 T) once Georgina confirms; Front Desk Google Doc 2027 rules; Dec 20-Jan 2 payslips due Fri Jan 8.
 
+## PICK UP NEXT: Front Desk Daily Procedure (Lalita, Jan 1, 2027 evening: "we did really good", she's tired, continue later)
+
+- The procedure = operations/front-desk-daily-process.md, a GENERAL business SOP we keep developing (no dates/names/tech in it).
+  Working notes/history: operations/front-desk-process-notes.md.
+- DONE and approved: Daily order, Who decides, Part 1 Morning check (therapists, rooms, confirmations).
+- IN PROGRESS: Part 2 Follow-ups. Continue the same way: Lalita sends a GHL conversation screenshot + says the case and
+  what to do; Claude writes the rule/script. Done so far: card moves need the front desk's yes; Responded only when THEY
+  reply; prices only after they answer; case "they asked, we asked back, they went quiet" (same-day call, day 1 check-in,
+  day 2 one-option text, then 1 Week / 2 Weeks / Nurture).
+- STILL TO WRITE: Part 3 end of day (what was missed + column L), special cases (refunds, STOP, gift bookings, couples
+  guests), old backlog pace, then the email to Georgina about the procedure (show first, send only on approval).
+- WAITING ON LALITA: move the 19 cards Georgina put in Responded after the Dec 31 New Year texts (none replied) to the
+  no-reply stage?; a short correction email to Georgina (today's rooms email listed coaching in Room 2, which is wrong);
+  update the Drive copy of Follow-up Lessons with lessons 6-7; what Georgina decided for the two 3:00 Jan 2 clients
+  (update that room note).
+
 ## Team roles (Dec 21, 2026)
 
 - **Georgina uses Lalita's Claude account** (Lalita, Dec 24, 2026): she works in sessions like this one, with the same GHL,
