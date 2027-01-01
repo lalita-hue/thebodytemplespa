@@ -54,8 +54,9 @@ CONFIRMATIONS STEP (every morning, for TODAY and TOMORROW; Lalita, Jan 1)
 Who is confirmed:
 - Paid through the prepay link: in full, or at least a 30% deposit.
 - Using a package or membership (already paid).
-- A repeat client rebooking (no deposit needed).
 - A card on file alone is NOT confirmed.
+- Repeat clients rebooking ALSO need the 30% deposit (Lalita, Jan 1). ONLY packages and memberships skip the
+  deposit / prepay link. Everyone else follows the 8 PM rule.
 
 What to do for each booking that is not confirmed:
 - TOMORROW's booking: call them today. If they don't answer, send the text below.
@@ -70,11 +71,12 @@ What to say (the B2 wording, team guide Stage 3):
   your time for [problem]?"
 - Text: "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at [time], and it looks
   like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
-- Repeat client rebooking: "Oh, okay, no problem! I'll confirm you for [day], and we'll see you [day] at [time]."
+- (Old, on hold: repeat-client line "Oh, okay, no problem! I'll confirm you for [day]..." was for no-deposit rebooking;
+  asked Lalita if it stays, now that repeat clients pay the deposit.)
 - (The Call Guide "Confirm" step is only for confirming a NEW booking on the phone, not for these.)
 
 How Claude checks: GHL payments / invoices for each booking. No payment = not confirmed.
-Still to ask Lalita: do repeat clients fall under the 8 PM cancel rule?
+Answered (Lalita, Jan 1): yes, repeat clients need the 30% deposit and fall under the 8 PM rule.
 
 WHO DECIDES (Lalita, Jan 1): the goal is to take decision-making and time OFF Lalita. Georgina solves schedule/room
 problems HERSELF (move a booking to another room, time or working therapist, contact the therapist or client). She asks
