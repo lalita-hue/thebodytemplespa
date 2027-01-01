@@ -14,7 +14,8 @@ Georgina makes sure the spa is ready for what the day demands:
   double-booked; enough therapists for a busy day.
 - **Rooms** are coordinated with the bookings: no two bookings in the same room at once; couples in a room for two; each
   service in the room / with the equipment it needs.
-- **Clients confirmed** for TODAY and TOMORROW's appointments.
+- **Clients confirmed** for TODAY and TOMORROW's appointments. CONFIRMED = they PAID through the prepay link, in full or a
+  30% DEPOSIT (Lalita, Jan 1). Claude checks GHL payments/invoices for each booking; no payment = not confirmed.
 - **Card on file** for every client booked today and tomorrow.
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
@@ -35,4 +36,5 @@ So the check flags: 2 esthetics services at the same time (only Room 2), a coupl
 
 OPEN (asked Lalita Jan 1):
 - What Georgina fixes herself vs brings to Lalita when something doesn't fit.
-- How "confirmed" shows (client replied to the reminder? GHL status?) and what to do when a client hasn't confirmed or has no card.
+- What Georgina does when a booking has no payment/deposit yet (B2 text "link not paid yet"? call? cancel after X hours?),
+  and whether a card on file is still needed on top of the deposit.
