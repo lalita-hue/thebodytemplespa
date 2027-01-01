@@ -30,6 +30,11 @@ Mon-Sun ("CLOSED" = not working), notes. Read it LIVE each morning (it changes) 
 a booking outside the therapist's hours or on a CLOSED day = flag. Lalita's own row says INTERNAL BOOKING / WEBSITE hours
 and she covers as needed outside her hours on Tue, Wed, Thu, Sun. "PENDING CONFIRMATION" = ask Georgina.
 
+ROOM CHECK RULE (Lalita, Jan 1): to fit a new booking, check EVERY booking that overlaps the new one's whole length
+(start to end), not only the start time. A new booking only fits if no existing client gets pushed into the Office.
+Count waxing/esthetics bookings too (they show no room in GHL but always take Room 2). Example (Jan 2): 60 min at 10:15
+would run into the 10:45 booking in the only free room, so that client would end up in the Office = does NOT fit.
+
 ROOMS (Lalita, Jan 1):
 - Room 1 = the COUPLES room (massage; fits 2).
 - Room 2 = an individual room, and the ONLY room for esthetics (facials, lashes, brows, waxing, PMU).
