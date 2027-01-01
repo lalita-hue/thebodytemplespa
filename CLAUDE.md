@@ -132,6 +132,7 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   approve the WHOLE tracker plan herself ("Everything"), money rows included. Questions only Lalita can answer: cells left blank with
   T "WAITING ON LALITA: ...", plus ONE email from the spa Gmail to lalita@thebodytemplespas.com "Tracker questions for <date>"
   (Lalita approved this email; Georgina says "send"). The 8 PM evening tracker run gets turned OFF once Georgina starts (Lalita, Jan 1).
+  Georgina comes in ~7 AM: tracker FIRST (7-9 AM, before texting opens at 9), then /leads-today at 9 (Jan 1).
   Payslip emails still go through Lalita. Steps for her: section 0 of operations/georgina-daily-workflow.md.
   GEORGINA MAY APPROVE (Lalita, Dec 24, 2026): in her sessions, Georgina can approve GHL card moves, tags, and column L
   (why not booked) writes herself. Everything else (other tracker columns, payroll, emails, Kit, prices) still needs Lalita.

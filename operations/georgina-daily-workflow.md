@@ -10,7 +10,9 @@ Texts go out 9 AM – 8 PM, max 1 text a day per person.
 
 ---
 
-## 0. First thing: the tracker for YESTERDAY (about 9 AM, ~15 minutes)
+## 0. First thing: the tracker for YESTERDAY (7 AM when she comes in, ~15-30 minutes)
+
+Why first: texts to leads only go out from 9 AM, so 7-9 AM is the quiet time for the tracker.
 
 From January 2027 Georgina does the daily lead & payroll tracker herself, for the day before, and approves it herself.
 
@@ -47,7 +49,7 @@ Once Lalita answers: **"Lalita says [answer] for [Name]."** Claude fills it in.
 
 ---
 
-## 1. Start of the day (about 9:15 AM, after the tracker)
+## 1. Lead list (9 AM, when texting opens)
 
 Type:
 
