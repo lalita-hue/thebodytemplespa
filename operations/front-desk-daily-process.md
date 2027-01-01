@@ -42,6 +42,8 @@ NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built):
   - On the call: the Call Guide "Confirm" step (card on file or prepay link) and, if they say they'll do it later, the
     "Why a card on file?" answer: "...just a gentle reminder that we can't secure your time until the appointment is confirmed."
   - Past practice (Dec 24): a client who never confirmed was cancelled/erased from the calendar.
-- OPEN: the cutoff (how long before the appointment an unpaid booking is cancelled).
+- CUTOFF (Lalita, Jan 1): not confirmed (paid / deposit) by 8 PM the DAY BEFORE the appointment = CANCELLED (spot freed).
+  So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
+  were due by 8 PM last night = cancel (Georgina confirms each before Claude or she removes it).
 - What Georgina does when a booking has no payment/deposit yet (B2 text "link not paid yet"? call? cancel after X hours?),
   and whether a card on file is still needed on top of the deposit.
