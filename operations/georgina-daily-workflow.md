@@ -41,6 +41,7 @@ Then:
 | Only Lalita knows (money you're not sure about, refunds, packages, prices not on the Price List) | Say **"ask Lalita"**. Claude leaves those cells empty with "WAITING ON LALITA" and drafts one email to her. |
 | Everything is right | Say **"yes, write it"**. Claude writes the rows and tells you which ones. |
 | The email to Lalita | Read it, then say **"send"**. |
+| After writing | Claude always double-checks: it reads the rows back and compares them with GHL, then says "Double-check done: all match" or lists what differs. |
 
 Rules Claude follows for you (so you don't have to remember them):
 - A therapist is paid only for a visit that was DONE. Future bookings never get a therapist in N, even if they paid.

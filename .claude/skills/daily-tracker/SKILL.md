@@ -37,6 +37,10 @@ anything below.
    clarifying question before writing. Only what she can't answer goes to Lalita (the "WAITING ON LALITA" email).
 4. Show the plan and wait for "yes" before writing (from Lalita or Georgina). Then write with Google Sheets update_values,
    re-sync Payroll Data if rows were inserted, and list the rows written.
+4a. ALWAYS DOUBLE-CHECK (Lalita, Jan 1): before showing the plan, check every row against GHL a 2nd time (calendar, payments,
+   invoices + order items, conversations). After writing, READ THE ROWS BACK from the sheet and compare them with the plan
+   (right row, name, D, N, M, P, R, S), confirm the Payroll Data mirror covers them, and that yesterday's done visits on the
+   sheet = the confirmed appointments on the GHL calendar. Tell Georgina "Double-check done: all match" or list what differs.
 4b. QUESTIONS FOR LALITA (when Georgina runs it): write everything else, leave the unclear cells blank with T starting
    "WAITING ON LALITA: <question>", then draft ONE short email from the spa Gmail to lalita@thebodytemplespas.com, subject
    "Tracker questions for <date>", one line per question (client name, what happened, what we need to know). Show it to
