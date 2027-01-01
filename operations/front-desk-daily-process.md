@@ -26,10 +26,10 @@ and she covers as needed outside her hours on Tue, Wed, Thu, Sun. "PENDING CONFI
 ROOMS STEP (every morning, for TODAY and TOMORROW; Lalita, Jan 1)
 What each room is for:
 - Room 1: massages (couples or individual), body sculpting, vaginal steaming, coaching, ancestral healing.
-- Room 2: waxing, facials, lashes, permanent makeup, body sculpting, vaginal steaming, coaching. Massages only if Room 1 is busy.
+- Room 2: waxing, facials, lashes, permanent makeup, body sculpting, vaginal steaming. Massages only if Room 1 is busy.
 - Room 3 (the Office): emergencies only, Georgina asks Lalita first. Can take massage, lymphatic, vaginal steaming,
   body sculpting, coaching, ancestral healing. (Lalita works there.)
-- "Coaching" = functional longevity coaching (any room). Ancestral healing in Room 2: still to confirm with Lalita.
+- "Coaching" = functional longevity coaching. Coaching and ancestral healing go ONLY in Room 1 or Room 3, never Room 2.
 Rules:
 - Always 15 minutes between clients in the same room.
 - Clients who aren't together NEVER share the couples room (don't even ask them). Two massages at the same time from

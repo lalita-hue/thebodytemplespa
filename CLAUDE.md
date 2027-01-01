@@ -923,8 +923,7 @@ business facts in this file.
   (the services/bookings list missed 3 bookings on Jan 2).
   ROOM 3 USES (Lalita, Jan 1): Room 3 (the Office) is still emergency-only, but when used it can take massage, lymphatic,
   vaginal steaming, body contouring, functional (longevity) coaching / functional appointments, and ancestral healing.
-  FUNCTIONAL LONGEVITY COACHING = any room (1, 2 or 3). ANCESTRAL HEALING = Room 1 or Room 3; Room 2 unclear (she said
-  "we can use room 2... but we could use the office and room 1"; asked whether Room 2 is yes or no).
+  FUNCTIONAL LONGEVITY COACHING and ANCESTRAL HEALING = ONLY Room 1 or Room 3, never Room 2 (Lalita, Jan 1, final).
   NEVER ASK CLIENTS WHO AREN'T TOGETHER TO SHARE the couples room (Lalita, Jan 1): if two clients at the same time aren't together, one goes to another room (Room 3 if needed).
   THE OFFICE = ROOM 3 (Lalita, Jan 1): name it Room 3 in notes/emails; still emergency only, ask Lalita first.
   ROOM CHECK (Lalita, Jan 1): check every booking overlapping the new one's WHOLE length; it fits only if nobody ends up in the Office.
