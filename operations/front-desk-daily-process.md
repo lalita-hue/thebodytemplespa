@@ -51,16 +51,18 @@ Example: Sat Jan 2, 2027 (worked with Lalita, Jan 1): 12 appointments got room n
 Adam, the 90 min First-Time service putting online bookings on Lalita).
 
 CONFIRMATIONS STEP (every morning, for TODAY and TOMORROW; Lalita, Jan 1)
-Who is confirmed:
-- Paid through the prepay link: in full, or at least a 30% deposit.
-- Using a package or membership (already paid).
-- A card on file alone is NOT confirmed.
-- Repeat clients rebooking ALSO need the 30% deposit (Lalita, Jan 1). ONLY packages and memberships skip the
-  deposit / prepay link. Everyone else follows the 8 PM rule.
-- DEPOSIT TIMING (Lalita, Jan 1, corrected): WHEN BOOKING, the team CHARGES THE CARD ON FILE the 30% deposit right then
-  (the prepay link does NOT go out with the booking). The morning check catches bookings with no deposit charged.
+How a booking gets confirmed:
+- When booking, the team charges the 30% deposit to the client's card on file right then.
+- The prepay link is sent ONLY when the card on file doesn't work or there is no card.
+- Packages and memberships are already paid: no deposit, no link.
+- Repeat clients rebooking pay the 30% deposit like everyone else.
 
-What to do for each booking that is not confirmed:
+Who is confirmed:
+- 30% deposit charged (or paid in full), by card on file or through the prepay link.
+- Using a package or membership.
+- A card on file with nothing charged is NOT confirmed.
+
+What to do for each booking that is not confirmed (no deposit charged, link not paid):
 - TOMORROW's booking: call them today. If they don't answer, send the text below.
 - TODAY's booking: it had to be confirmed by 8 PM last night, so it is cancelled. Georgina checks each one before it
   is removed from the calendar.
@@ -78,7 +80,6 @@ What to say (the B2 wording, team guide Stage 3):
 - (The Call Guide "Confirm" step is only for confirming a NEW booking on the phone, not for these.)
 
 How Claude checks: GHL payments / invoices for each booking. No payment = not confirmed.
-Answered (Lalita, Jan 1): yes, repeat clients need the 30% deposit and fall under the 8 PM rule.
 
 WHO DECIDES (Lalita, Jan 1): the goal is to take decision-making and time OFF Lalita. Georgina solves schedule/room
 problems HERSELF (move a booking to another room, time or working therapist, contact the therapist or client). She asks
