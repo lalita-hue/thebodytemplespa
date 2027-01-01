@@ -93,3 +93,5 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
     want to assume anything… If it helps, most people who aren't sure start with our Reveal Custom Facial: we look at your skin
     first and tailor it to exactly what it needs. Would it be helpful if I send you the price for that one?"
   - No reply after day 2 → No Reply – 1 Week Follow Up.
+  LALITA'S DAY 1 (Jan 1, replaces the drafts above): a CHECK-IN, not a new question. Her words: "Hey [Name], I get it, life
+  gets busy. I want to make sure that I help you out. Did you receive my last text?" (Day 2: still to decide.)
