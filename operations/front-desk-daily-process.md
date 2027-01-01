@@ -52,5 +52,7 @@ NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built):
   So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
   were due by 8 PM last night = cancel (Georgina confirms each before Claude or she removes it).
 
-OPEN (asked Lalita Jan 1):
-- What Georgina fixes herself vs brings to Lalita when something doesn't fit (therapist not working, room clash).
+WHO DECIDES (Lalita, Jan 1): the goal is to take decision-making and time OFF Lalita. Georgina solves schedule/room
+problems HERSELF (move a booking to another room, time or working therapist, contact the therapist or client). She asks
+Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, and (2) using the Office as an extra room
+(it's Lalita's office). Part 1 is complete.
