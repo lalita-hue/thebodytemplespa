@@ -140,6 +140,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   run, starts Mon Jan 4 (Jan 2 run = no-op). It needs Google Sheets + Gmail connectors and the thebodytemplespa repo added on its
   page (claude.ai/code/routines/trig_01NFeQKoBfqKAb9KnoixeA81); the prompt checks out branch claude/tender-brahmagupta-znvc4c.
   The 8 PM "Daily lead tracker" task (trig_01MywgYqQzgN46jHqTKTCRXm): last run Jan 1 night, reminder set to turn it off.
+  PLAN (Lalita, Jan 1): she's on Claude Pro; Georgina keeps using Lalita's account for now (Team plan = own logins, maybe later;
+  switching means setting up the morning task + connectors again under the new login).
   Payslip emails still go through Lalita. Steps for her: section 0 of operations/georgina-daily-workflow.md.
   GEORGINA MAY APPROVE (Lalita, Dec 24, 2026): in her sessions, Georgina can approve GHL card moves, tags, and column L
   (why not booked) writes herself. Everything else (other tracker columns, payroll, emails, Kit, prices) still needs Lalita.
