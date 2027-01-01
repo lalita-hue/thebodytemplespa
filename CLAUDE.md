@@ -111,6 +111,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
      Lymphatic ESSENTIAL package = 10 sessions of 60 min, $1,350 + 8% sales tax = $1,458 charged (Lalita, Jan 1) = $135 per session.
      SALES TAX on ThriveCart packages is NOT revenue: M = package price before tax, tax noted in T. (A 15-session package also exists.)
      Written Jan 1: January 2027 row 43 (package sale, A blank) + December row 603 (her 1/4 visit P = $135, session 1 of 10).
+     GHL API MOVE DROPS ADD-ON TIME (Jan 1): moving a service booking via PUT /calendars/services/bookings/{id} resets the length to
+     the main service (add-on minutes dropped; a longer slot is refused as "not available"). After an API move, tell Lalita to open the
+     booking and click Save (GHL's own screen counts add-on time). Invoice payments don't link to the booking: it shows "$0 paid".
   2. Check the email's results in Kit (opens, clicks, unsubscribes).
   3. Jan 1 daily tracker (spa closed? check GHL) + 12/31 late sales after 8 PM.
   4. Dec 31 plan items: finish the 2026 dashboard / year numbers; Georgina's daily prompts for the tracker/payroll (day before);
