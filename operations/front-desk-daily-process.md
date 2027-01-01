@@ -14,14 +14,7 @@ Georgina makes sure the spa is ready for what the day demands:
   double-booked; enough therapists for a busy day.
 - **Rooms** are coordinated with the bookings: no two bookings in the same room at once; couples in a room for two; each
   service in the room / with the equipment it needs.
-- **Clients confirmed** for TODAY and TOMORROW's appointments. CONFIRMED = they PAID through the prepay link, in full or a
-  30% DEPOSIT (Lalita, Jan 1). A card on file ALONE does NOT count: there must be at least the 30% deposit. Claude checks
-  GHL payments/invoices for each booking; no payment = not confirmed.
-  EXCEPTION (Lalita, Jan 1): visits that use a PREPAID PACKAGE or a MEMBERSHIP are already paid = confirmed (no deposit needed).
-  REPEAT CLIENTS REBOOKING (Lalita, Jan 1): no 30% deposit asked. Georgina confirms them herself; wording (Lalita's):
-  "Oh, okay, no problem! I'll confirm you for [day], and we'll see you
-  [day] at [time]." (Check with Lalita:
-  repeat clients then don't fall under the 8 PM cancel rule.)
+- **Clients confirmed** for TODAY and TOMORROW (see CONFIRMATIONS STEP below).
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
 THERAPIST SCHEDULE (Lalita sent it, Jan 1): Google Sheet "Weekly Therapist Schedule"
@@ -57,18 +50,31 @@ Example: Sat Jan 2, 2027 (worked with Lalita, Jan 1): 12 appointments got room n
 (a wax moved for the 15-minute gap, two 3:00 clients not known to be together, a 3:30 booking moved to 4:15 with
 Adam, the 90 min First-Time service putting online bookings on Lalita).
 
-NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built): Georgina CALLS and/or TEXTS:
-  - Text B2 (team guide, Stage 3): "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at
-    [time], and it looks like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
-  - NOT the Call Guide "Confirm" step: that one is only for confirming a NEW booking on the phone (Lalita, Jan 1).
-    For a link already sent but not paid, the CALL uses the B2 wording (approved, Lalita, Jan 1):
-    "Hi [Name], this is just [your name] from The Body Temple. We sent you the link for your reservation on [day] at [time],
-    and it looks like it hasn't gone through yet. Do you need any help with it, or do you still want to secure your time for
-    [problem]?" No answer → send the B2 text. Deadline: 8 PM the night before.
-  - Past practice (Dec 24): a client who never confirmed was cancelled/erased from the calendar.
-- CUTOFF (Lalita, Jan 1): not confirmed (paid / deposit) by 8 PM the DAY BEFORE the appointment = CANCELLED (spot freed).
-  So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
-  were due by 8 PM last night = cancel (Georgina confirms each before Claude or she removes it).
+CONFIRMATIONS STEP (every morning, for TODAY and TOMORROW; Lalita, Jan 1)
+Who is confirmed:
+- Paid through the prepay link: in full, or at least a 30% deposit.
+- Using a package or membership (already paid).
+- A repeat client rebooking (no deposit needed).
+- A card on file alone is NOT confirmed.
+
+What to do for each booking that is not confirmed:
+- TOMORROW's booking: call them today. If they don't answer, send the text below.
+- TODAY's booking: it had to be confirmed by 8 PM last night, so it is cancelled. Georgina checks each one before it
+  is removed from the calendar.
+
+The deadline: confirmed by 8 PM the day before, or the booking is cancelled and the spot is freed.
+
+What to say (the B2 wording, team guide Stage 3):
+- Call: "Hi [Name], this is just [your name] from The Body Temple. We sent you the link for your reservation on [day]
+  at [time], and it looks like it hasn't gone through yet. Do you need any help with it, or do you still want to secure
+  your time for [problem]?"
+- Text: "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at [time], and it looks
+  like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
+- Repeat client rebooking: "Oh, okay, no problem! I'll confirm you for [day], and we'll see you [day] at [time]."
+- (The Call Guide "Confirm" step is only for confirming a NEW booking on the phone, not for these.)
+
+How Claude checks: GHL payments / invoices for each booking. No payment = not confirmed.
+Still to ask Lalita: do repeat clients fall under the 8 PM cancel rule?
 
 WHO DECIDES (Lalita, Jan 1): the goal is to take decision-making and time OFF Lalita. Georgina solves schedule/room
 problems HERSELF (move a booking to another room, time or working therapist, contact the therapist or client). She asks
