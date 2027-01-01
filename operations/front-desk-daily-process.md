@@ -17,6 +17,7 @@ Georgina makes sure the spa is ready for what the day demands:
 - **Clients confirmed** for TODAY and TOMORROW's appointments. CONFIRMED = they PAID through the prepay link, in full or a
   30% DEPOSIT (Lalita, Jan 1). A card on file ALONE does NOT count: there must be at least the 30% deposit. Claude checks
   GHL payments/invoices for each booking; no payment = not confirmed.
+  EXCEPTION (Lalita, Jan 1): visits that use a PREPAID PACKAGE or a MEMBERSHIP are already paid = confirmed (no deposit needed).
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
 THERAPIST SCHEDULE (Lalita sent it, Jan 1): Google Sheet "Weekly Therapist Schedule"
