@@ -36,5 +36,12 @@ So the check flags: 2 esthetics services at the same time (only Room 2), a coupl
 
 OPEN (asked Lalita Jan 1):
 - What Georgina fixes herself vs brings to Lalita when something doesn't fit.
+NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built): Georgina CALLS and/or TEXTS:
+  - Text B2 (team guide, Stage 3): "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at
+    [time], and it looks like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
+  - On the call: the Call Guide "Confirm" step (card on file or prepay link) and, if they say they'll do it later, the
+    "Why a card on file?" answer: "...just a gentle reminder that we can't secure your time until the appointment is confirmed."
+  - Past practice (Dec 24): a client who never confirmed was cancelled/erased from the calendar.
+- OPEN: the cutoff (how long before the appointment an unpaid booking is cancelled).
 - What Georgina does when a booking has no payment/deposit yet (B2 text "link not paid yet"? call? cancel after X hours?),
   and whether a card on file is still needed on top of the deposit.
