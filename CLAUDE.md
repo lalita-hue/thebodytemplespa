@@ -921,6 +921,8 @@ business facts in this file.
 - GOAL (Lalita, Jan 1): take decision-making and time OFF Lalita. Georgina decides schedule/room fixes herself; asks Lalita only
   about Lalita's own schedule/appointments she can cover, and before using the Office.
 - FOLLOW-UPS (Lalita, Jan 1): Georgina approves each card move. Lalita + Claude work the lead list together first, then hand it to Georgina.
+  STAGE 3 NEW (Jan 1, in the team guide): same-day call if no answer by end of day; Q1 day-1 check-in "Hey [Name], I get it,
+  life gets busy. I want to make sure I help you. Did you receive my last text?"; Q2 day 2 = recommend one option + yes/no.
   Unconfirmed (link sent, not paid): B2 text + call. The Call Guide "Confirm" step is ONLY for confirming a new booking on the phone.
 
 ## Front desk booking commission (Dec 31, 2026)

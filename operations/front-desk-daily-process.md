@@ -95,4 +95,5 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
   - No reply after day 2 → No Reply – 1 Week Follow Up.
   LALITA'S DAY 1 (Jan 1, replaces the drafts above): a CHECK-IN, not a new question. Her words: "Hey [Name], I get it, life
   gets busy. I want to make sure I help you. Did you receive my last text?" (Lalita fixed: "help you", not "help you out".)
-  (Day 2: still to decide.)
+  Day 2 = the easy-choice text (recommend ONE option + "Would it be helpful if I send you the price for that one?").
+  ADDED to the team guide Stage 3 as Q1 (day 1) + Q2 (day 2) + the same-day call line, for every service (Jan 1).
