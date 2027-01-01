@@ -25,6 +25,13 @@ anything below.
      Google Ads forms, website and treatment-plan forms, texts, calls), then payroll-only rows (col A blank: package or
      membership visits, a 2nd service or 2nd guest of a booking, the owner's own massages).
    - **Questions:** manual payments with no item, overpayments, missing therapist or price. Say which ones only Lalita can answer.
+3b. SHOW THE PLAN IN THIS ORDER (Lalita, Jan 1, 2027), each person on one line with full name:
+   1. Appointments DONE yesterday: service, therapist (N), price, add-ons, tip, how they paid.
+   2. Appointments NOT done: cancelled, no-show, rescheduled (gone from the GHL calendar), booked but not on the sheet.
+   3. New BOOKINGS made yesterday (any appointment date) WITH THEIR SOURCE (where the client came from + offer/campaign).
+   4. New LEADS not booked, with their source and service wanted.
+   5. Other money: gift cards, packages, memberships, ClassPass.
+   6. Questions (say which are for Lalita).
 4. Show the plan and wait for "yes" before writing (from Lalita or Georgina). Then write with Google Sheets update_values,
    re-sync Payroll Data if rows were inserted, and list the rows written.
 4b. QUESTIONS FOR LALITA (when Georgina runs it): write everything else, leave the unclear cells blank with T starting

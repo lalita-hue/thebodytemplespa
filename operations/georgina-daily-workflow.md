@@ -22,11 +22,14 @@ Type:
 
 (For another day: **/daily-tracker 2027-01-05**. On Monday, do Saturday and Sunday one at a time.)
 
-Claude pulls yesterday from GHL (new leads, calls, texts, forms, bookings, payments, tips, visits) and shows a plan in 3 parts:
+Claude pulls yesterday from GHL (new leads, calls, texts, forms, bookings, payments, tips, visits) and shows the plan in this order:
 
-1. **Updates to rows already on the sheet**: visits that were done (therapist goes in N), money paid at the visit, tips, cancellations.
-2. **New rows**: every new lead (booked or not, with where they came from), gift cards, packages, payroll-only visits.
-3. **Questions**: anything Claude isn't sure about.
+1. **Appointments done**: service, therapist, price, add-ons, tip, how they paid.
+2. **Appointments not done**: cancelled, no-show, rescheduled.
+3. **New bookings** made yesterday, with where each client came from (their source).
+4. **New leads not booked**, with their source and the service they wanted.
+5. **Other money**: gift cards, packages, memberships, ClassPass.
+6. **Questions**: anything Claude isn't sure about (and which ones are for Lalita).
 
 Then:
 
