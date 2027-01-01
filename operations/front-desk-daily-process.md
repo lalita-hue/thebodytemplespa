@@ -57,6 +57,8 @@ Who is confirmed:
 - A card on file alone is NOT confirmed.
 - Repeat clients rebooking ALSO need the 30% deposit (Lalita, Jan 1). ONLY packages and memberships skip the
   deposit / prepay link. Everyone else follows the 8 PM rule.
+- DEPOSIT TIMING (Lalita, Jan 1): the 30% deposit is paid THE DAY THEY BOOK (the prepay link goes out with the booking).
+  The morning check only catches bookings whose link was never paid.
 
 What to do for each booking that is not confirmed:
 - TOMORROW's booking: call them today. If they don't answer, send the text below.

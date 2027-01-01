@@ -931,6 +931,8 @@ business facts in this file.
 - CONFIRMED = paid via the prepay link, in full or a 30% deposit; a card on file alone does NOT count (Lalita, Jan 1).
   Package / membership visits = already paid = confirmed. REPEAT CLIENTS ALSO NEED THE 30% DEPOSIT (Lalita, Jan 1,
   corrected): ONLY packages and memberships skip the deposit/prepay link; everyone else falls under the 8 PM rule. Not confirmed by 8 PM the day before = cancelled (Lalita, Jan 1).
+  DEPOSIT TIMING (Lalita, Jan 1): the 30% deposit is paid THE DAY THEY BOOK (the prepay link goes out with the booking).
+  The morning check only catches bookings whose link was never paid.
 - GOAL (Lalita, Jan 1): take decision-making and time OFF Lalita. Georgina decides schedule/room fixes herself; asks Lalita only
   about Lalita's own schedule/appointments she can cover, and before using the Office.
 - FOLLOW-UPS (Lalita, Jan 1): Georgina approves each card move. Lalita + Claude work the lead list together first, then hand it to Georgina.
