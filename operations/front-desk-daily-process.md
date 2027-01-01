@@ -39,8 +39,8 @@ OPEN (asked Lalita Jan 1):
 NOT CONFIRMED YET (Lalita, Jan 1: call and/or text, using the scripts we built): Georgina CALLS and/or TEXTS:
   - Text B2 (team guide, Stage 3): "Hi [Name], good [morning/afternoon]! We sent the link for your reservation on [day] at
     [time], and it looks like it hasn't gone through yet. Do you need any help, or do you still want to secure your time for [problem]?"
-  - On the call: the Call Guide "Confirm" step (card on file or prepay link) and, if they say they'll do it later, the
-    "Why a card on file?" answer: "...just a gentle reminder that we can't secure your time until the appointment is confirmed."
+  - NOT the Call Guide "Confirm" step: that one is only for confirming a NEW booking on the phone (Lalita, Jan 1).
+    For a link already sent but not paid, the call follows the B2 wording (what to say on that call: OPEN).
   - Past practice (Dec 24): a client who never confirmed was cancelled/erased from the calendar.
 - CUTOFF (Lalita, Jan 1): not confirmed (paid / deposit) by 8 PM the DAY BEFORE the appointment = CANCELLED (spot freed).
   So the morning check on day X: tomorrow's unpaid bookings get the B2 text + call today; today's still-unpaid bookings
