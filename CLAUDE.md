@@ -108,8 +108,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
      PACKAGES SOLD THROUGH THRIVECART (Stripe) never show in GHL payments (Lalita, Jan 1): e.g. the Lymphatic Massage Package $1,458
      (revelarte.thrivecart.com/lymphatic-massage-package; host is blocked in this environment). A GHL card in Packages /
      "New Package Purchase" is the sign. Ask Lalita for the sessions count to value each visit.
-     The $1,458 ThriveCart lymphatic package = the ESSENTIAL package, 10 sessions of 60 min (Lalita, Jan 1, corrected from 15) = $145.80
-     per session. (A 15-session package also exists; its price isn't saved yet.)
+     Lymphatic ESSENTIAL package = 10 sessions of 60 min, $1,350 + 8% sales tax = $1,458 charged (Lalita, Jan 1) = $135 per session.
+     SALES TAX on ThriveCart packages is NOT revenue: M = package price before tax, tax noted in T. (A 15-session package also exists.)
+     Written Jan 1: January 2027 row 43 (package sale, A blank) + December row 603 (her 1/4 visit P = $135, session 1 of 10).
   2. Check the email's results in Kit (opens, clicks, unsubscribes).
   3. Jan 1 daily tracker (spa closed? check GHL) + 12/31 late sales after 8 PM.
   4. Dec 31 plan items: finish the 2026 dashboard / year numbers; Georgina's daily prompts for the tracker/payroll (day before);
