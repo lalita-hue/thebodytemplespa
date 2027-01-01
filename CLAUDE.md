@@ -799,6 +799,8 @@ business facts in this file.
   Data: reviews from Windsor (google_my_business), spend = GHL successful payments of the contact (+ the booker's when someone else paid),
   visits = /contacts/{id}/appointments (distinct days). Scoring work files: scratchpad raffle/ (client names stay out of the repo).
 - December 2026 winner picked by Lalita (Dec 31): the only repeat client in the top 3 (name in scratchpad raffle/README.txt).
+- RUNNER-UP PRIZE WINDOW (Lalita, Jan 1, 2027): the free upgrade is added to their account and can be used within 30 days.
+  Prize texts stay SHORT (Lalita, Jan 1). Final Dec winners texts written Jan 1 from her dictation (voice typing writes "Lita" = Lalita).
 - RUNNER-UP (Lalita, Dec 31): a free upgrade on the next visit + a personal text inviting them back (December: the group booker
   who paid for 3 people). Winner message also apologizes for anything that went wrong (December winner: a last-minute reschedule +
   door screen trouble cost the 5th star).
