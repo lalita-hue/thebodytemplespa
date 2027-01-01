@@ -41,7 +41,7 @@ The Webinar pipeline is separate, because GHL's webinar automation handles it.
 | **Nurture (After 2 Weeks)** | Day 14 on | No more manual follow-up; they get Kit emails | – |
 
 **When someone replies:** answer them the same day. The card stays in **Responded but Needs Follow Up** while you are
-talking. Day 1 after your answer: one nudge with a specific time (B1). Still quiet after day 2 → **No Reply – 1 Week Follow Up**, then **No Reply – 2 Weeks Follow Up**, same as above (use F1-R and F2).
+talking. Same day: no answer to your text by the end of the day → call them (Lalita, Jan 1). Day 1 after your answer: one nudge with a specific time (B1). Still quiet after day 2 → **No Reply – 1 Week Follow Up**, then **No Reply – 2 Weeks Follow Up**, same as above (use F1-R and F2).
 
 **Anytime** someone replies, the card goes to **Responded but Needs Follow Up**.
 **Anytime** they book, the card goes to **New Booking**.

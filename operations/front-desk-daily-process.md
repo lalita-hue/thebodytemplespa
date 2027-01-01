@@ -71,3 +71,10 @@ Lalita ONLY about: (1) Lalita's own schedule / appointments Lalita can cover, an
 - HOW WE BUILD PART 2 (Lalita, Jan 1): Lalita goes through real conversations in GHL, sends a screenshot, and says what the
   case is and what to do; Claude turns each into a rule/script in this doc (and the team guide/lessons where it fits).
   Each case is saved as it comes (no client names in the repo).
+
+### Case 1: they asked, we answered with a question, they went quiet (Lalita, Jan 1)
+- Stay in "Responded but Needs Follow Up" while talking.
+- SAME DAY (NEW, Lalita): no answer to our text by the end of the day → CALL them.
+- Day 1: B1 nudge. Still quiet after day 2 → "No Reply – 1 Week Follow Up" (call + F1-R text), then
+  "No Reply – 2 Weeks Follow Up" (tip text day 8-10, F2 call + text day 12-14), then "No Response – Nurture".
+- Matches the Dec 22 process (operations/pipeline-follow-up-process.md) except the same-day call, which is new.
