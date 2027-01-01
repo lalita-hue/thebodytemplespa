@@ -18,6 +18,9 @@ Georgina makes sure the spa is ready for what the day demands:
   30% DEPOSIT (Lalita, Jan 1). A card on file ALONE does NOT count: there must be at least the 30% deposit. Claude checks
   GHL payments/invoices for each booking; no payment = not confirmed.
   EXCEPTION (Lalita, Jan 1): visits that use a PREPAID PACKAGE or a MEMBERSHIP are already paid = confirmed (no deposit needed).
+  REPEAT CLIENTS REBOOKING (Lalita, Jan 1): no 30% deposit asked. Georgina confirms them herself; wording (Lalita's):
+  "Oh, okay, no problem! We'll see you on [day]. I'll go ahead and confirm you, if that's okay for you." (Check with Lalita:
+  repeat clients then don't fall under the 8 PM cancel rule.)
 - Times that look wrong (e.g. 11 PM instead of 11 AM). (Intake forms are NOT part of the check: Lalita, Jan 1.)
 
 THERAPIST SCHEDULE (Lalita sent it, Jan 1): Google Sheet "Weekly Therapist Schedule"
