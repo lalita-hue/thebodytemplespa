@@ -8,6 +8,7 @@
 - 2026 numbers by month dashboard: https://claude.ai/artifact/B1adKPKqdrbxkb3gsTeXaf
 - December numbers dashboard: https://claude.ai/artifact/TjtceFLYW8dfTzfM1mwc61
 - BTS team guide (Call Guide, Scripts, Objections): https://claude.ai/artifact/WPzZpLBxxbzVVM5qFEYuqw
+- Weekly Therapist Schedule (who works which days/hours; read it live): https://docs.google.com/spreadsheets/d/1y3X0FGG3trNWauK3eAUFVDNrSQfhnYwFiKPI3Qjk1MU/edit
 
 ## Tasks = GoHighLevel (GHL), never Asana
 
