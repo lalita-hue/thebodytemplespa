@@ -965,6 +965,9 @@ business facts in this file.
   GIFT CARD BALANCE (Lalita, Jan 2): when a client pays part of a visit with a gift card (someone else's included), add a GHL
   contact note with the card, what was used (service + tip) and the REMAINING balance for the next visit. A tip paid from the gift
   card still goes in S for the therapist's payroll.
+  SAME FOR ANY PREPAID CREDIT (Lalita, Jan 2), e.g. a prepaid couples massage one guest never came to: the money counted on
+  the day it was paid (M on that row), so later visits paid from the credit have M blank, P = service price, S = tip, N = therapist,
+  T = "paid from <buyer>'s prepaid credit, $X left"; GHL contact note with the remaining balance.
   FAILED MEMBERSHIP CHARGE (Lalita, Jan 2): the front desk CALLS the member to update the card, so they keep their membership
   discount and don't pay the $50 setup fee again if they come back (Lalita asked for an email to Georgina, Jan 2; show first).
 - GOAL (Lalita, Jan 1): take decision-making and time OFF Lalita. Georgina decides schedule/room fixes herself; asks Lalita only
