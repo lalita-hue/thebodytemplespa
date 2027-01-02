@@ -166,7 +166,9 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   run, starts Mon Jan 4 (Jan 2 run = no-op). It needs Google Sheets + Gmail connectors and the thebodytemplespa repo added on its
   page (claude.ai/code/routines/trig_01NFeQKoBfqKAb9KnoixeA81); the prompt checks out branch claude/tender-brahmagupta-znvc4c.
   The 8 PM "Daily lead tracker" task (trig_01MywgYqQzgN46jHqTKTCRXm): TURNED OFF Jan 1, 2027 night (last run Jan 1 8 PM;
-  its plan for 1/1 = 5 new rows + 3 questions, shown to Lalita, NOT written yet). Georgina's morning tracker takes over Mon Jan 4.
+  its plan for 1/1 = 5 new rows + 3 questions). JAN 1 ROWS WRITTEN Jan 2 (Lalita OK): January 2027 rows 44-49 (Richard Schmook
+  = lead, Lalita). December row 643 (Jennifer Martin, 1/2): N Adam, S $25, paid from Gary Maner's prepaid couples credit ($165 left;
+  GHL notes on Jennifer + both Gary contacts). Email about Jessica Harbison's failed membership card SENT to Georgina Jan 2. Georgina's morning tracker takes over Mon Jan 4.
   EMAILS FROM THE MORNING TASK (Lalita, Jan 1): the questions email + Monday weekly report come FROM hello@thebodytemplespas.com TO
   lalita@ (GHL or Gmail both OK). The scheduled task has no Gmail connector (not offered; it has Google Sheets + Drive + the repo),
   so Claude writes the email out and Georgina sends it from hello@ herself, or Claude sends it via GHL if she asks.
