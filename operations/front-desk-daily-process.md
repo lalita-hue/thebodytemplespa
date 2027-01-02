@@ -56,12 +56,13 @@ Steps:
 How a booking gets confirmed:
 - When booking, charge the 30% deposit to the client's card on file right then.
 - Send the prepay link only when the card doesn't work or there is no card.
-- Packages and memberships are already paid: no deposit, no link.
+- Packages, memberships and gift cards are already paid: no deposit, no link.
 - Repeat clients pay the 30% deposit like everyone else.
 
 Who is confirmed:
 - 30% deposit charged (or paid in full), by card or through the prepay link.
 - Using a package or membership.
+- Paying with a gift card (the gift card is already paid).
 - A card on file with nothing charged is NOT confirmed.
 
 Deadline: confirmed by 8 PM the day before, or the booking is cancelled and the spot is freed.

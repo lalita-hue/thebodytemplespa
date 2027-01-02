@@ -961,6 +961,7 @@ business facts in this file.
   DEPOSIT TIMING (Lalita, Jan 1, corrected): WHEN BOOKING, the team CHARGES THE CARD ON FILE the 30% deposit right then
   (the prepay link does NOT go out with the booking). The morning check catches bookings with no deposit charged.
   PREPAY LINK only when the card on file doesn't work or there's no card (Lalita, Jan 1).
+  GIFT CARD = CONFIRMED (Lalita, Jan 1): a client paying with a gift card needs no deposit.
 - GOAL (Lalita, Jan 1): take decision-making and time OFF Lalita. Georgina decides schedule/room fixes herself; asks Lalita only
   about Lalita's own schedule/appointments she can cover, and before using the Office.
 - FOLLOW-UPS (Lalita, Jan 1): Georgina approves each card move. Lalita + Claude work the lead list together first, then hand it to Georgina.
