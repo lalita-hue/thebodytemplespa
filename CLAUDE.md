@@ -962,6 +962,8 @@ business facts in this file.
   (the prepay link does NOT go out with the booking). The morning check catches bookings with no deposit charged.
   PREPAY LINK only when the card on file doesn't work or there's no card (Lalita, Jan 1).
   GIFT CARD = CONFIRMED (Lalita, Jan 1): a client paying with a gift card needs no deposit.
+  FAILED MEMBERSHIP CHARGE (Lalita, Jan 2): the front desk CALLS the member to update the card, so they keep their membership
+  discount and don't pay the $50 setup fee again if they come back (Lalita asked for an email to Georgina, Jan 2; show first).
 - GOAL (Lalita, Jan 1): take decision-making and time OFF Lalita. Georgina decides schedule/room fixes herself; asks Lalita only
   about Lalita's own schedule/appointments she can cover, and before using the Office.
 - FOLLOW-UPS (Lalita, Jan 1): Georgina approves each card move. Lalita + Claude work the lead list together first, then hand it to Georgina.
