@@ -165,7 +165,8 @@ pull them from **GoHighLevel**, not Asana. Do not use the Asana tools for tasks.
   SET UP Jan 1: scheduled task "Georgina's morning tracker" (trig_01NFeQKoBfqKAb9KnoixeA81), Mon-Sat 6:45 AM ET, fresh session each
   run, starts Mon Jan 4 (Jan 2 run = no-op). It needs Google Sheets + Gmail connectors and the thebodytemplespa repo added on its
   page (claude.ai/code/routines/trig_01NFeQKoBfqKAb9KnoixeA81); the prompt checks out branch claude/tender-brahmagupta-znvc4c.
-  The 8 PM "Daily lead tracker" task (trig_01MywgYqQzgN46jHqTKTCRXm): last run Jan 1 night, reminder set to turn it off.
+  The 8 PM "Daily lead tracker" task (trig_01MywgYqQzgN46jHqTKTCRXm): TURNED OFF Jan 1, 2027 night (last run Jan 1 8 PM;
+  its plan for 1/1 = 5 new rows + 3 questions, shown to Lalita, NOT written yet). Georgina's morning tracker takes over Mon Jan 4.
   EMAILS FROM THE MORNING TASK (Lalita, Jan 1): the questions email + Monday weekly report come FROM hello@thebodytemplespas.com TO
   lalita@ (GHL or Gmail both OK). The scheduled task has no Gmail connector (not offered; it has Google Sheets + Drive + the repo),
   so Claude writes the email out and Georgina sends it from hello@ herself, or Claude sends it via GHL if she asks.
